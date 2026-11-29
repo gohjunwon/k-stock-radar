@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29 05:14",
+ "updatedAt": "2026-11-29 11:12",
  "sources": [
   "네이버 주요뉴스",
   "한국경제",
@@ -19,6 +19,174 @@
  ],
  "catalysts": [
   {
+   "ts": "2026-11-29T11:06:30+09:00",
+   "date": "2026-11-29",
+   "time": "11:06",
+   "name": "롯데에너지머티리얼즈",
+   "code": "020150",
+   "market": "유가",
+   "sector": "전자부품 제조업",
+   "category": "정책·수혜",
+   "title": "롯데에너지머티리얼즈, 품질경쟁력우수기업 선정",
+   "desc": "롯데에너지머티리얼즈, 품질경쟁력우수기업 선정 전자신문",
+   "press": "전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0LUItcVN2TGdPbjBuUUtGZi1BQ09YdndGVi1JcnZNSHkxZXMzYTh2b1pneUR4YzF4cXdQd0tVMUNsY1oyQ1BnRWJHVTYxZw?oc=5",
+   "presses": [
+    "전자신문"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0LUItcVN2TGdPbjBuUUtGZi1BQ09YdndGVi1JcnZNSHkxZXMzYTh2b1pneUR4YzF4cXdQd0tVMUNsY1oyQ1BnRWJHVTYxZw?oc=5",
+     "press": "전자신문"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-11-29T10:15:00+09:00",
+   "date": "2026-11-29",
+   "time": "10:15",
+   "name": "금호건설",
+   "code": "002990",
+   "market": "유가",
+   "sector": "건물 건설업",
+   "category": "수주·계약",
+   "title": "평택고덕 1295세대 짓는다…금호건설 2234억 수주",
+   "desc": "평택고덕 1295세대 짓는다…금호건설 2234억 수주 엔지오프레스",
+   "press": "엔지오프레스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qRUhMNV9FTHJ5M3Y3ZU9CRFRGQ0ZCYk1ISDRNeEltZE9qcWpENzg2ZDFRVWVQaTZpQ2FhcU40MWxZNENWbHpzR0dPb1lIUVFQWm1DN2l0YUE0SVRpRFl4dGZFMUpsWEs10gFsQVVfeXFMT1l1MlJEdkpLOUNxZHJQeXNneWFBUlpnd3hvRm1DUks4XzNyRkdTMFU0andpOXk4OVp1ZkhtaVJ3M2pjQThLOHV4X21iNFBOdzM4akdpanI0OW5NdTl2NDFKZ1FGTzMzMFdHMThB?oc=5",
+   "presses": [
+    "엔지오프레스"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qRUhMNV9FTHJ5M3Y3ZU9CRFRGQ0ZCYk1ISDRNeEltZE9qcWpENzg2ZDFRVWVQaTZpQ2FhcU40MWxZNENWbHpzR0dPb1lIUVFQWm1DN2l0YUE0SVRpRFl4dGZFMUpsWEs10gFsQVVfeXFMT1l1MlJEdkpLOUNxZHJQeXNneWFBUlpnd3hvRm1DUks4XzNyRkdTMFU0andpOXk4OVp1ZkhtaVJ3M2pjQThLOHV4X21iNFBOdzM4akdpanI0OW5NdTl2NDFKZ1FGTzMzMFdHMThB?oc=5",
+     "press": "엔지오프레스"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-11-29T09:36:11+09:00",
+   "date": "2026-11-29",
+   "time": "09:36",
+   "name": "GS건설",
+   "code": "006360",
+   "market": "유가",
+   "sector": "건물 건설업",
+   "category": "수주·계약",
+   "title": "경쟁수주 기대감 큰 목동11단지, GS건설도 참전하나",
+   "desc": "경쟁수주 기대감 큰 목동11단지, GS건설도 참전하나 미디어펜",
+   "press": "미디어펜",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zd3VMSC1rejR5U2NUUFBnVGM5ci14Z3pnTVI0VWZoZHQxeVBBcm9XZmVsXzVwWHRjc2xaM1VSUmFITzhxVHF1UDBPQkpjNXhidHhQSlFSSkzSAVhBVV95cUxNc3d1TEgta3o0eVNjVFBQZ1RjOXIteGd6Z01SNFVmaGR0MXlQQXJvV2ZlbF81cFh0Y3NsWjNVUlJhSE84cVRxdVAwT0JKYzV4YnR4UEpRUkpM?oc=5",
+   "presses": [
+    "미디어펜"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zd3VMSC1rejR5U2NUUFBnVGM5ci14Z3pnTVI0VWZoZHQxeVBBcm9XZmVsXzVwWHRjc2xaM1VSUmFITzhxVHF1UDBPQkpjNXhidHhQSlFSSkzSAVhBVV95cUxNc3d1TEgta3o0eVNjVFBQZ1RjOXIteGd6Z01SNFVmaGR0MXlQQXJvV2ZlbF81cFh0Y3NsWjNVUlJhSE84cVRxdVAwT0JKYzV4YnR4UEpRUkpM?oc=5",
+     "press": "미디어펜"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-11-29T09:00:00+09:00",
+   "date": "2026-11-29",
+   "time": "09:00",
+   "name": "온코닉테라퓨틱스",
+   "code": "476060",
+   "market": "코스닥",
+   "sector": "자연과학 및 공학 연구개발업",
+   "category": "임상·허가",
+   "title": "온코닉테라퓨틱스 자큐보, 中 품목허가 획득",
+   "desc": "온코닉테라퓨틱스 자큐보, 中 품목허가 획득 PRESS9",
+   "press": "PRESS9",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tUWtGY2hOUlpyMzdIRzlaSUJaU1NOVDlKc1p1eUVTMzBPYUdVWWd5Y3NKcjZVOWphbkZ2enZZWk01SDRicFZwLWNOdEpldzlCQ0xMTzhNalJna2s5bXVsdnpEaVE?oc=5",
+   "presses": [
+    "PRESS9"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tUWtGY2hOUlpyMzdIRzlaSUJaU1NOVDlKc1p1eUVTMzBPYUdVWWd5Y3NKcjZVOWphbkZ2enZZWk01SDRicFZwLWNOdEpldzlCQ0xMTzhNalJna2s5bXVsdnpEaVE?oc=5",
+     "press": "PRESS9"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-11-29T08:21:01+09:00",
+   "date": "2026-11-29",
+   "time": "08:21",
+   "name": "에이비엘바이오",
+   "code": "298380",
+   "market": "코스닥",
+   "sector": "기초 의약물질 제조업",
+   "category": "급등·특징주",
+   "title": "[바이오맥짚기]에이비엘바이오는 '기술료', 지씨지놈은 '美 상용화'로 급등",
+   "desc": "[바이오맥짚기]에이비엘바이오는 '기술료', 지씨지놈은 '美 상용화'로 급등 이데일리",
+   "press": "이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQXQtT2hTTG1xTHg2eGx3R1VRU2JlLXNGOUs3SUY1dk0ycXJfUWFmT2VFbHlYUHhQNlhSM2lVMWxVdGFjYXh2Wm9QbU9BdHdFZXFrTGNTS2hlbWk1R2otQVRBblBSZWllVDYybGxFYWlVd0RMdTgtV0dNcjhUX2MwbA?oc=5",
+   "presses": [
+    "이데일리"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQXQtT2hTTG1xTHg2eGx3R1VRU2JlLXNGOUs3SUY1dk0ycXJfUWFmT2VFbHlYUHhQNlhSM2lVMWxVdGFjYXh2Wm9QbU9BdHdFZXFrTGNTS2hlbWk1R2otQVRBblBSZWllVDYybGxFYWlVd0RMdTgtV0dNcjhUX2MwbA?oc=5",
+     "press": "이데일리"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-11-29T08:10:08+09:00",
+   "date": "2026-11-29",
+   "time": "08:10",
+   "name": "두산로보틱스",
+   "code": "454910",
+   "market": "유가",
+   "sector": "특수 목적용 기계 제조업",
+   "category": "수주·계약",
+   "title": "두산로보틱스, 매출은 늘었는데 수주잔고 36% 감소…내년 시험대",
+   "desc": "두산로보틱스, 매출은 늘었는데 수주잔고 36% 감소…내년 시험대 핀포인트뉴스",
+   "press": "핀포인트뉴스",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBiZTJHOUFzWk9WMjJ4OVUxc2VKbUVab0ktNVVFSlhOaDhua2NiWnV3SmFQX2htY25wRVBsVUJPazE3XzNmRkFSc2xzMFotbHV2ZHRFakR1ZGtMeWlKd2xmdWltWkQxUDlZUXZqVkZfOFZDM2otNjR30gF3QVVfeXFMUGJlMkc5QXNaT1YyMng5VTFzZUptRVpvSS01VUVKWE5oOG5rY2JadXdKYVBfaG1jbnBFUGxVQk9rMTdfM2ZGQVJzbHMwWi1sdXZkdEVqRHVka0x5aUp3bGZ1aW1aRDFQOVlRdmpWRl84VkMzai02NHc?oc=5",
+   "presses": [
+    "핀포인트뉴스"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBiZTJHOUFzWk9WMjJ4OVUxc2VKbUVab0ktNVVFSlhOaDhua2NiWnV3SmFQX2htY25wRVBsVUJPazE3XzNmRkFSc2xzMFotbHV2ZHRFakR1ZGtMeWlKd2xmdWltWkQxUDlZUXZqVkZfOFZDM2otNjR30gF3QVVfeXFMUGJlMkc5QXNaT1YyMng5VTFzZUptRVpvSS01VUVKWE5oOG5rY2JadXdKYVBfaG1jbnBFUGxVQk9rMTdfM2ZGQVJzbHMwWi1sdXZkdEVqRHVka0x5aUp3bGZ1aW1aRDFQOVlRdmpWRl84VkMzai02NHc?oc=5",
+     "press": "핀포인트뉴스"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-11-29T07:43:00+09:00",
+   "date": "2026-11-29",
+   "time": "07:43",
+   "name": "보로노이",
+   "code": "310210",
+   "market": "코스닥",
+   "sector": "자연과학 및 공학 연구개발업",
+   "category": "M&A·투자",
+   "title": "보로노이, 5회차 CB 속 공동매각권…1년 내 M&A 가능성 염두?",
+   "desc": "이 기사는 2026년11월24일 07시40분에 팜이데일리 프리미엄 콘텐츠로 선공개 되었습니다. 보로노이(310210)가 최근 발행을 결정한 527억원 규모의 신규 CB에서는 기존 콜옵션을 없애고 인수인의 공동매각청구",
+   "press": "이데일리",
+   "link": "https://n.news.naver.com/mnews/article/018/0006416920",
+   "presses": [
+    "이데일리"
+   ],
+   "links": [
+    {
+     "url": "https://n.news.naver.com/mnews/article/018/0006416920",
+     "press": "이데일리"
+    }
+   ],
+   "count": 1
+  },
+  {
    "ts": "2026-11-28T21:38:00+09:00",
    "date": "2026-11-28",
    "time": "21:38",
@@ -32,15 +200,20 @@
    "press": "웹이코노미",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKNXh4dnRsLWE2dW80UDB2SW5OUkNabWY3N2xVZWdlN0ZJdF9aTUNrZzBlV00yUzg1blJYT1Q1cDZWaEJ6Yi1mMnJXeHpJbE1wU3Zka0lDYnBYa1MwaWdVS0R4OC0xOGlHcHNxV2R3UXNSUQ?oc=5",
    "presses": [
-    "웹이코노미"
+    "웹이코노미",
+    "MEDI:GATE NEWS"
    ],
    "links": [
     {
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKNXh4dnRsLWE2dW80UDB2SW5OUkNabWY3N2xVZWdlN0ZJdF9aTUNrZzBlV00yUzg1blJYT1Q1cDZWaEJ6Yi1mMnJXeHpJbE1wU3Zka0lDYnBYa1MwaWdVS0R4OC0xOGlHcHNxV2R3UXNSUQ?oc=5",
      "press": "웹이코노미"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mV2VzTzJXOWU4OXhkNnBxejdmQ1RLQ29DVHhzY2ZMNEt2NTB1eTYtaGlpZkFVRFdQYWVJMVlXYm9VaWYzWE1DWmt4LWQydUhlbC04N2VtNA?oc=5",
+     "press": "MEDI:GATE NEWS"
     }
    ],
-   "count": 1
+   "count": 2
   },
   {
    "ts": "2026-11-28T20:40:00+09:00",
@@ -70,6 +243,30 @@
     }
    ],
    "count": 2
+  },
+  {
+   "ts": "2026-11-28T17:00:00+09:00",
+   "date": "2026-11-28",
+   "time": "17:00",
+   "name": "IPARK현대산업개발",
+   "code": "294870",
+   "market": "유가",
+   "sector": "건물 건설업",
+   "category": "수주·계약",
+   "title": "IPARK현대산업개발 방화2구역 재개발 수주…도시정비 수주액 첫 5조 돌파 유력",
+   "desc": "IPARK현대산업개발 방화2구역 재개발 수주…도시정비 수주액 첫 5조 돌파 유력 동아일보",
+   "press": "동아일보",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54dkowUHVrNU1ScmpNVUdMUDdrNFdjVTdkelNMZTZLY0pjdEFsaElFS2pnazRXUXBPOGhnVFdPaG8xQjJvckVEaFZ0TU1RcTF2MDZ2ZnptZGpvSDUwanh4cGhDNEgxUdIBZkFVX3lxTE54dkowUHVrNU1ScmpNVUdMUDdrNFdjVTdkelNMZTZLY0pjdEFsaElFS2pnazRXUXBPOGhnVFdPaG8xQjJvckVEaFZ0TU1RcTF2MDZ2ZnptZGpvSDUwanh4cGhDNEgxUQ?oc=5",
+   "presses": [
+    "동아일보"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54dkowUHVrNU1ScmpNVUdMUDdrNFdjVTdkelNMZTZLY0pjdEFsaElFS2pnazRXUXBPOGhnVFdPaG8xQjJvckVEaFZ0TU1RcTF2MDZ2ZnptZGpvSDUwanh4cGhDNEgxUdIBZkFVX3lxTE54dkowUHVrNU1ScmpNVUdMUDdrNFdjVTdkelNMZTZLY0pjdEFsaElFS2pnazRXUXBPOGhnVFdPaG8xQjJvckVEaFZ0TU1RcTF2MDZ2ZnptZGpvSDUwanh4cGhDNEgxUQ?oc=5",
+     "press": "동아일보"
+    }
+   ],
+   "count": 1
   },
   {
    "ts": "2026-11-28T15:49:07+09:00",
@@ -194,389 +391,158 @@
     }
    ],
    "count": 1
-  },
-  {
-   "ts": "2026-11-28T10:12:18+09:00",
-   "date": "2026-11-28",
-   "time": "10:12",
-   "name": "한신공영",
-   "code": "004960",
-   "market": "유가",
-   "sector": "건물 건설업",
-   "category": "수주·계약",
-   "title": "한신공영, 767억 규모 '시흥1동 가로주택정비' 수주",
-   "desc": "한신공영, 767억 규모 '시흥1동 가로주택정비' 수주 엔지오프레스",
-   "press": "엔지오프레스",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GMHBPUDBrQWFaa05BZkduN0k2bFdYUGhLTndJVHlVVEhPc210T3VLUG9wNXdjTldXWWFQZmk5em5GNlhOR1hROWVTR0FnX1dxUXZxTFotazBPVWlNVVFaTXY0TFFNNDR0ZEJjStIBbEFVX3lxTE5GMHBPUDBrQWFaa05BZkduN0k2bFdYUGhLTndJVHlVVEhPc210T3VLUG9wNXdjTldXWWFQZmk5em5GNlhOR1hROWVTR0FnX1dxUXZxTFotazBPVWlNVVFaTXY0TFFNNDR0ZEJjSg?oc=5",
-   "presses": [
-    "엔지오프레스"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GMHBPUDBrQWFaa05BZkduN0k2bFdYUGhLTndJVHlVVEhPc210T3VLUG9wNXdjTldXWWFQZmk5em5GNlhOR1hROWVTR0FnX1dxUXZxTFotazBPVWlNVVFaTXY0TFFNNDR0ZEJjStIBbEFVX3lxTE5GMHBPUDBrQWFaa05BZkduN0k2bFdYUGhLTndJVHlVVEhPc210T3VLUG9wNXdjTldXWWFQZmk5em5GNlhOR1hROWVTR0FnX1dxUXZxTFotazBPVWlNVVFaTXY0TFFNNDR0ZEJjSg?oc=5",
-     "press": "엔지오프레스"
-    }
-   ],
-   "count": 1
-  },
-  {
-   "ts": "2026-11-28T09:10:54+09:00",
-   "date": "2026-11-28",
-   "time": "09:10",
-   "name": "에코앤드림",
-   "code": "101360",
-   "market": "코스닥",
-   "sector": "일차전지 및 이차전지 제조업",
-   "category": "수주·계약",
-   "title": "에코앤드림, 매출 17.16% 규모 하이니켈 NCM 전구체 공급 계약",
-   "desc": "에코앤드림, 매출 17.16% 규모 하이니켈 NCM 전구체 공급 계약 톱스타뉴스",
-   "press": "톱스타뉴스",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nTXJEVlFhd093bTJwOGtXd1pBa1dNNUlfNzZfVFhoSTdncHFHanpZV015MnVWVS05eHJLeVZyYVhEX3VEMC1FWG5vS1hzS3BoYzJmdWwtT1BSbjFhSGhCTE9xMHQwVFBXN1Q2ZTZlN2cxdw?oc=5",
-   "presses": [
-    "톱스타뉴스"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nTXJEVlFhd093bTJwOGtXd1pBa1dNNUlfNzZfVFhoSTdncHFHanpZV015MnVWVS05eHJLeVZyYVhEX3VEMC1FWG5vS1hzS3BoYzJmdWwtT1BSbjFhSGhCTE9xMHQwVFBXN1Q2ZTZlN2cxdw?oc=5",
-     "press": "톱스타뉴스"
-    }
-   ],
-   "count": 1
-  },
-  {
-   "ts": "2026-11-28T09:00:01+09:00",
-   "date": "2026-11-28",
-   "time": "09:00",
-   "name": "SK하이닉스",
-   "code": "000660",
-   "market": "유가",
-   "sector": "반도체 제조업",
-   "category": "주주환원",
-   "title": "주가 밀리자 매수 주문 두 배로...SK하이닉스, 자사주 매입 서두른다",
-   "desc": "주가 밀리자 매수 주문 두 배로...SK하이닉스, 자사주 매입 서두른다 인사이트",
-   "press": "인사이트",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xcjJocUdYc0MzV0ZzQXNlQzFUTVpCeGFvXzd0M3M5RXVMUkx5c1ZiTExUMVlVR1c3MElJQlNSNlZGeHU1b3NhdWxra1hiZw?oc=5",
-   "presses": [
-    "인사이트",
-    "뉴스토마토",
-    "연합인포맥스"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xcjJocUdYc0MzV0ZzQXNlQzFUTVpCeGFvXzd0M3M5RXVMUkx5c1ZiTExUMVlVR1c3MElJQlNSNlZGeHU1b3NhdWxra1hiZw?oc=5",
-     "press": "인사이트"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OREZkZDhhdnZkVkI4V180RnFya0JfT2oxYnowN0ZWbkFiSldwQy1KTVA1MkhrZ1VBUHlRdjFtdlcxODNlRUVDYm5nYWZ5cTJuX3d6T25fREdaQ2xNS0pVaw?oc=5",
-     "press": "뉴스토마토"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kS0pZeDFsUTFiRTRYNWV0WGFkMXpTTEtPQ3hENzVPeUZxRU85X1I1c1F6SzNlZmVVMkhEVkRQWlRJa25jTWV5cjczbDAxNFh4ZXZqOTJYblBWMktQeVJIUDExQzBuVXdwdEtsaFJ4ZHg?oc=5",
-     "press": "연합인포맥스"
-    }
-   ],
-   "count": 3
-  },
-  {
-   "ts": "2026-11-28T08:13:36+09:00",
-   "date": "2026-11-28",
-   "time": "08:13",
-   "name": "금호건설",
-   "code": "002990",
-   "market": "유가",
-   "sector": "건물 건설업",
-   "category": "수주·계약",
-   "title": "평택고덕 1295세대 짓는다…금호건설 2234억 수주",
-   "desc": "평택고덕 1295세대 짓는다…금호건설 2234억 수주 데일리메이커",
-   "press": "데일리메이커",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wOXJnQlVwODg3MkVScDMzekJVcVI4eFg2QnU0VHQyRjNkMk1zNE9nNlladmVQY0xLRGM4VHRESmx3NHVCYUxiZ1hHM1pOUjNZZXhxeEI4ek5Yb0VxanBCRE9SblFxakU?oc=5",
-   "presses": [
-    "데일리메이커"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wOXJnQlVwODg3MkVScDMzekJVcVI4eFg2QnU0VHQyRjNkMk1zNE9nNlladmVQY0xLRGM4VHRESmx3NHVCYUxiZ1hHM1pOUjNZZXhxeEI4ek5Yb0VxanBCRE9SblFxakU?oc=5",
-     "press": "데일리메이커"
-    }
-   ],
-   "count": 1
-  },
-  {
-   "ts": "2026-11-28T06:58:26+09:00",
-   "date": "2026-11-28",
-   "time": "06:58",
-   "name": "SK하이닉스",
-   "code": "000660",
-   "market": "유가",
-   "sector": "반도체 제조업",
-   "category": "급등·특징주",
-   "title": "한국서 5% 뛴 SK하이닉스, 미국선 7%대 급등…나스닥도 2.31%↑",
-   "desc": "27일(현지시간) 뉴욕증시에서 마이크론과 SK하이닉스 미국주식예탁증서(ADR)가 나란히 7% 넘게 뛰었다. 추수감사절 휴장 이후 첫 거래일에 메모리 반도체주로 매수세가 몰리면서 필..",
-   "press": "매일경제",
-   "link": "https://www.mk.co.kr/news/stock/12220603",
-   "presses": [
-    "매일경제"
-   ],
-   "links": [
-    {
-     "url": "https://www.mk.co.kr/news/stock/12220603",
-     "press": "매일경제"
-    }
-   ],
-   "count": 1
-  },
-  {
-   "ts": "2026-11-28T06:50:43+09:00",
-   "date": "2026-11-28",
-   "time": "06:50",
-   "name": "넥사다이내믹스",
-   "code": "351320",
-   "market": "코스닥",
-   "sector": "특수 목적용 기계 제조업",
-   "category": "수주·계약",
-   "title": "[더벨]넥사다이내믹스, 컴퓨팅 AI 서버 755억 추가 수주 - 머니투데이",
-   "desc": "[더벨]넥사다이내믹스, 컴퓨팅 AI 서버 755억 추가 수주 - 머니투데이 머니투데이",
-   "press": "머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hb3BBLXpZNzhlR0pNWmRDd0RRNS1xa0lCYkVtYm1OcTdIc2RjcU02TDlXcU1XOFRrQjVqbW9hR1lVb2dEM3BMamx3b0MyS2FfckluaHQyNkd5bG9kc0hUb3RUbl9RLXRQ0gFuQVVfeXFMT0U3SldpWXI0OC1qa1dmRlp2MzZMa1pyaW5SQWl3TEFKWkVfQ2dVX0Fscmh1d0IyMG1aZVdxNmJ4UHFXaFV6RUhGbFhFTFB5dlA0blJzOEVQaklvMXFmcXpweXFPSmxJYkhsTTZuQ3c?oc=5",
-   "presses": [
-    "머니투데이"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hb3BBLXpZNzhlR0pNWmRDd0RRNS1xa0lCYkVtYm1OcTdIc2RjcU02TDlXcU1XOFRrQjVqbW9hR1lVb2dEM3BMamx3b0MyS2FfckluaHQyNkd5bG9kc0hUb3RUbl9RLXRQ0gFuQVVfeXFMT0U3SldpWXI0OC1qa1dmRlp2MzZMa1pyaW5SQWl3TEFKWkVfQ2dVX0Fscmh1d0IyMG1aZVdxNmJ4UHFXaFV6RUhGbFhFTFB5dlA0blJzOEVQaklvMXFmcXpweXFPSmxJYkhsTTZuQ3c?oc=5",
-     "press": "머니투데이"
-    }
-   ],
-   "count": 1
-  },
-  {
-   "ts": "2026-11-28T06:00:00+09:00",
-   "date": "2026-11-28",
-   "time": "06:00",
-   "name": "휴림에이텍",
-   "code": "078590",
-   "market": "코스닥",
-   "sector": "자동차 신품 부품 제조업",
-   "category": "급등·특징주",
-   "title": "[베스트&워스트] 휴림에이텍 107% 급등…코스닥 반등 이끈 로봇·보안주",
-   "desc": "[베스트&워스트] 휴림에이텍 107% 급등…코스닥 반등 이끈 로봇·보안주 이투데이",
-   "press": "이투데이",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2OVhjRmxoTEFMamF4d09vZmFwendkOGRiWUVyVWMwZlhQNl9NX09RNmJaak1sSkxfcGFLanhlelZ1N1Ztenhyd0FGS1ZSZk5ETi1pQg?oc=5",
-   "presses": [
-    "이투데이"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2OVhjRmxoTEFMamF4d09vZmFwendkOGRiWUVyVWMwZlhQNl9NX09RNmJaak1sSkxfcGFLanhlelZ1N1Ztenhyd0FGS1ZSZk5ETi1pQg?oc=5",
-     "press": "이투데이"
-    }
-   ],
-   "count": 1
-  },
-  {
-   "ts": "2026-11-28T06:00:00+09:00",
-   "date": "2026-11-28",
-   "time": "06:00",
-   "name": "동양고속",
-   "code": "084670",
-   "market": "유가",
-   "sector": "육상 여객 운송업",
-   "category": "급등·특징주",
-   "title": "[베스트&워스트] 고터 재개발 기대에 동양고속 45% 급등…한솔홈데코 20% 하락",
-   "desc": "[베스트&워스트] 고터 재개발 기대에 동양고속 45% 급등…한솔홈데코 20% 하락 이투데이",
-   "press": "이투데이",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oZC1SQ1RGOXhabXo1NVpBSXFhM0dzaHVMb2toRHk3Y01OVXh4UGRfbGtrcUhadFBqcG9aQXZPbzllS3ktZW9NOUNPUGZ4VGdkcUtsNw?oc=5",
-   "presses": [
-    "이투데이"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oZC1SQ1RGOXhabXo1NVpBSXFhM0dzaHVMb2toRHk3Y01OVXh4UGRfbGtrcUhadFBqcG9aQXZPbzllS3ktZW9NOUNPUGZ4VGdkcUtsNw?oc=5",
-     "press": "이투데이"
-    }
-   ],
-   "count": 1
-  },
-  {
-   "ts": "2026-11-28T05:45:00+09:00",
-   "date": "2026-11-28",
-   "time": "05:45",
-   "name": "삼성SDI",
-   "code": "006400",
-   "market": "유가",
-   "sector": "일차전지 및 이차전지 제조업",
-   "category": "실적",
-   "title": "역대 최대 ESS 입찰 승자는 삼성SDI…SK온도 37% 확보",
-   "desc": "역대 최대 ESS 입찰 승자는 삼성SDI…SK온도 37% 확보 한경매거진",
-   "press": "한경매거진",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QeG1JUGxXeUNwelpqdF8xenNqSnFBRmkxSHprUDFEWGVGRFU4b00tT2Q0a1Z2cTlZeXMxdFhSeGYyelhNZ3huZEZTX0s5S3BoTUhKbWQ4TXhqYi15cnhvZXFHQWhlUFZMSC1Eeg?oc=5",
-   "presses": [
-    "한경매거진",
-    "머니투데이"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QeG1JUGxXeUNwelpqdF8xenNqSnFBRmkxSHprUDFEWGVGRFU4b00tT2Q0a1Z2cTlZeXMxdFhSeGYyelhNZ3huZEZTX0s5S3BoTUhKbWQ4TXhqYi15cnhvZXFHQWhlUFZMSC1Eeg?oc=5",
-     "press": "한경매거진"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55XzIxajA2RklVS3hHU3I4VUtiZzlFNnZRR3g3eXB5VjcwNW9jMW1yVl9ub0xseHlBVjFPVTU1aXZLbFJ4enBmdl9MR3pfYUVYSmlqdHJvZGZvREtjc3hZNzZnREhtYnk5ZEh4VtIBckFVX3lxTE9WY0dXT1poeDVlc29CbWtDZVo3bGMyTllGSndEYmltaEp2TU5VaVdITGdJbHNwQmZFOEhXZkV1Mi1uRUNIbzg4MWFncW1XbW8xaEN2V3VsRnByYlVnZnlJcTYyRlVCVVZIWUI3ODEwc0dLQQ?oc=5",
-     "press": "머니투데이"
-    }
-   ],
-   "count": 2
   }
  ],
  "headlines": [
   {
-   "time": "11-29 05:00",
-   "title": "역대급 배당에도 떨어진 환율…美 고용·외국인 수급 주시[주간외환전망]",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01098806645650640"
-  },
-  {
-   "time": "11-29 05:00",
-   "title": "집 살 돈까지 주식에 넣는다더니…70여년 만에 벌어진 일",
-   "press": "한국경제TV",
-   "link": "https://n.news.naver.com/mnews/article/215/0001274305"
-  },
-  {
-   "time": "11-29 04:45",
-   "title": "머스크의 우주 AI 위성 100만기 승인…전력난 대안인가, 환경 위협인가",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01095526645650640"
-  },
-  {
-   "time": "11-29 04:30",
-   "title": "EBS 차기 사장 후보 3명 압축…29일 최종 후보 선정",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01092246645650640"
-  },
-  {
-   "time": "11-29 04:24",
-   "title": "한국 5G 속도, 해외 8개 도시 평균의 3.2배…공공 와이파이는 7.4배",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01088966645650640"
-  },
-  {
-   "time": "11-29 02:33",
-   "title": "추락하는 이란 리알화…사상 최저치 또 갈아치워",
+   "time": "11-29 11:05",
+   "title": "전남광주시 통합지원금 투자기관 설립 추진…2028년 출범 가능",
    "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261129002400109"
+   "link": "https://www.yna.co.kr/view/AKR20261127144100054"
   },
   {
-   "time": "11-29 01:08",
-   "title": "금값 35% 폭락했는데…심상찮은 전망 또 나왔다",
-   "press": "한국경제TV",
-   "link": "https://n.news.naver.com/mnews/article/215/0001274304"
-  },
-  {
-   "time": "11-29 00:03",
-   "title": "[전립선 방광살리기] 만성전립선염, 부부 관계까지 흔든다",
+   "time": "11-29 11:04",
+   "title": "장동혁 \"미래대응기금은 '이재명 쌈짓돈'…나라빚 1519조 달해\"",
    "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01082406645650640"
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01476006645650640"
   },
   {
-   "time": "11-29 00:00",
-   "title": "평범한 일상도 영화 한 장면으로…후지필름의 매력[잇:써봐]",
+   "time": "11-29 11:03",
+   "title": "SK온, 헝가리 발달장애 음악인 무대 넓힌다…3년 연속 음악축제",
    "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01079126645650640"
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01472726645650640"
   },
   {
-   "time": "11-28 23:51",
-   "title": "'차세대 당구여신' 정수빈, '여제' 김가영 꺾었다...LPBA 시즌 첫 2승",
+   "time": "11-29 11:01",
+   "title": "태백시, 외국인 계절근로자 395명 출국…내년 513명 확대",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261127139400062"
+  },
+  {
+   "time": "11-29 11:00",
+   "title": "‘5000만달러 이상’ 화장품 수출기업 10년 새 4배 늘었다",
    "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01790886645650312"
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01469446645650640"
   },
   {
-   "time": "11-28 23:12",
-   "title": "개미 10명 중 7명 '피눈물'…코스피 전망 물었더니 '의외의 결과'",
+   "time": "11-29 11:00",
+   "title": "닭·오리 도축장 위생기록 자동화…30일부터 '스마트 해썹' 전국 확대",
    "press": "이데일리",
-   "link": "https://n.news.naver.com/mnews/article/018/0006416903"
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01466166645650640"
   },
   {
-   "time": "11-28 22:29",
-   "title": "SK하닉 '298만→111만원' 62% 뚝 떨어지자…\"싸도 너무 싸지\" 칼 빼들었다",
-   "press": "한국경제TV",
-   "link": "https://n.news.naver.com/mnews/article/215/0001274302"
-  },
-  {
-   "time": "11-28 22:18",
-   "title": "캐시 우드가 240만불 점친 비트코인 6만불도 붕괴…12월이 더 불안한 이유는[크립토360]",
-   "press": "헤럴드경제",
-   "link": "https://n.news.naver.com/mnews/article/016/0002729847"
-  },
-  {
-   "time": "11-28 22:10",
-   "title": "'19살 당구천재' 김영원, 9-14 뒤집고 PBA 4강행...레펀스와 대결",
+   "time": "11-29 11:00",
+   "title": "코트라, ‘지역상생 동행 플랫폼’ 발족…지역기업 수출 지원 강화",
    "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01781046645650312"
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01462886645650640"
   },
   {
-   "time": "11-28 21:32",
-   "title": "철도노조 준법투쟁 첫 주말…광역전철 105대 지연",
+   "time": "11-29 11:00",
+   "title": "과일 안 자르고 당도 잰다…에스앤이컴퍼니, ‘A-벤처스’ 91호 선정",
    "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01777766645650312"
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01459606645650640"
   },
   {
-   "time": "11-28 21:20",
-   "title": "3분기 적자에도 \"내년 매출 두 배 뛴다\"더니…목표가 41만 원 나왔다 [주식R]",
-   "press": "한국경제TV",
-   "link": "https://n.news.naver.com/mnews/article/215/0001274300"
-  },
-  {
-   "time": "11-28 20:41",
-   "title": "“12월만 기다렸다” 호재 즐비한 SK하이닉스…당장 12월 1일부터 신바람 [투자360]",
-   "press": "헤럴드경제",
-   "link": "https://n.news.naver.com/mnews/article/016/0002729835"
-  },
-  {
-   "time": "11-28 20:39",
-   "title": "[속보] 로또 1252회 당첨번호 ‘9·19·23·28·33·44’…보너스 ‘43’",
+   "time": "11-29 11:00",
+   "title": "내년 농림식품 R&D에 1조 90억원…피지컬 AI·기후 대응에 중점",
    "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01774486645650312"
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01456326645650640"
   },
   {
-   "time": "11-28 20:36",
-   "title": "1.81점 뒤졌던 신지아, 6.27점 차로 뒤집고 첫 피겨 그랑프리 金",
+   "time": "11-29 11:00",
+   "title": "가뭄 뒤 폭우에 배 껍질 터져…1030농가에 복구비 36억원 지원",
    "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01771206645650312"
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01453046645650640"
   },
   {
-   "time": "11-28 20:25",
-   "title": "\"삼성은 다들 가고 싶어 하니까\"…韓총리, 채용부스서 꺼낸 말",
+   "time": "11-29 11:00",
+   "title": "해수부, 부산서 '선박 보안·해적 피해 예방' 연수회",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261128031800051"
+  },
+  {
+   "time": "11-29 11:00",
+   "title": "[게시판] 농식품부, 91호 우수벤처창업기업에 '에스앤이컴퍼니' 선정",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261127156000030"
+  },
+  {
+   "time": "11-29 11:00",
+   "title": "샤오펑 로봇 40분간 지켜보니...\"악수만 잘하네\" [르포]",
    "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01767926645650312"
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01449766645650640"
   },
   {
-   "time": "11-28 20:08",
-   "title": "\"삼성전자 4만원까지 떨어질 수도\"⋯'7만전자·20만닉스' 제시했던 전문가",
-   "press": "아이뉴스24",
-   "link": "https://n.news.naver.com/mnews/article/031/0001079292"
+   "time": "11-29 11:00",
+   "title": "해수부, 고수온·산소부족 피해 양식 어가에 155억원 지급키로",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261127162400030"
   },
   {
-   "time": "11-28 20:03",
-   "title": "'9000피' 꿈은 어디로…개인투자자들 \"공매도 한시 금지\"",
-   "press": "강원도민일보",
-   "link": "https://n.news.naver.com/mnews/article/654/0000213909"
+   "time": "11-29 11:00",
+   "title": "국가가 인정한 '베테랑 감리' 126명…공공 건설현장 우대 확대",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01446486645650640"
   },
   {
-   "time": "11-28 20:00",
-   "title": "“오직 엔비디아 칩만 쓴다”…젠슨 황 복귀 챙긴 머스크, 주가 반등까지 밀어주나 [김기혁의 테슬라월드]",
-   "press": "서울경제",
-   "link": "https://n.news.naver.com/mnews/article/011/0004687180"
+   "time": "11-29 11:00",
+   "title": "\"금리 오르면 이자부담 가구 소비 위축…내수 회복 지연 우려\"",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261128052000002"
   },
   {
-   "time": "11-28 19:59",
-   "title": "중앙그룹 두 번째 대형 매각 시험대…SK호라이즌 거래 종결도 관심 [M&A복덕방]",
-   "press": "매일경제",
-   "link": "https://n.news.naver.com/mnews/article/009/0005770299"
+   "time": "11-29 11:00",
+   "title": "정부, 내년 농림·식품 분야 주요 R&D 예산 1조90억원 책정",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261128050800030"
   },
   {
-   "time": "11-28 19:59",
-   "title": "“복리의 마법으로 손실 방어”…AI로 노후자금 굴리는 시대 [여의도란도란]",
-   "press": "매일경제",
-   "link": "https://n.news.naver.com/mnews/article/009/0005770298"
+   "time": "11-29 11:00",
+   "title": "광주 도심에 자율주행차 200대 달린다…30일 첫 차량 투입",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01443206645650640"
+  },
+  {
+   "time": "11-29 11:00",
+   "title": "농식품부, '배 갈라짐' 1천30개 피해 농가에 36억원 지급키로",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261128051300030"
+  },
+  {
+   "time": "11-29 11:00",
+   "title": "반도체 호황에도 ‘소비 절벽’…10가구 중 4가구 '이자 적자'",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01439926645650640"
+  },
+  {
+   "time": "11-29 11:00",
+   "title": "K-뷰티 5천만달러 이상 수출기업 10년 새 4배로 늘어",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261129017700003"
+  },
+  {
+   "time": "11-29 11:00",
+   "title": "정부, 국가인증 우수건설기술인 126명 선정",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261129016800003"
+  },
+  {
+   "time": "11-29 11:00",
+   "title": "AI 열풍에 8.5배 뛴 삼성전기, 241만원→78만원 급락[급등주 지금은]",
+   "press": "뉴시스",
+   "link": "https://n.news.naver.com/mnews/article/003/0014351300"
+  },
+  {
+   "time": "11-29 11:00",
+   "title": "코트라, 베이징서 K-콘텐츠 수출 상담회…1천140만달러 규모",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261129021400003"
+  },
+  {
+   "time": "11-29 10:58",
+   "title": "35년간 오페라 주역, 원로 테너 안형일 별세…향년 101세",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01436646645650640"
   }
  ]
 }
