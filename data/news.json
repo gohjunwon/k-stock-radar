@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30 11:45",
+ "updatedAt": "2026-11-30 11:59",
  "sources": [
   "네이버 주요뉴스",
   "한국경제",
@@ -18,6 +18,54 @@
   "구글뉴스:신고가 특징주"
  ],
  "catalysts": [
+  {
+   "ts": "2026-11-30T11:52:03+09:00",
+   "date": "2026-11-30",
+   "time": "11:52",
+   "name": "디아이",
+   "code": "003160",
+   "market": "유가",
+   "sector": "측정, 시험, 항해, 제어 및 기타 정밀기기 제조업; 광학기기 제외",
+   "category": "실적",
+   "title": "디아이 2026년 2분기 역대 최대 분기 실적",
+   "desc": "디아이 2026년 2분기 역대 최대 분기 실적 머니터링",
+   "press": "머니터링",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sLXlqYmlPUEhlcjRYWFhtUnNzbXdaTDZ3VDN6VGlpNElsbzZjMlNjcXZZOEVJbjZjTlJRSDRFazk4R2x4QS1yQmVsTlB0UQ?oc=5",
+   "presses": [
+    "머니터링"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sLXlqYmlPUEhlcjRYWFhtUnNzbXdaTDZ3VDN6VGlpNElsbzZjMlNjcXZZOEVJbjZjTlJRSDRFazk4R2x4QS1yQmVsTlB0UQ?oc=5",
+     "press": "머니터링"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-11-30T11:34:57+09:00",
+   "date": "2026-11-30",
+   "time": "11:34",
+   "name": "로보티즈",
+   "code": "108490",
+   "market": "코스닥",
+   "sector": "특수 목적용 기계 제조업",
+   "category": "M&A·투자",
+   "title": "로보티즈, 증설이 실적으로 바뀌는 2027년",
+   "desc": "로보티즈, 증설이 실적으로 바뀌는 2027년 알파경제",
+   "press": "알파경제",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BSXR5cjM2bWpfVklLR3VKaXFPX2RSaXpMYWNtRldzSTI2aHA4dEt1YzlnWHdjaUdEYy00QkZwVENrTk5GT3YyWEJZOXF3cnRpX01JWm1yNXpyY2R0WU1mMzF5SXpvNk95ZHNlaVVB?oc=5",
+   "presses": [
+    "알파경제"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BSXR5cjM2bWpfVklLR3VKaXFPX2RSaXpMYWNtRldzSTI2aHA4dEt1YzlnWHdjaUdEYy00QkZwVENrTk5GT3YyWEJZOXF3cnRpX01JWm1yNXpyY2R0WU1mMzF5SXpvNk95ZHNlaVVB?oc=5",
+     "press": "알파경제"
+    }
+   ],
+   "count": 1
+  },
   {
    "ts": "2026-11-30T11:27:06+09:00",
    "date": "2026-11-30",
@@ -181,7 +229,8 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05RVVPZWdjVExwN1RrT2MtSWp6d0tKTXpvcTJuTmQ5Wm1zdjJ0WUNOUU9lUTZROEpHS0tYblFicXU0OW1TVE5VYlhOWVRwVHpLRGVJRXVkb19LV25TMWZkNGx1SkdvS3QxaHR3ajJuY3lLNjA?oc=5",
    "presses": [
     "데이터투자",
-    "이데일리"
+    "이데일리",
+    "m.edaily.co.kr"
    ],
    "links": [
     {
@@ -304,7 +353,6 @@
     "이투데이",
     "파이낸셜뉴스",
     "뉴시스",
-    "ThinkPool",
     "비즈트리뷴",
     "이데일리"
    ],
@@ -342,15 +390,20 @@
    "press": "뉴스핌",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPMXFLeDJSWlhMSWhxRGF4R0RLaDNDeTlHT3RCSVJYbWc5RHBDU0wwclpFeUdLQ2hOQk9HRmctS0oyRkFYaHozMG9GQlVyMWpVV2RWOV9ORERhSzhi?oc=5",
    "presses": [
-    "뉴스핌"
+    "뉴스핌",
+    "알파경제"
    ],
    "links": [
     {
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPMXFLeDJSWlhMSWhxRGF4R0RLaDNDeTlHT3RCSVJYbWc5RHBDU0wwclpFeUdLQ2hOQk9HRmctS0oyRkFYaHozMG9GQlVyMWpVV2RWOV9ORERhSzhi?oc=5",
      "press": "뉴스핌"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PelpWSERlN01fSjVmVGFBdGpKR2RsQXdDeWVzaVY4NERGT2pMdXBETzBmN2JLdVZrYVZzWjEwMzRvYVY3NGx1ZXE5QWNQUERtaVhpQkZ1eUM5VEFHSEIyNTVSZzN2SUtrdWx0U2ln?oc=5",
+     "press": "알파경제"
     }
    ],
-   "count": 1
+   "count": 2
   },
   {
    "ts": "2026-11-30T09:54:43+09:00",
@@ -668,13 +721,14 @@
     "비즈월드",
     "중앙이코노미뉴스",
     "팝콘뉴스",
+    "이투데이",
     "머니투데이",
     "뉴스투데이",
     "연합인포맥스",
+    "투데이신문",
     "워크투데이",
     "뉴스로드",
     "헤럴드경제",
-    "글로벌에픽",
     "글로벌금융신문",
     "한국경제",
     "데이터투자",
@@ -938,6 +992,30 @@
    "count": 1
   },
   {
+   "ts": "2026-11-30T09:00:00+09:00",
+   "date": "2026-11-30",
+   "time": "09:00",
+   "name": "기가비스",
+   "code": "420770",
+   "market": "코스닥",
+   "sector": "특수 목적용 기계 제조업",
+   "category": "수주·계약",
+   "title": "[김민정 기자의 '코스뽀'] '기판 검사·수리장비' 기가비스 글로벌 AI 반도체 기판 증설 수혜, 수주 급증에 주가 반등 기대",
+   "desc": "[김민정 기자의 '코스뽀'] '기판 검사·수리장비' 기가비스 글로벌 AI 반도체 기판 증설 수혜, 수주 급증에 주가 반등 기대 비즈니스포스트",
+   "press": "비즈니스포스트",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2LU1yaGtnZnFRdXB4Y2YzUDRXY0owRm5tSk5yZ1l1S1IyeG1XUFFLQ0drSFNhdXBvQzhvSHVfU2VDQkdQZ2IzdEtFcGhRZm1zczE0SVFaZGNfZ28wMEVuT2lJMjkzazgzbWhtTVE2M2toVHc?oc=5",
+   "presses": [
+    "비즈니스포스트"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2LU1yaGtnZnFRdXB4Y2YzUDRXY0owRm5tSk5yZ1l1S1IyeG1XUFFLQ0drSFNhdXBvQzhvSHVfU2VDQkdQZ2IzdEtFcGhRZm1zczE0SVFaZGNfZ28wMEVuT2lJMjkzazgzbWhtTVE2M2toVHc?oc=5",
+     "press": "비즈니스포스트"
+    }
+   ],
+   "count": 1
+  },
+  {
    "ts": "2026-11-30T08:54:14+09:00",
    "date": "2026-11-30",
    "time": "08:54",
@@ -989,7 +1067,6 @@
     "머니투데이",
     "한국금융신문",
     "약업신문",
-    "인사이트코리아",
     "Chosunbiz",
     "위키트리",
     "서울경제TV",
@@ -998,7 +1075,6 @@
     "팍스경제TV",
     "바이오타임즈",
     "바이오북미디어",
-    "더파마뉴스",
     "뉴스토마토",
     "이투데이",
     "데일리팜",
@@ -1142,7 +1218,8 @@
     "약업신문",
     "팜뉴스",
     "뉴스핌",
-    "서울경제TV"
+    "서울경제TV",
+    "더파마뉴스"
    ],
    "links": [
     {
@@ -1824,16 +1901,94 @@
  ],
  "headlines": [
   {
+   "time": "11-30 11:57",
+   "title": "\"통합 리더십 없다\" vs \"복당 외치면 배신자\"…국힘 내홍 격화",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02269766645650968"
+  },
+  {
+   "time": "11-30 11:57",
+   "title": "CJ올리브네트웍스, 네이버 초개인화 마케팅 지원 확대",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02266486645650968"
+  },
+  {
+   "time": "11-30 11:55",
+   "title": "확보한 일감과 선별 수주에 주목하는 조선업…투자금 배분이 고민이라면?",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=33898806645650968"
+  },
+  {
+   "time": "11-30 11:53",
+   "title": "[속보]조세소위, '국내생산세액공제에 전기차 포함' 의결",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02263206645650968"
+  },
+  {
+   "time": "11-30 11:53",
+   "title": "\"주기적 감사인 지정제, 투자자 보호 효과 확인 안돼…개선 필요\"",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261130080300008"
+  },
+  {
+   "time": "11-30 11:51",
+   "title": "전북시민단체 \"전주시장, 옛 대한방직 부지 협약 해지해야\"",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261130084600055"
+  },
+  {
+   "time": "11-30 11:48",
+   "title": "차고지에 내려줬다고…흉기 들고 버스회사 찾아간 60대 구속 송치",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02259926645650968"
+  },
+  {
+   "time": "11-30 11:46",
+   "title": "'10년 뒤 서울' 설계한다…오세훈, '창의행정 2.0' 추진",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02256646645650968"
+  },
+  {
+   "time": "11-30 11:44",
+   "title": "국고채 금리 대체로 하락…3년물 장중 연 3.680%",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261130084700008"
+  },
+  {
+   "time": "11-30 11:43",
+   "title": "입대자 급감 속 정신질환 현역면제 문턱 높인다…군인권센터 반발",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02253366645650968"
+  },
+  {
+   "time": "11-30 11:43",
+   "title": "성동구, 금호16구역 재개발 착공…\"정비구역 지정 후 19년만\"",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261130084200004"
+  },
+  {
    "time": "11-30 11:42",
    "title": "토스뱅크, 3분기 누적 순익 992억…지난해 연간 실적 넘어",
    "press": "이데일리",
    "link": "https://www.edaily.co.kr/News/Read?newsId=02250086645650968"
   },
   {
+   "time": "11-30 11:40",
+   "title": "시총 낮아도 흑자기업은 상폐 면한다",
+   "press": "헤럴드경제",
+   "link": "https://n.news.naver.com/mnews/article/016/0002730366"
+  },
+  {
    "time": "11-30 11:38",
    "title": "[게시판] 신한은행, 의료기기 구매 특화 기업대출 상품 출시",
    "press": "연합뉴스",
    "link": "https://www.yna.co.kr/view/AKR20261130083900002"
+  },
+  {
+   "time": "11-30 11:38",
+   "title": "덩치 키우는 증안펀드…“반등 동력보단 심리적 안전판” [증안펀드 자금납입 개시]",
+   "press": "헤럴드경제",
+   "link": "https://n.news.naver.com/mnews/article/016/0002730365"
   },
   {
    "time": "11-30 11:37",
@@ -1852,6 +2007,12 @@
    "title": "신한은행, 기업형 퇴직연금 수수료 인하…\"운영 부담 경감\"",
    "press": "연합뉴스",
    "link": "https://www.yna.co.kr/view/AKR20261130083000002"
+  },
+  {
+   "time": "11-30 11:35",
+   "title": "스타벅스서 5.7호주달러 결제했더니 0.35달러 바로 할인",
+   "press": "헤럴드경제",
+   "link": "https://n.news.naver.com/mnews/article/016/0002730361"
   },
   {
    "time": "11-30 11:34",
@@ -1888,90 +2049,6 @@
    "title": "피노, 최대주주 지분 일부 매각…美 Non-PFE 요건 연내 충족 추진",
    "press": "매일경제",
    "link": "https://www.mk.co.kr/news/stock/12221525"
-  },
-  {
-   "time": "11-30 11:30",
-   "title": "대구시, 내년 노인 일자리 참여자 4만7천407명 모집",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261130080100053"
-  },
-  {
-   "time": "11-30 11:29",
-   "title": "김용수·이병규·박용택도 돌아왔다...LG, 팬들과 '러브기빙데이' 행사",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=02230406645650968"
-  },
-  {
-   "time": "11-30 11:29",
-   "title": "고수들, 삼성전자 보통주 팔고 우선주 샀다 [주식 초고수는 지금]",
-   "press": "서울경제",
-   "link": "https://n.news.naver.com/mnews/article/011/0004687598"
-  },
-  {
-   "time": "11-30 11:28",
-   "title": "증안펀드 규모 확대한다…기존 10.7조원 오늘부터 납입(종합)",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261130074051002"
-  },
-  {
-   "time": "11-30 11:27",
-   "title": "\"월급 300만원? 쏘렌토 미루고, 해외여행 3년에 한 번만\" 전문가 조언",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=02227126645650968"
-  },
-  {
-   "time": "11-30 11:27",
-   "title": "슈피겐코리아, 주당 2.0주 무상증자 결정",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261130078600008"
-  },
-  {
-   "time": "11-30 11:26",
-   "title": "코스피, 증안펀드 기대감에 3%대 강세…3거래일 연속 상승",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261130077500008"
-  },
-  {
-   "time": "11-30 11:26",
-   "title": "현대차, 이승조 재경본부장 대표이사 신규 선임…최영일 사임",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=02220566645650968"
-  },
-  {
-   "time": "11-30 11:26",
-   "title": "서남병원, COPD 평가 1등급…천식 진료지표도 평균 웃돌아",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=02217286645650968"
-  },
-  {
-   "time": "11-30 11:26",
-   "title": "삼성 휴머노이드 예고편에 코스닥 ‘들썩’",
-   "press": "헤럴드경제",
-   "link": "https://n.news.naver.com/mnews/article/016/0002730332"
-  },
-  {
-   "time": "11-30 11:25",
-   "title": "전북은행, 중·고·대학생 180명에 장학금 1억2천만원",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261130079700055"
-  },
-  {
-   "time": "11-30 11:25",
-   "title": "원주시, 일자리 창출 추진단 가동…공공·민간 일자리 확대",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261130080400062"
-  },
-  {
-   "time": "11-30 11:23",
-   "title": "세종 중학교서 흉기난동, 교사 1명 심정지..학생들 귀가조치",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=02214006645650968"
-  },
-  {
-   "time": "11-30 11:23",
-   "title": "대한변협 “형사 성공보수 금지 11년…대법원 판례 변경해야”",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=02210726645650968"
   }
  ]
 }
