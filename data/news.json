@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30 11:37",
+ "updatedAt": "2026-11-30 11:45",
  "sources": [
   "네이버 주요뉴스",
   "한국경제",
@@ -239,7 +239,8 @@
    "presses": [
     "데이터투자",
     "ThinkPool",
-    "디지털투데이"
+    "디지털투데이",
+    "톱스타뉴스"
    ],
    "links": [
     {
@@ -253,9 +254,13 @@
     {
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QZTdwU3Fqa3puYTlXY1hqUFA3ZTA1bmNNdlU4NTR1ZUZtQ3BtSkJOVzhmVnNJdW5PY0ZmNW5FTTNSREt0amh5M0tCZkZzaV9Dek4zUVJ6TklRRmdMMzdWdGUyZVc4dV9sRXE4QzRlV3N5VGJleTMyWFdVWQ?oc=5",
      "press": "디지털투데이"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WS1puTF9EaXpYSEJQSGFib1RoaUhlbW5xU2txc25ZVjdWOGxIM1VfYlh4N1JvRHFEVHN6aDJkV19DV3Z2dGtPMUZjUmZ1dV9fbFF5S0plSXN1cy1TNUtqU0ZJZ05fSEJZMkh6LUF3b1Q2QQ?oc=5",
+     "press": "톱스타뉴스"
     }
    ],
-   "count": 3
+   "count": 4
   },
   {
    "ts": "2026-11-30T10:16:59+09:00",
@@ -299,6 +304,7 @@
     "이투데이",
     "파이낸셜뉴스",
     "뉴시스",
+    "ThinkPool",
     "비즈트리뷴",
     "이데일리"
    ],
@@ -576,15 +582,20 @@
    "press": "데이터투자",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaU2hTelg3c1ZKTDVYallGMHhxUnM1NVNad1poN2tyYXB3QjVaZU1KdVgwSktWM1FscHN2TGVsYWstODl3cElHWjRWY3lEai1uVFpnYUgyT2F5R2NFSUVvdl90VlJLanVOa2tGdUhqLUlIYjg?oc=5",
    "presses": [
-    "데이터투자"
+    "데이터투자",
+    "디지털투데이"
    ],
    "links": [
     {
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaU2hTelg3c1ZKTDVYallGMHhxUnM1NVNad1poN2tyYXB3QjVaZU1KdVgwSktWM1FscHN2TGVsYWstODl3cElHWjRWY3lEai1uVFpnYUgyT2F5R2NFSUVvdl90VlJLanVOa2tGdUhqLUlIYjg?oc=5",
      "press": "데이터투자"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4UUtTZHZ0SEtPT2Fzb2R0NnVqcXVfM2c1UUxzSG90LVdqdFpGLVVhdk1HV1dSbU5oN05nR1ZmYXlYaGNwZVYyWVVnZDZvZVg3VG40dU1SRGYyMC1tMzhsNkpxeG5fTmVGdzg2NzN4bjNzUDRnRXRKWUpjWQ?oc=5",
+     "press": "디지털투데이"
     }
    ],
-   "count": 1
+   "count": 2
   },
   {
    "ts": "2026-11-30T09:51:47+09:00",
@@ -657,13 +668,17 @@
     "비즈월드",
     "중앙이코노미뉴스",
     "팝콘뉴스",
+    "머니투데이",
     "뉴스투데이",
     "연합인포맥스",
+    "워크투데이",
+    "뉴스로드",
     "헤럴드경제",
     "글로벌에픽",
     "글로벌금융신문",
     "한국경제",
     "데이터투자",
+    "뉴스톱",
     "Korea IT Times"
    ],
    "links": [
@@ -750,7 +765,8 @@
    "presses": [
     "남도일보",
     "CBC뉴스",
-    "한국경제"
+    "한국경제",
+    "비즈니스포스트"
    ],
    "links": [
     {
@@ -898,6 +914,30 @@
    "count": 1
   },
   {
+   "ts": "2026-11-30T09:06:00+09:00",
+   "date": "2026-11-30",
+   "time": "09:06",
+   "name": "롯데지주",
+   "code": "004990",
+   "market": "유가",
+   "sector": "기타 금융업",
+   "category": "주주환원",
+   "title": "[모닝 리포트] \"롯데지주, 바이오 성장·주주환원에 재평가 기대\"",
+   "desc": "[모닝 리포트] \"롯데지주, 바이오 성장·주주환원에 재평가 기대\" 뉴스핌",
+   "press": "뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WRkZOV2xOOUItcW80bjdsSTBNSWlHMUtZaEUtaGZHVDNfNkk2dDNQZEVHYWRybUJDZnB3SlB0ZzlnS0EzVkNoZjlFM0tGbWtmZ1lvSkoyVVZqUHo1?oc=5",
+   "presses": [
+    "뉴스핌"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WRkZOV2xOOUItcW80bjdsSTBNSWlHMUtZaEUtaGZHVDNfNkk2dDNQZEVHYWRybUJDZnB3SlB0ZzlnS0EzVkNoZjlFM0tGbWtmZ1lvSkoyVVZqUHo1?oc=5",
+     "press": "뉴스핌"
+    }
+   ],
+   "count": 1
+  },
+  {
    "ts": "2026-11-30T08:54:14+09:00",
    "date": "2026-11-30",
    "time": "08:54",
@@ -939,7 +979,6 @@
     "PRESS9",
     "파이낸셜투데이",
     "메디소비자뉴스",
-    "메디컬헤럴드",
     "뉴스핌",
     "대한경제",
     "뉴스1",
@@ -950,6 +989,7 @@
     "머니투데이",
     "한국금융신문",
     "약업신문",
+    "인사이트코리아",
     "Chosunbiz",
     "위키트리",
     "서울경제TV",
@@ -958,7 +998,6 @@
     "팍스경제TV",
     "바이오타임즈",
     "바이오북미디어",
-    "인사이트코리아",
     "더파마뉴스",
     "뉴스토마토",
     "이투데이",
@@ -1785,10 +1824,58 @@
  ],
  "headlines": [
   {
+   "time": "11-30 11:42",
+   "title": "토스뱅크, 3분기 누적 순익 992억…지난해 연간 실적 넘어",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02250086645650968"
+  },
+  {
+   "time": "11-30 11:38",
+   "title": "[게시판] 신한은행, 의료기기 구매 특화 기업대출 상품 출시",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261130083900002"
+  },
+  {
+   "time": "11-30 11:37",
+   "title": "\"'혁신 역량' 갖춘 여성기업, 매출 4.1배·고용 2.5배 많아\"",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261130081600030"
+  },
+  {
+   "time": "11-30 11:36",
+   "title": "노인일자리로 위기가구 찾아도…공공 돌봄 연계는 미흡",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02243526645650968"
+  },
+  {
+   "time": "11-30 11:35",
+   "title": "신한은행, 기업형 퇴직연금 수수료 인하…\"운영 부담 경감\"",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261130083000002"
+  },
+  {
+   "time": "11-30 11:34",
+   "title": "\"모유수유 장려해야 해서\" 35년째…온라인선 사고 TV홈쇼핑선 못 파는 분유",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02240246645650968"
+  },
+  {
+   "time": "11-30 11:34",
+   "title": "원주시, 12월부터 무실동·원일로 공영주차장 88면 무인 운영",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261130082900062"
+  },
+  {
    "time": "11-30 11:33",
    "title": "삼현, H사 통풍시트용 MOTOR·PCBA 협력사 선정…인도 현지화 본격화",
    "press": "매일경제",
    "link": "https://www.mk.co.kr/news/stock/12221531"
+  },
+  {
+   "time": "11-30 11:33",
+   "title": "해병대, 53년 만에 '별 넷'…육군총장 등 '非육사' 2명 동시 대장 진급(종합)",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02236966645650968"
   },
   {
    "time": "11-30 11:32",
@@ -1813,6 +1900,12 @@
    "title": "김용수·이병규·박용택도 돌아왔다...LG, 팬들과 '러브기빙데이' 행사",
    "press": "이데일리",
    "link": "https://www.edaily.co.kr/News/Read?newsId=02230406645650968"
+  },
+  {
+   "time": "11-30 11:29",
+   "title": "고수들, 삼성전자 보통주 팔고 우선주 샀다 [주식 초고수는 지금]",
+   "press": "서울경제",
+   "link": "https://n.news.naver.com/mnews/article/011/0004687598"
   },
   {
    "time": "11-30 11:28",
@@ -1851,6 +1944,12 @@
    "link": "https://www.edaily.co.kr/News/Read?newsId=02217286645650968"
   },
   {
+   "time": "11-30 11:26",
+   "title": "삼성 휴머노이드 예고편에 코스닥 ‘들썩’",
+   "press": "헤럴드경제",
+   "link": "https://n.news.naver.com/mnews/article/016/0002730332"
+  },
+  {
    "time": "11-30 11:25",
    "title": "전북은행, 중·고·대학생 180명에 장학금 1억2천만원",
    "press": "연합뉴스",
@@ -1873,66 +1972,6 @@
    "title": "대한변협 “형사 성공보수 금지 11년…대법원 판례 변경해야”",
    "press": "이데일리",
    "link": "https://www.edaily.co.kr/News/Read?newsId=02210726645650968"
-  },
-  {
-   "time": "11-30 11:22",
-   "title": "\"AI의 인류 존망 위협론, 심각하게 받아들여야\"",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=02207446645650968"
-  },
-  {
-   "time": "11-30 11:21",
-   "title": "원주시, 2027∼2031년 사회연대경제 발전계획 수립 추진",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261130078800062"
-  },
-  {
-   "time": "11-30 11:21",
-   "title": "교보증권, 글로벌 IP기업 ‘뮤즈엠’ IPO 대표 주관사 선정",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=02204166645650968"
-  },
-  {
-   "time": "11-30 11:20",
-   "title": "저가 매수에 활용할 수 있는 여유자금, 계좌에는 얼마나 남았을까",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=33895526645650968"
-  },
-  {
-   "time": "11-30 11:19",
-   "title": "국힘 \"李대통령, 집값 전망에 장밋빛 딴세상…후안무치 궤변\"",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261130072100001"
-  },
-  {
-   "time": "11-30 11:18",
-   "title": "법무장관 “공소취소, 순리 따라 검사 판단”에…靑 “원론적 입장”",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=02194326645650968"
-  },
-  {
-   "time": "11-30 11:18",
-   "title": "'고추장 라떼' 만든 美개발자 “커피 마시러 뚜레쥬르 오는 고객 많아질 것”",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=02191046645650968"
-  },
-  {
-   "time": "11-30 11:17",
-   "title": "라이콤, 레이저 대공무기 ‘천광’ 양산 수주…작년 매출 31% 규모",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=02187766645650968"
-  },
-  {
-   "time": "11-30 11:17",
-   "title": "신화의 오랜 조력자…이장언 라이브웍스컴퍼니 대표 별세",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=02184486645650968"
-  },
-  {
-   "time": "11-30 11:16",
-   "title": "쿠오카, 신제품 ‘다크 체리럼 오 드 퍼퓸’ 출시",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=02181206645650968"
   }
  ]
 }
