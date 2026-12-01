@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01 18:52",
+ "updatedAt": "2026-12-01 19:16",
  "sources": [
   "네이버 주요뉴스",
   "한국경제",
@@ -1320,30 +1320,6 @@
    "count": 1
   },
   {
-   "ts": "2026-12-01T09:52:56+09:00",
-   "date": "2026-12-01",
-   "time": "09:52",
-   "name": "에스트래픽",
-   "code": "234300",
-   "market": "코스닥",
-   "sector": "컴퓨터 프로그래밍, 시스템 통합 및 관리업",
-   "category": "주주환원",
-   "title": "에스트래픽, 44억원 자사주 소각 결정...\"본업 성장·주주환원 병행\"",
-   "desc": "에스트래픽, 44억원 자사주 소각 결정...\"본업 성장·주주환원 병행\" 팍스경제TV",
-   "press": "팍스경제TV",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zd1JiTlJTMzZzWV8zeF91eDdsZTFsUDdTWlNQbzVveXhQU2NaN3NhaUpud3ljZlNIel9HRC01MGY3cE9iQmxfbkRIb2JoeWdfSGt3ZEgxVFd5dmZyVERPMGJveFo0X1U?oc=5",
-   "presses": [
-    "팍스경제TV"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zd1JiTlJTMzZzWV8zeF91eDdsZTFsUDdTWlNQbzVveXhQU2NaN3NhaUpud3ljZlNIel9HRC01MGY3cE9iQmxfbkRIb2JoeWdfSGt3ZEgxVFd5dmZyVERPMGJveFo0X1U?oc=5",
-     "press": "팍스경제TV"
-    }
-   ],
-   "count": 1
-  },
-  {
    "ts": "2026-12-01T09:49:15+09:00",
    "date": "2026-12-01",
    "time": "09:49",
@@ -1897,7 +1873,6 @@
     "톱스타뉴스",
     "디지털투데이",
     "한스경제",
-    "ThinkPool",
     "뉴스락",
     "브릿지경제"
    ],
@@ -1922,6 +1897,40 @@
    "count": 4
   },
   {
+   "ts": "2026-12-01T08:37:00+09:00",
+   "date": "2026-12-01",
+   "time": "08:37",
+   "name": "에스트래픽",
+   "code": "234300",
+   "market": "코스닥",
+   "sector": "컴퓨터 프로그래밍, 시스템 통합 및 관리업",
+   "category": "주주환원",
+   "title": "에스트래픽, 보유 자사주 전량 소각 결정",
+   "desc": "에스트래픽, 보유 자사주 전량 소각 결정 뉴스핌",
+   "press": "뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82VnNDa3Z4Q0NSVmVzaUZ1RUJCUnF5akR4dEc5UVd3dGZzRmpXV3Z6VDR3YzZ1d053bzIyN3Zwc2YtYTVOQlFLUm1GZXhJaTFzcURiSWp6TzJpakJ0?oc=5",
+   "presses": [
+    "뉴스핌",
+    "팍스경제TV",
+    "스페셜타임스"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82VnNDa3Z4Q0NSVmVzaUZ1RUJCUnF5akR4dEc5UVd3dGZzRmpXV3Z6VDR3YzZ1d053bzIyN3Zwc2YtYTVOQlFLUm1GZXhJaTFzcURiSWp6TzJpakJ0?oc=5",
+     "press": "뉴스핌"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zd1JiTlJTMzZzWV8zeF91eDdsZTFsUDdTWlNQbzVveXhQU2NaN3NhaUpud3ljZlNIel9HRC01MGY3cE9iQmxfbkRIb2JoeWdfSGt3ZEgxVFd5dmZyVERPMGJveFo0X1U?oc=5",
+     "press": "팍스경제TV"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxb3FKbWRDRzcza1pyd2dhNUJyRFFjZnhRclh4N19Lb3RrOTFYNjRHOFd4OVpXYS1xaWxNNlZiZVlXSmVNNDREZURadmRCdmc0MjBxMnpMZ3I4ZmFZdEEtUG9qMVN0WFpLVmlBZ1h3WVg4R1k?oc=5",
+     "press": "스페셜타임스"
+    }
+   ],
+   "count": 3
+  },
+  {
    "ts": "2026-12-01T08:31:00+09:00",
    "date": "2026-12-01",
    "time": "08:31",
@@ -1940,6 +1949,30 @@
    "links": [
     {
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DeDBaM2NzSU5NeC1fWDcwUVh1dGNRUHUxOU9mQmRqc3JjSHFYUnVHaVdIcHIwNEJYem9fNk1ZNG9rU25uYy1SVThhX1lhVE5DZ1g5Yy1sYUstTWlS?oc=5",
+     "press": "뉴스핌"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-12-01T08:31:00+09:00",
+   "date": "2026-12-01",
+   "time": "08:31",
+   "name": "디앤디파마텍",
+   "code": "347850",
+   "market": "코스닥",
+   "sector": "자연과학 및 공학 연구개발업",
+   "category": "기술수출",
+   "title": "[리포트 브리핑]디앤디파마텍, '대규모 기술수출 가능성 및 신규 에셋 임상 개발 진입 주목' Not Rated - 미래에셋증권",
+   "desc": "[리포트 브리핑]디앤디파마텍, '대규모 기술수출 가능성 및 신규 에셋 임상 개발 진입 주목' Not Rated - 미래에셋증권 뉴스핌",
+   "press": "뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyRzZESndwakNnM0VnVXFnQmJIZVY4cVJsS2dlcnl5TER1ZUE4NUE3SmVPdzBrUWlSVXptZU5sZDdFdlU2M2NyNVR3aG5EUElkNEdJbFltWlFEaWJ3?oc=5",
+   "presses": [
+    "뉴스핌"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyRzZESndwakNnM0VnVXFnQmJIZVY4cVJsS2dlcnl5TER1ZUE4NUE3SmVPdzBrUWlSVXptZU5sZDdFdlU2M2NyNVR3aG5EUElkNEdJbFltWlFEaWJ3?oc=5",
      "press": "뉴스핌"
     }
    ],
@@ -2131,43 +2164,87 @@
     }
    ],
    "count": 2
-  },
-  {
-   "ts": "2026-12-01T07:55:19+09:00",
-   "date": "2026-12-01",
-   "time": "07:55",
-   "name": "제일기획",
-   "code": "030000",
-   "market": "유가",
-   "sector": "광고업",
-   "category": "주주환원",
-   "title": "제일기획, 총주주환원율 60% 이상으로 상향…목표가 2.5만원 유지-대신",
-   "desc": "제일기획, 총주주환원율 60% 이상으로 상향…목표가 2.5만원 유지-대신 이데일리",
-   "press": "이데일리",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRlRxekNBcTRvcmhERzVtLUFTM1hMaXVLNzlhNlRuRDNhcUZ3YzU1UG1YWUxQbWxqMC1obUdoREVrY2JvUGJqZlhiOUc4ODNLVjZEUjg5TGZPZUZoOXRIcEFVX1ltOXhPNGtvMGU3U2taemFTVm1FOGxDRVFpdGQtQg?oc=5",
-   "presses": [
-    "이데일리",
-    "이투데이",
-    "뉴스핌"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRlRxekNBcTRvcmhERzVtLUFTM1hMaXVLNzlhNlRuRDNhcUZ3YzU1UG1YWUxQbWxqMC1obUdoREVrY2JvUGJqZlhiOUc4ODNLVjZEUjg5TGZPZUZoOXRIcEFVX1ltOXhPNGtvMGU3U2taemFTVm1FOGxDRVFpdGQtQg?oc=5",
-     "press": "이데일리"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaSkVtbDVRTE81VFF6R0k0TzhPZi1xZm5xMlFyUkNHa2RTMVQydEkzMUZNNmF1LXZhSjJtWFVRTTRmZjd3ejZNcXhudDhPOHNKMElzTw?oc=5",
-     "press": "이투데이"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRbEQ0N3gzMmhWSTdlY0NxbmtRdmJBNlR0MWZkSFd4ZEJJcFVqUnlBaDJoUUxhTW5tQjBqUlEzMUxKYVo1RTNpRUl4VDlpdDdvTldqZzc2Umtremo4?oc=5",
-     "press": "뉴스핌"
-    }
-   ],
-   "count": 3
   }
  ],
  "headlines": [
+  {
+   "time": "12-01 19:11",
+   "title": "복귀한 젠슨 황 또 퇴진설?…\"내년 3월까지 물러날 것\" 파격 전망",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04532966645674256"
+  },
+  {
+   "time": "12-01 19:09",
+   "title": "진보성향 민변도 “조희대 탄핵 추진 중단해야”",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04529686645674256"
+  },
+  {
+   "time": "12-01 19:04",
+   "title": "중국칩 물량 공세·수요 위축…메모리 의존 높은 韓 수출 비상",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04523126645674256"
+  },
+  {
+   "time": "12-01 19:04",
+   "title": "꺾인 낸드값, 정체된 D램…확 당겨진 메모리 정점론",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04526406645674256"
+  },
+  {
+   "time": "12-01 18:59",
+   "title": "AI 수요에 낸드 매출 사상 최대…삼성전자 1위 수성",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04519846645674256"
+  },
+  {
+   "time": "12-01 18:58",
+   "title": "일양약품 우선주, 거래량 미달로 관리종목 지정 우려",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04516566645674256"
+  },
+  {
+   "time": "12-01 18:58",
+   "title": "증안펀드와 코스피 PBR 1배[강남視角]",
+   "press": "파이낸셜뉴스",
+   "link": "https://n.news.naver.com/mnews/article/014/0005612675"
+  },
+  {
+   "time": "12-01 18:57",
+   "title": "반도체 장비 반입 진통에 美통제법까지…삼성·SK '中리스크' 겹겹",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04510006645674256"
+  },
+  {
+   "time": "12-01 18:56",
+   "title": "'모두의 AI' 15일 출격…바우처·데이터 배당 검토",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04506726645674256"
+  },
+  {
+   "time": "12-01 18:55",
+   "title": "AI사이클 꺾일라, 금 사들이는 중앙은행들…불안 키우는 금값 시그널",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04500166645674256"
+  },
+  {
+   "time": "12-01 18:55",
+   "title": "초4 도덕 수업서 \"김일성·김정일 생일 적어라\"…분당 초교 '발칵'",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04503446645674256"
+  },
+  {
+   "time": "12-01 18:50",
+   "title": "美日 이달 나란히 금리 올릴 듯…앤캐리 청산 공포 재연되나",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04496886645674256"
+  },
+  {
+   "time": "12-01 18:49",
+   "title": "13년째 '레베카' 신영숙 “여전히 떨려…가장 경계할 건 익숙함”",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04493606645674256"
+  },
   {
    "time": "12-01 18:37",
    "title": "[단독] 경찰 '악성민원' 4년새 10배…경찰, 전담 상담관 배치한다",
@@ -2205,6 +2282,12 @@
    "link": "https://n.news.naver.com/mnews/article/014/0005612614"
   },
   {
+   "time": "12-01 18:19",
+   "title": "자금 조달 난항에…VIG 유영산업 매각 무산되나[마켓인]",
+   "press": "이데일리",
+   "link": "https://n.news.naver.com/mnews/article/018/0006418472"
+  },
+  {
    "time": "12-01 18:18",
    "title": "베인캐피탈, 타나베파마 亞 사업 매각…주관사에 BofA",
    "press": "매일경제",
@@ -2233,90 +2316,6 @@
    "title": "'세금 깎는 뒷문 열린다?'…주가누르기방지법의 헛점 [B급기자의 B급리포트]",
    "press": "한국경제TV",
    "link": "https://n.news.naver.com/mnews/article/215/0001274634"
-  },
-  {
-   "time": "12-01 18:10",
-   "title": "선관위특검, 내년 1월 4일까지 수사…인력난·윗선 수사는 숙제",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04460806645674256"
-  },
-  {
-   "time": "12-01 18:08",
-   "title": "민간재해예방기관 '안전혁신 어워즈'…우수기관 6곳 시상",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261201176500530"
-  },
-  {
-   "time": "12-01 18:08",
-   "title": "美증시 23시간 거래 열려도…서학개미 변동성 주의보",
-   "press": "서울경제",
-   "link": "https://n.news.naver.com/mnews/article/011/0004688275"
-  },
-  {
-   "time": "12-01 18:05",
-   "title": "아이맥스 쟁탈전 이어 팝콘통 전쟁… ‘듄’·‘어벤져스’ 장외 혈투",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04454246645674256"
-  },
-  {
-   "time": "12-01 18:05",
-   "title": "한화투자증권·KB증권, 토큰증권 사업 협력 맞손",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04450966645674256"
-  },
-  {
-   "time": "12-01 18:02",
-   "title": "예산안 운명 쥔 미래대응기금…통제권·재원 놓고 막판 줄다리기",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04441126645674256"
-  },
-  {
-   "time": "12-01 18:01",
-   "title": "하닉 덜고 삼전 담은 연기금…낙폭 큰 증권株도 ‘사자’",
-   "press": "서울경제",
-   "link": "https://n.news.naver.com/mnews/article/011/0004688265"
-  },
-  {
-   "time": "12-01 18:00",
-   "title": "전주시, 내년 노인일자리 1만3천800여명 모집…8일부터 신청",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261201172400055"
-  },
-  {
-   "time": "12-01 18:00",
-   "title": "607곳 지원에 합격 ‘0곳’…네이버 뉴스제휴 문턱 낮춘다",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04431286645674256"
-  },
-  {
-   "time": "12-01 18:00",
-   "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261201167000011"
-  },
-  {
-   "time": "12-01 17:58",
-   "title": "'외국인 들어오는데 왜 이래'…코스피 '불변의 공식' 깨졌다",
-   "press": "한국경제",
-   "link": "https://n.news.naver.com/mnews/article/015/0005360607"
-  },
-  {
-   "time": "12-01 17:57",
-   "title": "경찰, '황제골프 의혹' 주진우 고소한 李대통령 장남 조사",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04418166645674256"
-  },
-  {
-   "time": "12-01 17:57",
-   "title": "세계문화유산 경주양동마을 근처 야산 산불, 4시간 만에 주불 진화",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04421446645674256"
-  },
-  {
-   "time": "12-01 17:57",
-   "title": "분명히 오를 줄 알았는데…외국인 따라 샀다가 '망연자실'",
-   "press": "한국경제",
-   "link": "https://www.hankyung.com/article/2026120126691"
   }
  ]
 }
