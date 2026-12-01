@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01 19:16",
+ "updatedAt": "2026-12-01 20:13",
  "sources": [
   "네이버 주요뉴스",
   "한국경제",
@@ -329,7 +329,9 @@
    "press": "한국경제",
    "link": "https://www.hankyung.com/article/202612011896i",
    "presses": [
-    "한국경제"
+    "한국경제",
+    "머니투데이",
+    "테크데일리"
    ],
    "links": [
     {
@@ -339,9 +341,17 @@
     {
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRMzI2dHNxTmd1QkY0MDRxNGdVZjB1eU9wN2FuTUtyb3FtQW1jN0ZFWDlOV2V3ZkdtMFdhbXNHZ21icGVxQWxmRzZ1X1c0azhrTkF3MDBycGRhUQ?oc=5",
      "press": "한국경제"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhLUpIaXA5NExieDBxdDNrbHdqM0tUM3ZzZVhKeTJBYVJra0IxbW02Rm5rbnVEbTdlbnNFd2FWUlhXc3F0aXFXWDltbWVkd0hzRnB6LWR3MXV5U1hoVE8zN3Q1Szdlb0RqV21jV9IBckFVX3lxTE12aGFnRndOOXdndTRMWmtyRy1Ec2hhbGVYc1ZuN1lDY3VsNFNqOThRd0pEdktYMHo2dENoc1REX3h5MVZIbmlaUmRLU0tGSElkUS02aV9XVkpfMHZIcVNuRTMzdTVvV2NleTg5VS1UT2Mwdw?oc=5",
+     "press": "머니투데이"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE03MUliaWExR29VWS0tUzZoTngwU0NUVEFqZWZmRDZoY01JVXdFd1RPU2ptUmZpOVdLOUdQUGw0T0dLeVdhNVpqbkZsN1lhMUxyTFVWWWJybUdRR3p2Q0lVdGpJekNqOGxaUC1lQXFkdWJYUdIBckFVX3lxTE03MUliaWExR29VWS0tUzZoTngwU0NUVEFqZWZmRDZoY01JVXdFd1RPU2ptUmZpOVdLOUdQUGw0T0dLeVdhNVpqbkZsN1lhMUxyTFVWWWJybUdRR3p2Q0lVdGpJekNqOGxaUC1lQXFkdWJYUQ?oc=5",
+     "press": "테크데일리"
     }
    ],
-   "count": 2
+   "count": 4
   },
   {
    "ts": "2026-12-01T15:48:21+09:00",
@@ -416,30 +426,6 @@
     {
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83bnA5a191ajJHRFNGb0YyemNGMGFhdjZOc2Zab1J5NEsxdldtLUdKQ2U2bnFHSlctX2I4dm1kSUZYdVVveE0wRENnb28tTXNlXzNTWC1sOUhDdw?oc=5",
      "press": "한국경제"
-    }
-   ],
-   "count": 1
-  },
-  {
-   "ts": "2026-12-01T14:58:29+09:00",
-   "date": "2026-12-01",
-   "time": "14:58",
-   "name": "경동나비엔",
-   "code": "009450",
-   "market": "유가",
-   "sector": "가정용 기기 제조업",
-   "category": "실적",
-   "title": "경동나비엔, 올해도 최대 실적 경신 행보… 껑충 뛴 수익성 ‘눈길’",
-   "desc": "경동나비엔, 올해도 최대 실적 경신 행보… 껑충 뛴 수익성 ‘눈길’ 시사위크",
-   "press": "시사위크",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qWWEwMGJ1NEljUWNRempjRUlSYnBlSHBucmk5d0R4Y3VxTUN1VlRhNWFGLTJrVE5HQ2QzREZsUlJ6WGw5VHVNRTNiaGtoOGVzMS1ZQjF2MlppN0UxZFlpVFc0REdaWkNPdnBNLTRtY9IBb0FVX3lxTE1qWWEwMGJ1NEljUWNRempjRUlSYnBlSHBucmk5d0R4Y3VxTUN1VlRhNWFGLTJrVE5HQ2QzREZsUlJ6WGw5VHVNRTNiaGtoOGVzMS1ZQjF2MlppN0UxZFlpVFc0REdaWkNPdnBNLTRtYw?oc=5",
-   "presses": [
-    "시사위크"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qWWEwMGJ1NEljUWNRempjRUlSYnBlSHBucmk5d0R4Y3VxTUN1VlRhNWFGLTJrVE5HQ2QzREZsUlJ6WGw5VHVNRTNiaGtoOGVzMS1ZQjF2MlppN0UxZFlpVFc0REdaWkNPdnBNLTRtY9IBb0FVX3lxTE1qWWEwMGJ1NEljUWNRempjRUlSYnBlSHBucmk5d0R4Y3VxTUN1VlRhNWFGLTJrVE5HQ2QzREZsUlJ6WGw5VHVNRTNiaGtoOGVzMS1ZQjF2MlppN0UxZFlpVFc0REdaWkNPdnBNLTRtYw?oc=5",
-     "press": "시사위크"
     }
    ],
    "count": 1
@@ -520,6 +506,34 @@
     }
    ],
    "count": 1
+  },
+  {
+   "ts": "2026-12-01T14:43:14+09:00",
+   "date": "2026-12-01",
+   "time": "14:43",
+   "name": "경동나비엔",
+   "code": "009450",
+   "market": "유가",
+   "sector": "가정용 기기 제조업",
+   "category": "실적",
+   "title": "경동나비엔, 올해도 최대 실적 경신 행보… 껑충 뛴 수익성 ‘눈길’",
+   "desc": "경동나비엔, 올해도 최대 실적 경신 행보… 껑충 뛴 수익성 ‘눈길’ 시사위크",
+   "press": "시사위크",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEbEo1Y1BTTU9HRVU5ZjB6N3hXcWFoODFoaWpTWFRWbU01MVUwSENMNDJRdUxEQ2dwWTVxSm5iN1RfMDNqTFhYMjlsa3dxbUhOY0I1eDlBSEVMNzFwNVUzS1FjeFoyRFoyTTZB0gFvQVVfeXFMTWpZYTAwYnU0SWNRY1F6amNFSVJicGVIcG5yaTl3RHhjdXFNQ3VWVGE1YUYtMmtUTkdDZDNERmxSUnpYbDlUdU1FM2Joa2g4ZXMxLVlCMXYyWmk3RTFkWWlUVzRER1paQ092cE0tNG1j?oc=5",
+   "presses": [
+    "시사위크"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEbEo1Y1BTTU9HRVU5ZjB6N3hXcWFoODFoaWpTWFRWbU01MVUwSENMNDJRdUxEQ2dwWTVxSm5iN1RfMDNqTFhYMjlsa3dxbUhOY0I1eDlBSEVMNzFwNVUzS1FjeFoyRFoyTTZB0gFvQVVfeXFMTWpZYTAwYnU0SWNRY1F6amNFSVJicGVIcG5yaTl3RHhjdXFNQ3VWVGE1YUYtMmtUTkdDZDNERmxSUnpYbDlUdU1FM2Joa2g4ZXMxLVlCMXYyWmk3RTFkWWlUVzRER1paQ092cE0tNG1j?oc=5",
+     "press": "시사위크"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qWWEwMGJ1NEljUWNRempjRUlSYnBlSHBucmk5d0R4Y3VxTUN1VlRhNWFGLTJrVE5HQ2QzREZsUlJ6WGw5VHVNRTNiaGtoOGVzMS1ZQjF2MlppN0UxZFlpVFc0REdaWkNPdnBNLTRtY9IBb0FVX3lxTE1qWWEwMGJ1NEljUWNRempjRUlSYnBlSHBucmk5d0R4Y3VxTUN1VlRhNWFGLTJrVE5HQ2QzREZsUlJ6WGw5VHVNRTNiaGtoOGVzMS1ZQjF2MlppN0UxZFlpVFc0REdaWkNPdnBNLTRtYw?oc=5",
+     "press": "시사위크"
+    }
+   ],
+   "count": 2
   },
   {
    "ts": "2026-12-01T14:38:55+09:00",
@@ -738,15 +752,20 @@
    "press": "뉴스톱",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55TUNNbzdHYno3VW1Gamd5S0dFYmtQUGJZN1pYanRJMW1QZGs2aDVMTUtvY0tTN2tfRzJGU1NjWEpaak52SzVodkprWktoVklLT0tVaV9mT2M5N0VHZ1E?oc=5",
    "presses": [
-    "뉴스톱"
+    "뉴스톱",
+    "한경매거진"
    ],
    "links": [
     {
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55TUNNbzdHYno3VW1Gamd5S0dFYmtQUGJZN1pYanRJMW1QZGs2aDVMTUtvY0tTN2tfRzJGU1NjWEpaak52SzVodkprWktoVklLT0tVaV9mT2M5N0VHZ1E?oc=5",
      "press": "뉴스톱"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83eUE3WHk1aVk4Y3BVYU1fM1N6UkJvcnJESHhMb1FQeGZGX3ZkRmRaZUw4Zi1FazhWbHdYaFhSOU5WZ182LWdSeFQ4X3VaMWZwNURlMXJLRkdCdEJEUU5SQmdfQmIwWlEyTDhR?oc=5",
+     "press": "한경매거진"
     }
    ],
-   "count": 1
+   "count": 2
   },
   {
    "ts": "2026-12-01T13:42:36+09:00",
@@ -1766,7 +1785,6 @@
     "비즈니스플러스",
     "거제타임즈",
     "뉴스웍스",
-    "경제투데이",
     "뉴스투데이"
    ],
    "links": [
@@ -1931,6 +1949,30 @@
    "count": 3
   },
   {
+   "ts": "2026-12-01T08:36:00+09:00",
+   "date": "2026-12-01",
+   "time": "08:36",
+   "name": "제일기획",
+   "code": "030000",
+   "market": "유가",
+   "sector": "광고업",
+   "category": "주주환원",
+   "title": "[모닝 리포트] \"제일기획, 자사주 소각에 주주환원 확대\"",
+   "desc": "[모닝 리포트] \"제일기획, 자사주 소각에 주주환원 확대\" 뉴스핌",
+   "press": "뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRbEQ0N3gzMmhWSTdlY0NxbmtRdmJBNlR0MWZkSFd4ZEJJcFVqUnlBaDJoUUxhTW5tQjBqUlEzMUxKYVo1RTNpRUl4VDlpdDdvTldqZzc2Umtremo4?oc=5",
+   "presses": [
+    "뉴스핌"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRbEQ0N3gzMmhWSTdlY0NxbmtRdmJBNlR0MWZkSFd4ZEJJcFVqUnlBaDJoUUxhTW5tQjBqUlEzMUxKYVo1RTNpRUl4VDlpdDdvTldqZzc2Umtremo4?oc=5",
+     "press": "뉴스핌"
+    }
+   ],
+   "count": 1
+  },
+  {
    "ts": "2026-12-01T08:31:00+09:00",
    "date": "2026-12-01",
    "time": "08:31",
@@ -2093,30 +2135,6 @@
    "ts": "2026-12-01T08:00:00+09:00",
    "date": "2026-12-01",
    "time": "08:00",
-   "name": "광동제약",
-   "code": "009290",
-   "market": "유가",
-   "sector": "의약품 제조업",
-   "category": "주주환원",
-   "title": "광동제약, 소각 대신 주식 맞교환…186억 평가손실 '부메랑'",
-   "desc": "광동제약, 소각 대신 주식 맞교환…186억 평가손실 '부메랑' IB토마토",
-   "press": "IB토마토",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1paG5HcC14OWwyYVBZQmpvckRtMTA0bTBMcWhxaF9ickFVZ3c4QzRxUHhTQUpSSjJhanoxeGNsUEt2WDRqUk9VM09MS01Pem9INUhUbFh0VnpYdy1QS0paNDI2WFpWWDFrbkE?oc=5",
-   "presses": [
-    "IB토마토"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1paG5HcC14OWwyYVBZQmpvckRtMTA0bTBMcWhxaF9ickFVZ3c4QzRxUHhTQUpSSjJhanoxeGNsUEt2WDRqUk9VM09MS01Pem9INUhUbFh0VnpYdy1QS0paNDI2WFpWWDFrbkE?oc=5",
-     "press": "IB토마토"
-    }
-   ],
-   "count": 1
-  },
-  {
-   "ts": "2026-12-01T08:00:00+09:00",
-   "date": "2026-12-01",
-   "time": "08:00",
    "name": "와이즈버즈",
    "code": "273060",
    "market": "코스닥",
@@ -2141,181 +2159,177 @@
    "ts": "2026-12-01T08:00:00+09:00",
    "date": "2026-12-01",
    "time": "08:00",
-   "name": "삼성증권",
-   "code": "016360",
+   "name": "광동제약",
+   "code": "009290",
    "market": "유가",
-   "sector": "금융 지원 서비스업",
-   "category": "실적",
-   "title": "[삼성 금융 CEO 전원 유임②] 박종문 삼성증권 사장, 최대 실적에도 수익구조 다변화 과제",
-   "desc": "[삼성 금융 CEO 전원 유임②] 박종문 삼성증권 사장, 최대 실적에도 수익구조 다변화 과제 SR타임스",
-   "press": "SR타임스",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00cE9tdVZOejZaWWJzZVdqQ2JuVEdiTW1rdW1iT0JHZl9XR2RqVC10NHhrUUhVdDdfWkRlUFhGbzI0SEJYNXl6U0hmUG5nYVdUSTgyUGluWWstQ0RNRk5iVWtmVmZOMjJV0gFrQVVfeXFMTV9DWnRZN1Y5OXZlWGVNdVlGVFBSYnc5dnZYNzQ2dWJZV3h3TkF0OEM3WDVOSUw0dVI1OGpWeV9EM3Juc2JQbE1aRy1MbENKa1paLU1OMTZaaC04U2ZEbTd4aklvdUNXN21Yb3M?oc=5",
+   "sector": "의약품 제조업",
+   "category": "주주환원",
+   "title": "광동제약, 소각 대신 주식 맞교환…186억 평가손실 '부메랑'",
+   "desc": "광동제약, 소각 대신 주식 맞교환…186억 평가손실 '부메랑' IB토마토",
+   "press": "IB토마토",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1paG5HcC14OWwyYVBZQmpvckRtMTA0bTBMcWhxaF9ickFVZ3c4QzRxUHhTQUpSSjJhanoxeGNsUEt2WDRqUk9VM09MS01Pem9INUhUbFh0VnpYdy1QS0paNDI2WFpWWDFrbkE?oc=5",
    "presses": [
-    "SR타임스"
+    "IB토마토"
    ],
    "links": [
     {
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00cE9tdVZOejZaWWJzZVdqQ2JuVEdiTW1rdW1iT0JHZl9XR2RqVC10NHhrUUhVdDdfWkRlUFhGbzI0SEJYNXl6U0hmUG5nYVdUSTgyUGluWWstQ0RNRk5iVWtmVmZOMjJV0gFrQVVfeXFMTV9DWnRZN1Y5OXZlWGVNdVlGVFBSYnc5dnZYNzQ2dWJZV3h3TkF0OEM3WDVOSUw0dVI1OGpWeV9EM3Juc2JQbE1aRy1MbENKa1paLU1OMTZaaC04U2ZEbTd4aklvdUNXN21Yb3M?oc=5",
-     "press": "SR타임스"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fQ1p0WTdWOTl2ZVhlTXVZRlRQUmJ3OXZ2WDc0NnViWVd4d05BdDhDN1g1TklMNHVSNThqVnlfRDNybnNiUGxNWkctTGxDSmtaWi1NTjE2WmgtOFNmRG03eGpJb3VDVzdtWG9z0gFrQVVfeXFMTV9DWnRZN1Y5OXZlWGVNdVlGVFBSYnc5dnZYNzQ2dWJZV3h3TkF0OEM3WDVOSUw0dVI1OGpWeV9EM3Juc2JQbE1aRy1MbENKa1paLU1OMTZaaC04U2ZEbTd4aklvdUNXN21Yb3M?oc=5",
-     "press": "SR타임스"
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1paG5HcC14OWwyYVBZQmpvckRtMTA0bTBMcWhxaF9ickFVZ3c4QzRxUHhTQUpSSjJhanoxeGNsUEt2WDRqUk9VM09MS01Pem9INUhUbFh0VnpYdy1QS0paNDI2WFpWWDFrbkE?oc=5",
+     "press": "IB토마토"
     }
    ],
-   "count": 2
+   "count": 1
   }
  ],
  "headlines": [
   {
-   "time": "12-01 19:11",
-   "title": "복귀한 젠슨 황 또 퇴진설?…\"내년 3월까지 물러날 것\" 파격 전망",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04532966645674256"
-  },
-  {
-   "time": "12-01 19:09",
-   "title": "진보성향 민변도 “조희대 탄핵 추진 중단해야”",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04529686645674256"
-  },
-  {
-   "time": "12-01 19:04",
-   "title": "중국칩 물량 공세·수요 위축…메모리 의존 높은 韓 수출 비상",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04523126645674256"
-  },
-  {
-   "time": "12-01 19:04",
-   "title": "꺾인 낸드값, 정체된 D램…확 당겨진 메모리 정점론",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04526406645674256"
-  },
-  {
-   "time": "12-01 18:59",
-   "title": "AI 수요에 낸드 매출 사상 최대…삼성전자 1위 수성",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04519846645674256"
-  },
-  {
-   "time": "12-01 18:58",
-   "title": "일양약품 우선주, 거래량 미달로 관리종목 지정 우려",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04516566645674256"
-  },
-  {
-   "time": "12-01 18:58",
-   "title": "증안펀드와 코스피 PBR 1배[강남視角]",
-   "press": "파이낸셜뉴스",
-   "link": "https://n.news.naver.com/mnews/article/014/0005612675"
-  },
-  {
-   "time": "12-01 18:57",
-   "title": "반도체 장비 반입 진통에 美통제법까지…삼성·SK '中리스크' 겹겹",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04510006645674256"
-  },
-  {
-   "time": "12-01 18:56",
-   "title": "'모두의 AI' 15일 출격…바우처·데이터 배당 검토",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04506726645674256"
-  },
-  {
-   "time": "12-01 18:55",
-   "title": "AI사이클 꺾일라, 금 사들이는 중앙은행들…불안 키우는 금값 시그널",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04500166645674256"
-  },
-  {
-   "time": "12-01 18:55",
-   "title": "초4 도덕 수업서 \"김일성·김정일 생일 적어라\"…분당 초교 '발칵'",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04503446645674256"
-  },
-  {
-   "time": "12-01 18:50",
-   "title": "美日 이달 나란히 금리 올릴 듯…앤캐리 청산 공포 재연되나",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04496886645674256"
-  },
-  {
-   "time": "12-01 18:49",
-   "title": "13년째 '레베카' 신영숙 “여전히 떨려…가장 경계할 건 익숙함”",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04493606645674256"
-  },
-  {
-   "time": "12-01 18:37",
-   "title": "[단독] 경찰 '악성민원' 4년새 10배…경찰, 전담 상담관 배치한다",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04487046645674256"
-  },
-  {
-   "time": "12-01 18:29",
-   "title": "장동혁 빠진 '조작징계' 의총…국힘 갈등 수습 난항",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04480486645674256"
-  },
-  {
-   "time": "12-01 18:26",
-   "title": "국민연금, 노령연금 지급재원 확충…직원 성과급 체불도 해소[마켓인]",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04477206645674256"
-  },
-  {
-   "time": "12-01 18:24",
-   "title": "“머스크가 전기가 ‘많이’ 급하다네요”…한 마디에 韓 전력주도 급등",
-   "press": "매일경제",
-   "link": "https://n.news.naver.com/mnews/article/009/0005771839"
-  },
-  {
-   "time": "12-01 18:22",
-   "title": "올해 국민연금 지급 예산 1조2천500억원 증액…55조7천600억원",
+   "time": "12-01 20:10",
+   "title": "'도현이법' 정무 소위 통과에도…유족 \"핵심 입증 부담 못 덜어\"",
    "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261201177900530"
+   "link": "https://www.yna.co.kr/view/AKR20261201188000062"
   },
   {
-   "time": "12-01 18:20",
-   "title": "현대로템·씨에스윈드, 중공업 지수에서 빠진다",
-   "press": "파이낸셜뉴스",
-   "link": "https://n.news.naver.com/mnews/article/014/0005612614"
-  },
-  {
-   "time": "12-01 18:19",
-   "title": "자금 조달 난항에…VIG 유영산업 매각 무산되나[마켓인]",
+   "time": "12-01 20:08",
+   "title": "오스코텍, 신동준 CFO 대표이사 추가 선임…3인 각자대표 체제 전환",
    "press": "이데일리",
-   "link": "https://n.news.naver.com/mnews/article/018/0006418472"
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04598566645674256"
   },
   {
-   "time": "12-01 18:18",
-   "title": "베인캐피탈, 타나베파마 亞 사업 매각…주관사에 BofA",
-   "press": "매일경제",
-   "link": "https://www.mk.co.kr/news/stock/12223139"
-  },
-  {
-   "time": "12-01 18:18",
-   "title": "[마켓인]자금 조달 난항에…VIG 유영산업 매각 무산되나",
+   "time": "12-01 20:07",
+   "title": "中 대북 영향력 확대, 北 대미 협상력 강화 포석…韓 패싱 우려 커져(1차 수정)",
    "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04470646645674256"
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04601846645674256"
   },
   {
-   "time": "12-01 18:16",
-   "title": "오세희, 소상공인 민생예산 증액 촉구…\"대폭 늘려야\"",
+   "time": "12-01 20:06",
+   "title": "\"얼마나 많이 목숨 잃었을지\"…16평 집에서 쏟아져 나온 동물 152마리",
    "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04467366645674256"
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04595286645674256"
   },
   {
-   "time": "12-01 18:14",
-   "title": "학교 안전망 1272번 뚫렸다…\"담장 높이고 외부인 통제 강화해야\"",
+   "time": "12-01 20:04",
+   "title": "박현주 회장 장남, 미래에셋증권 입사 1년만에 팀장 승진",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261201187100008"
+  },
+  {
+   "time": "12-01 20:02",
+   "title": "\"대중문화예술 시대, '무용의 힘' 빼놓을 수 없죠\"",
    "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04464086645674256"
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04592006645674256"
   },
   {
-   "time": "12-01 18:11",
-   "title": "'세금 깎는 뒷문 열린다?'…주가누르기방지법의 헛점 [B급기자의 B급리포트]",
+   "time": "12-01 19:59",
+   "title": "북미 대화, 中으로 통한다",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04588726645674256"
+  },
+  {
+   "time": "12-01 19:59",
+   "title": "삼전닉스 더 떨어지면 살까 했더니…증권가 뜻밖의 조언",
    "press": "한국경제TV",
-   "link": "https://n.news.naver.com/mnews/article/215/0001274634"
+   "link": "https://n.news.naver.com/mnews/article/215/0001274641"
+  },
+  {
+   "time": "12-01 19:52",
+   "title": "빈자리 많던 관중석, 테이블 놓자 매출 3배…성남FC 국무총리 표창",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04585446645674256"
+  },
+  {
+   "time": "12-01 19:52",
+   "title": "'102억 불법 정치자금 의혹' 전광훈 구속영장 기각…\"도주·증거인멸 우려 낮아\"",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04582166645674256"
+  },
+  {
+   "time": "12-01 19:49",
+   "title": "\"돌반지 팔걸 그랬네\"⋯금 1돈 100만→58만원 '폭락' 왜?",
+   "press": "아이뉴스24",
+   "link": "https://n.news.naver.com/mnews/article/031/0001080247"
+  },
+  {
+   "time": "12-01 19:47",
+   "title": "모두의 아이디어 영예의 대상은 '보이스피싱 예방'",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04575606645674256"
+  },
+  {
+   "time": "12-01 19:47",
+   "title": "\"아무 잘못 없는데\"…'세종 중학교 흉기 피습' 교직원 눈물의 추모",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04572326645674256"
+  },
+  {
+   "time": "12-01 19:47",
+   "title": "국제유가 떨어졌다는데 기름값 왜 이래? 싼 주유소도 여전히 1800원대",
+   "press": "MBN",
+   "link": "https://n.news.naver.com/mnews/article/057/0001980719"
+  },
+  {
+   "time": "12-01 19:46",
+   "title": "김정은 국빈방중에 딸 주애 안보여…대외 후계 공식화 '신중'",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04569046645674256"
+  },
+  {
+   "time": "12-01 19:42",
+   "title": "김정은 첫 국빈 방중, 당·외교 총출동…경제 핵심인사는 안 보여",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04565766645674256"
+  },
+  {
+   "time": "12-01 19:41",
+   "title": "美·中, 정상회담 열흘 만에 또 강대강…K칩 불똥",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04562486645674256"
+  },
+  {
+   "time": "12-01 19:41",
+   "title": "주식 투자한다면 꼭 챙겨야 할 ‘운명의 48시간’…美 금리·반도체 실적·네 마녀의 날, 다 몰렸다 [투자360]",
+   "press": "헤럴드경제",
+   "link": "https://n.news.naver.com/mnews/article/016/0002731186"
+  },
+  {
+   "time": "12-01 19:41",
+   "title": "증안펀드가 실제 시장에 투자되면? ‘삼전·닉스’가 결국 수혜 볼 수 [투자360]",
+   "press": "헤럴드경제",
+   "link": "https://n.news.naver.com/mnews/article/016/0002731185"
+  },
+  {
+   "time": "12-01 19:38",
+   "title": "“증안펀드 가동으로 바닥 지지…FOMC 이후 본격 반등 가능성” [머니닥터 시장진단]",
+   "press": "매일경제",
+   "link": "https://n.news.naver.com/mnews/article/009/0005771871"
+  },
+  {
+   "time": "12-01 19:37",
+   "title": "NC서 25승 거둔 라일리, 뉴욕 메츠와 2년 계약...빅리그 꿈 이룬다",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04559206645674256"
+  },
+  {
+   "time": "12-01 19:37",
+   "title": "우즈는 토머스, 김주형은 셰플러와…절친들과 티샷하는 히어로 월드 챌린지",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04555926645674256"
+  },
+  {
+   "time": "12-01 19:33",
+   "title": "경찰, 쿠팡 '허위 세금계산서' 의혹 수사 착수",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04552646645674256"
+  },
+  {
+   "time": "12-01 19:32",
+   "title": "금통장 잔액 1조 가까이 줄어도…‘금테크’ 열기 여전",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04549366645674256"
+  },
+  {
+   "time": "12-01 19:27",
+   "title": "열차 기다리던 日여대생 참변…격앙된 日 \"중국으로 돌아가라\"",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04546086645674256"
   }
  ]
 }
