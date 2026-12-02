@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03 02:04",
+ "updatedAt": "2026-12-03 02:51",
  "sources": [
   "네이버 주요뉴스",
   "한국경제",
@@ -180,8 +180,7 @@
     "톱스타뉴스",
     "데일리인베스트",
     "이데일리",
-    "디지털투데이",
-    "머니터링"
+    "디지털투데이"
    ],
    "links": [
     {
@@ -255,30 +254,6 @@
     }
    ],
    "count": 2
-  },
-  {
-   "ts": "2026-12-02T16:16:49+09:00",
-   "date": "2026-12-02",
-   "time": "16:16",
-   "name": "기아",
-   "code": "000270",
-   "market": "유가",
-   "sector": "자동차용 엔진 및 자동차 제조업",
-   "category": "실적",
-   "title": "기아는 SUV 타고 역대 최대, 현대차는 뒷걸음…11월 美판매 명암",
-   "desc": "기아는 SUV 타고 역대 최대, 현대차는 뒷걸음…11월 美판매 명암 조세일보",
-   "press": "조세일보",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lNnFQS2NVZ1hfa2oyQU1vMTR1eVdXaGhsTTVNNGlrNGgtYnlWMVhpd3ZtcE0ybUpOSWVWY0xycTF4UVlGb09ia0tmX2hENGdnTkN0VWh0cjJIZGtMV3lQQ0ZTN3pJNGRQNWhYSFFoUWh0UXlf?oc=5",
-   "presses": [
-    "조세일보"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lNnFQS2NVZ1hfa2oyQU1vMTR1eVdXaGhsTTVNNGlrNGgtYnlWMVhpd3ZtcE0ybUpOSWVWY0xycTF4UVlGb09ia0tmX2hENGdnTkN0VWh0cjJIZGtMV3lQQ0ZTN3pJNGRQNWhYSFFoUWh0UXlf?oc=5",
-     "press": "조세일보"
-    }
-   ],
-   "count": 1
   },
   {
    "ts": "2026-12-02T16:14:00+09:00",
@@ -454,6 +429,35 @@
    "count": 1
   },
   {
+   "ts": "2026-12-02T15:08:29+09:00",
+   "date": "2026-12-02",
+   "time": "15:08",
+   "name": "기아",
+   "code": "000270",
+   "market": "유가",
+   "sector": "자동차용 엔진 및 자동차 제조업",
+   "category": "실적",
+   "title": "기아, U.S. 11월 판매로 현대차 제치고 최대 실적 기록",
+   "desc": "기아, U.S. 11월 판매로 현대차 제치고 최대 실적 기록 Traders Union",
+   "press": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZTNrNUZETDlGVW9xSXlfdXpQOVM2QVNUaDMxSHRteHBzdkFhcFdlR25jeDhTV2s3WF94Z0Nnc0xDVWFrbkpXT2tkLUtuUXFJSDZQbmhHZzV5UFNiMWFsYzhqc3FMMXhtR2pPUHNJWTMyS0MwZm9MTXM1UkRYaU9lZjRNeTJPbHF2RWVKbk9n?oc=5",
+   "presses": [
+    "Traders Union",
+    "조세일보"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZTNrNUZETDlGVW9xSXlfdXpQOVM2QVNUaDMxSHRteHBzdkFhcFdlR25jeDhTV2s3WF94Z0Nnc0xDVWFrbkpXT2tkLUtuUXFJSDZQbmhHZzV5UFNiMWFsYzhqc3FMMXhtR2pPUHNJWTMyS0MwZm9MTXM1UkRYaU9lZjRNeTJPbHF2RWVKbk9n?oc=5",
+     "press": "Traders Union"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lNnFQS2NVZ1hfa2oyQU1vMTR1eVdXaGhsTTVNNGlrNGgtYnlWMVhpd3ZtcE0ybUpOSWVWY0xycTF4UVlGb09ia0tmX2hENGdnTkN0VWh0cjJIZGtMV3lQQ0ZTN3pJNGRQNWhYSFFoUWh0UXlf?oc=5",
+     "press": "조세일보"
+    }
+   ],
+   "count": 2
+  },
+  {
    "ts": "2026-12-02T14:41:00+09:00",
    "date": "2026-12-02",
    "time": "14:41",
@@ -575,7 +579,8 @@
    "presses": [
     "이데일리",
     "디지털투데이",
-    "한스경제"
+    "한스경제",
+    "현대경제신문"
    ],
    "links": [
     {
@@ -589,9 +594,13 @@
     {
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vc2hnY2czSVBqM0tmRlYyY3NHTlBhdlhUeXBzMVVDcVNLdXROdk9EUV9oV3JYZmtLZ3FLZ25IaDNzOGN1VTBWUzhGRlpnZDltbi1fYlp3LUY3d3JQeHRCWmlYQVRUQ1hpSUk40gFvQVVfeXFMT0I0dmVNLTRvbWVRQ25tcDMxeW14Vjl4N3A4N3RJVUh6RHVvazVtc21VcElCOVI2YXRpRi0xMFBjcHBwam1FM3cwTTJKZ1JweVZzdjJoczdrSUJ1OUp2REFkRDJXSzlNLWhLb3RTeHVR?oc=5",
      "press": "한스경제"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNaW9IczRXRUx1cDNsWGFfV1NoUlVfSFNCeThxX2ZtZ2ZBbXJOS0xyVUFDaFNUT1ZjaWFWeF9oelI4TjVyRDB0am1BenlKY1NkUTRURXVfTW9pb1VVVU1JNlQweWpsRnox0gFrQVVfeXFMTy1rcjE2NTlIdFJhN1N4UFg3bG9TeUNXVlRnLUJ1ZEdzNlo3VFFZd1NnQS0tRHlsT1NKVjNCMDV4VldSampac0Q0ZG9KUFRUNFBoa0NYV2p5UHltNjZjWk1KMW1TclRZNFJNSjA?oc=5",
+     "press": "현대경제신문"
     }
    ],
-   "count": 3
+   "count": 4
   },
   {
    "ts": "2026-12-02T14:07:42+09:00",
@@ -634,8 +643,7 @@
     "뉴시스",
     "와이드경제",
     "디일렉",
-    "데일리바이트(DAILY BYTE)",
-    "뉴스핌"
+    "데일리바이트(DAILY BYTE)"
    ],
    "links": [
     {
@@ -1060,17 +1068,21 @@
    "title": "이녹스 수주 70억9680만원, 매출 대비 22.07%",
    "desc": "이녹스 수주 70억9680만원, 매출 대비 22.07% 데일리인베스트",
    "press": "데일리인베스트",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kRG9WaGtUeVQ2dFZjdFYzdjFPcEdMSDNyTHBzbHBWLUk4Y1l4QTg2QmNMUlBhUmtlaGZUNE1DLWp5a19OdGJSZjVGdG9FYjFHYWxTUFM0YkMyRDZiWEVGWkpITEk1U1h1WHhsWNIBb0FVX3lxTE1QWExuNTFxRFA1UGRrYktySUY4UEoyRkktYW5nNF9tLWhLWFhuVlltTE9MeHJRS3hFVDFjRElLaXd1QlhlRE91d3ZfMDFQLWJEODlubVhkSXBTWS0zcXNLWTdZcEpOTTNfbzlwZkwxMA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FSjdRaDFyQmhfSmd1RU5SdUNjcHA2X1dLZlNkeHJVV3RfTkR2RHNtRVRFNEx6bzI4aVRIVF92NmN0MFpFaFFoRVFwb2dxSUY4YWI3OFJyTHpQSUZvUGotODZrRk1tcktodHI40gFvQVVfeXFMTVBYTG41MXFEUDVQZGtiS3JJRjhQSjJGSS1hbmc0X20taEtYWG5WWW1MT0x4clFLeEVUMWNESUtpd3VCWGVET3V3dl8wMVAtYkQ4OW5tWGRJcFNZLTNxc0tZN1lwSk5NM19vOXBmTDEw?oc=5",
    "presses": [
     "데일리인베스트"
    ],
    "links": [
     {
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FSjdRaDFyQmhfSmd1RU5SdUNjcHA2X1dLZlNkeHJVV3RfTkR2RHNtRVRFNEx6bzI4aVRIVF92NmN0MFpFaFFoRVFwb2dxSUY4YWI3OFJyTHpQSUZvUGotODZrRk1tcktodHI40gFvQVVfeXFMTVBYTG41MXFEUDVQZGtiS3JJRjhQSjJGSS1hbmc0X20taEtYWG5WWW1MT0x4clFLeEVUMWNESUtpd3VCWGVET3V3dl8wMVAtYkQ4OW5tWGRJcFNZLTNxc0tZN1lwSk5NM19vOXBmTDEw?oc=5",
+     "press": "데일리인베스트"
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kRG9WaGtUeVQ2dFZjdFYzdjFPcEdMSDNyTHBzbHBWLUk4Y1l4QTg2QmNMUlBhUmtlaGZUNE1DLWp5a19OdGJSZjVGdG9FYjFHYWxTUFM0YkMyRDZiWEVGWkpITEk1U1h1WHhsWNIBb0FVX3lxTE1QWExuNTFxRFA1UGRrYktySUY4UEoyRkktYW5nNF9tLWhLWFhuVlltTE9MeHJRS3hFVDFjRElLaXd1QlhlRE91d3ZfMDFQLWJEODlubVhkSXBTWS0zcXNLWTdZcEpOTTNfbzlwZkwxMA?oc=5",
      "press": "데일리인베스트"
     }
    ],
-   "count": 1
+   "count": 2
   },
   {
    "ts": "2026-12-02T12:05:00+09:00",
@@ -1235,17 +1247,21 @@
    "title": "[휴머노이드 양산의 조건⑤] 포스코퓨처엠·현대오토에버 계약서로 본 로봇 수주 셈법",
    "desc": "[휴머노이드 양산의 조건⑤] 포스코퓨처엠·현대오토에버 계약서로 본 로봇 수주 셈법 뉴스로드",
    "press": "뉴스로드",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JbmozMVRrUzhLelJiZURVZGd3R0FyQjFoMUpqY1NHZE9adkczQmNZQXl3aEtMeGp3MGpqc0w3UlpOeFZ1RGFkZC1uWkx1UDR2QWtuT2hwTWFIWVBNdDdDeDJwdDZwbEdZZm9B0gFvQVVfeXFMUGFad25FeWdZZGNqalRvNFVTQkZWa3lqTWxVOGlIbkIxRm5qUy0wQWZ1T1BYeFFpLUxBNTVWM2pVX0ZqWGJXY3ktRFl6aWhoOGlEX0NEOExMemZPenJuN19NTVotSG9vai1sb19uT0Zz?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UN0dVS2lNcWNobXRfWElsRWtTWlNMQ203ZWl1MHo1c0I3VEt0eUI5Q2NGYTBkaXRISTFDbGpuMmFFTTF6S3N3VEo0OF92YktKVEpyWGZNZk81UWR0TFMzSXFlMHBLcU1zODVXR9IBb0FVX3lxTFBhWnduRXlnWWRjampUbzRVU0JGVmt5ak1sVThpSG5CMUZualMtMEFmdU9QWHhRaS1MQTU1VjNqVV9GalhiV2N5LURZemloaDhpRF9DRDhMTHpmT3pybjdfTU1aLUhvb2otbG9fbk9Gcw?oc=5",
    "presses": [
     "뉴스로드"
    ],
    "links": [
     {
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UN0dVS2lNcWNobXRfWElsRWtTWlNMQ203ZWl1MHo1c0I3VEt0eUI5Q2NGYTBkaXRISTFDbGpuMmFFTTF6S3N3VEo0OF92YktKVEpyWGZNZk81UWR0TFMzSXFlMHBLcU1zODVXR9IBb0FVX3lxTFBhWnduRXlnWWRjampUbzRVU0JGVmt5ak1sVThpSG5CMUZualMtMEFmdU9QWHhRaS1MQTU1VjNqVV9GalhiV2N5LURZemloaDhpRF9DRDhMTHpmT3pybjdfTU1aLUhvb2otbG9fbk9Gcw?oc=5",
+     "press": "뉴스로드"
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JbmozMVRrUzhLelJiZURVZGd3R0FyQjFoMUpqY1NHZE9adkczQmNZQXl3aEtMeGp3MGpqc0w3UlpOeFZ1RGFkZC1uWkx1UDR2QWtuT2hwTWFIWVBNdDdDeDJwdDZwbEdZZm9B0gFvQVVfeXFMUGFad25FeWdZZGNqalRvNFVTQkZWa3lqTWxVOGlIbkIxRm5qUy0wQWZ1T1BYeFFpLUxBNTVWM2pVX0ZqWGJXY3ktRFl6aWhoOGlEX0NEOExMemZPenJuN19NTVotSG9vai1sb19uT0Zz?oc=5",
      "press": "뉴스로드"
     }
    ],
-   "count": 1
+   "count": 2
   },
   {
    "ts": "2026-12-02T10:48:49+09:00",
@@ -1329,9 +1345,13 @@
     {
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yU0ktUUZNeFo0eE9sUXR5Ukx3dElVTUZtSzM2U0hHTkxyMnVwSzYwdEJMOEdnbXNxZW9QcDRhLXVJc0pCa05RNk9vRVNXNFZNVi1yTkVEVEpfdzRxMHg0VlJ3UHFmOWFuSTdv0gFvQVVfeXFMUF8xYmEtZ055UzRGQUtXVUlrXzllSndSR0VmdXIyRjhiUkw2Y3EzelhTZHZQRklxYTZUUlhJMzZjamhwVnFVeDlmMFFiS2FqaHBZMkEyT3lQdjRnYy1RNWVsVGVlclV4YXZ2YnZhUVc0?oc=5",
      "press": "데일리인베스트"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iWWxQU2JyWU9EbjlHTUNDakxldnNFZm5lMzMzQmtBcWxlOGJJRU1MUE00cnNKU1R1MUdXb0V5c1BQUUNfRHV0cEJaN1JFWGJFRWxNZlBKMl91UU5UdXpvVS1QTHgyR0V3VWxyTtIBb0FVX3lxTFBfMWJhLWdOeVM0RkFLV1VJa185ZUp3UkdFZnVyMkY4YlJMNmNxM3pYU2R2UEZJcWE2VFJYSTM2Y2pocFZxVXg5ZjBRYkthamhwWTJBMk95UHY0Z2MtUTVlbFRlZXJVeGF2dmJ2YVFXNA?oc=5",
+     "press": "데일리인베스트"
     }
    ],
-   "count": 3
+   "count": 4
   },
   {
    "ts": "2026-12-02T10:22:20+09:00",
@@ -1981,6 +2001,30 @@
    "count": 1
   },
   {
+   "ts": "2026-12-02T08:26:14+09:00",
+   "date": "2026-12-02",
+   "time": "08:26",
+   "name": "셀트리온",
+   "code": "068270",
+   "market": "유가",
+   "sector": "기초 의약물질 제조업",
+   "category": "기술수출",
+   "title": "피노바이오, 셀트리온 임상 1상 순항에 스위스 알렌티스 기술이전까지 플랫폼 사업화 가속",
+   "desc": "피노바이오, 셀트리온 임상 1상 순항에 스위스 알렌티스 기술이전까지 플랫폼 사업화 가속 아이알팜",
+   "press": "아이알팜",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5b1gyay14WG5Yd0dLbTdTQ1o4cXM0dFh0ak54VWZKYnRZeDVfNGZxWEdGcnZ6WFhSWldJaXVzWjA4YWRveHJhMGJFUDBiSDZ1U1NyU3ZkRGl4amttWVJUcVhDamRfNlk?oc=5",
+   "presses": [
+    "아이알팜"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5b1gyay14WG5Yd0dLbTdTQ1o4cXM0dFh0ak54VWZKYnRZeDVfNGZxWEdGcnZ6WFhSWldJaXVzWjA4YWRveHJhMGJFUDBiSDZ1U1NyU3ZkRGl4amttWVJUcVhDamRfNlk?oc=5",
+     "press": "아이알팜"
+    }
+   ],
+   "count": 1
+  },
+  {
    "ts": "2026-12-02T08:25:42+09:00",
    "date": "2026-12-02",
    "time": "08:25",
@@ -2147,33 +2191,39 @@
     }
    ],
    "count": 1
-  },
-  {
-   "ts": "2026-12-02T07:05:32+09:00",
-   "date": "2026-12-02",
-   "time": "07:05",
-   "name": "성우하이텍",
-   "code": "015750",
-   "market": "코스닥",
-   "sector": "자동차 신품 부품 제조업",
-   "category": "주주환원",
-   "title": "성우하이텍, 자사주 8407주 소각 결정",
-   "desc": "성우하이텍, 자사주 8407주 소각 결정 비건뉴스",
-   "press": "비건뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHQVQ0MUNxQ28wTGlabzJsU1lQckFqaklIYmsxTEIwOWU4dF9fX2NkSWo5SjVjeV9RakJBdFBpczdXN1lRdHFpbGE4bVFtczNiUXRsQTFZb1E5ZUFJRlJ5N1B6OHkxZw?oc=5",
-   "presses": [
-    "비건뉴스"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHQVQ0MUNxQ28wTGlabzJsU1lQckFqaklIYmsxTEIwOWU4dF9fX2NkSWo5SjVjeV9RakJBdFBpczdXN1lRdHFpbGE4bVFtczNiUXRsQTFZb1E5ZUFJRlJ5N1B6OHkxZw?oc=5",
-     "press": "비건뉴스"
-    }
-   ],
-   "count": 1
   }
  ],
  "headlines": [
+  {
+   "time": "12-03 02:30",
+   "title": "버핏 “내 인생 최고의 투자” 생전 극찬한 비야디…17년 만에 10조원 ‘잭팟’",
+   "press": "서울경제",
+   "link": "https://n.news.naver.com/mnews/article/011/0004688799"
+  },
+  {
+   "time": "12-03 02:21",
+   "title": "버크셔해서웨이, 버핏 사망 이후 부족한 점 개선해야-모닝스타",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01128326645674912"
+  },
+  {
+   "time": "12-03 02:18",
+   "title": "AWS·앤트로픽, 온프레미스 클로드 동맹 확대…소버린 AI 시장 공략",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01125046645674912"
+  },
+  {
+   "time": "12-03 02:10",
+   "title": "[美특징주]로켓컴퍼니즈, S&P500지수 편입 기대감에 상승",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01121766645674912"
+  },
+  {
+   "time": "12-03 02:06",
+   "title": "美국무 \"엔비디아 칩 中 갔다면 책임 따져야\"…트럼프 '감싸기'와 온도차",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01118486645674912"
+  },
   {
    "time": "12-03 01:59",
    "title": "[美특징주]모더나, 급등…UBS 글로벌 컨퍼런스 발표 기대",
@@ -2293,36 +2343,6 @@
    "title": "[속보]'역대 최대' 825조 내년도 예산안 국회 본회의 통과",
    "press": "이데일리",
    "link": "https://www.edaily.co.kr/News/Read?newsId=04805206645674584"
-  },
-  {
-   "time": "12-02 23:41",
-   "title": "SSG랜더스, 에레디아 대신 홈런과 도루 겸비한 하인즈 영입",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04801926645674584"
-  },
-  {
-   "time": "12-02 23:40",
-   "title": "“피지컬 AI가 진짜 소버린 AI”…제조업 기반 한국에 기회",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04795366645674584"
-  },
-  {
-   "time": "12-02 23:40",
-   "title": "미래기금 견제 담았지만…\"선심성\" 지적사업은 밀실협상 속 증액",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04792086645674584"
-  },
-  {
-   "time": "12-02 23:39",
-   "title": "[1보] '사상 최대' 825조 규모 내년도 예산안, 국회 본회의 통과",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261202182600001"
-  },
-  {
-   "time": "12-02 23:39",
-   "title": "KLPGA 홍보모델 팬이 뽑는다..일주일간 온라인 투표 진행",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04788806645674584"
   }
  ]
 }
