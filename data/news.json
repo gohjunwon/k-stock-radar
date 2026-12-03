@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04 06:14",
+ "updatedAt": "2026-12-04 06:49",
  "sources": [
   "네이버 주요뉴스",
   "한국경제",
@@ -18,6 +18,54 @@
   "구글뉴스:신고가 특징주"
  ],
  "catalysts": [
+  {
+   "ts": "2026-12-04T06:10:00+09:00",
+   "date": "2026-12-04",
+   "time": "06:10",
+   "name": "삼성E&A",
+   "code": "028050",
+   "market": "유가",
+   "sector": "건축기술, 엔지니어링 및 관련 기술 서비스업",
+   "category": "수주·계약",
+   "title": "삼성E&A, 신규수주 17조·수주잔고 27조 돌파 ‘사상 최대’...중동 잭팟·삼성전자 투자 쌍끌이",
+   "desc": "삼성E&A, 신규수주 17조·수주잔고 27조 돌파 ‘사상 최대’...중동 잭팟·삼성전자 투자 쌍끌이 소비자가 만드는 신문",
+   "press": "소비자가 만드는 신문",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yWHJra1J6ODZtNThMU0RLT0QyaGpTb21uSkhadWFnMDZZYXllN1EtMU5tT0dQX3JkUUFySWNJUVktUHljWnNzd1BiMzRRSng0WlVwc0hiVGNyUlZUM0J0dkItcDRaNnh6UW5vRUNJUEZSbzQ?oc=5",
+   "presses": [
+    "소비자가 만드는 신문"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yWHJra1J6ODZtNThMU0RLT0QyaGpTb21uSkhadWFnMDZZYXllN1EtMU5tT0dQX3JkUUFySWNJUVktUHljWnNzd1BiMzRRSng0WlVwc0hiVGNyUlZUM0J0dkItcDRaNnh6UW5vRUNJUEZSbzQ?oc=5",
+     "press": "소비자가 만드는 신문"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-12-04T05:42:30+09:00",
+   "date": "2026-12-04",
+   "time": "05:42",
+   "name": "로보티즈",
+   "code": "108490",
+   "market": "코스닥",
+   "sector": "특수 목적용 기계 제조업",
+   "category": "실적",
+   "title": "\"로보티즈, 증설·고부가 제품 확대로 흑자 전환…목표가↑\"",
+   "desc": "\"로보티즈, 증설·고부가 제품 확대로 흑자 전환…목표가↑\" 머니투데이",
+   "press": "머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ydFJ1VUEwMHV2a2ZFamZVNFdxZVJSZFRDQlpVZFRocU56Tldac1lidW9QQVA1QnNkWkNsLWpxVldTV0xfNWNLZnBrNW1pNmdIemU0LWFXZ2hucjZLUkVMMGVOMGszRkd50gFuQVVfeXFMUFRCcHRnbW1qVjVEc1RBcThVWXh4SEJjWHliM3hUSHNRRmxDa1RQcDhQeTV5TE95LWE0eEFFY3lxSTA2S2FRclJyQU9nQ0o5aUNQYmJiWWZycFpFLV8zcHRyMjQwYTNzenVsaEFtVkE?oc=5",
+   "presses": [
+    "머니투데이"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ydFJ1VUEwMHV2a2ZFamZVNFdxZVJSZFRDQlpVZFRocU56Tldac1lidW9QQVA1QnNkWkNsLWpxVldTV0xfNWNLZnBrNW1pNmdIemU0LWFXZ2hucjZLUkVMMGVOMGszRkd50gFuQVVfeXFMUFRCcHRnbW1qVjVEc1RBcThVWXh4SEJjWHliM3hUSHNRRmxDa1RQcDhQeTV5TE95LWE0eEFFY3lxSTA2S2FRclJyQU9nQ0o5aUNQYmJiWWZycFpFLV8zcHRyMjQwYTNzenVsaEFtVkE?oc=5",
+     "press": "머니투데이"
+    }
+   ],
+   "count": 1
+  },
   {
    "ts": "2026-12-04T03:33:43+09:00",
    "date": "2026-12-04",
@@ -171,8 +219,8 @@
    "market": "유가",
    "sector": "건물 건설업",
    "category": "실적",
-   "title": "나란히 흑자전환했는데…동부·금호건설 엇갈린 재무 성적표",
-   "desc": "나란히 흑자전환했는데…동부·금호건설 엇갈린 재무 성적표 한국금융신문",
+   "title": "나란히 흑자전환한 동부·금호건설…재무구조 개선에 속도",
+   "desc": "나란히 흑자전환한 동부·금호건설…재무구조 개선에 속도 한국금융신문",
    "press": "한국금융신문",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wOEhNUGZhdnU0c0d3S0ZMTTVHU2hJZmdSREYzdjFianlycy1BSHJrbUNKbE4tYXlIUmlodEF1QW1JanVLcGZHNER2R2JmRERHVWNvZFBiQ2FLTUI1eEkwR0xhVTZnS0xzZ3JTOFZxYUZYUHNialRqcGh3WDk?oc=5",
    "presses": [
@@ -480,7 +528,7 @@
     "매일타임즈",
     "빅데이터뉴스",
     "팝콘뉴스",
-    "https://www.koreasprint.com/",
+    "경기시사투데이",
     "내외뉴스통신",
     "이코리아",
     "파이낸셜신문",
@@ -1979,17 +2027,17 @@
    "title": "[약업분석] 바이넥스, 3분기 영업손익 흑자전환…누적 영업손실 167억원",
    "desc": "[약업분석] 바이넥스, 3분기 영업손익 흑자전환…누적 영업손실 167억원 약업닷컴",
    "press": "약업닷컴",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93THRIWHhxdlotNWQ5YU83ekYzZVBGVHQybkUzZi1ENF8wRFl5czRwOTBhS25KSjZJQlh4V0VwTFgyUEw3UTB2bXQzektuamp2THB2NGxSbTVMd2VoZjlsbzZmcmhXeWZuNlVyLWd1MDRKWjNxTWMw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaeTBkcEl6ZkNZNk5rMWhaS0hhQncyOXdsUTdySzlrc2FadnpjVUVVTWM0cHotT3FlS2ZoSWVkckd2TXdGU1ozRFNPMUFoRmNRajRCUUpMVkRwQ3pLQXAydTk2ZFlDdw?oc=5",
    "presses": [
     "약업닷컴"
    ],
    "links": [
     {
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93THRIWHhxdlotNWQ5YU83ekYzZVBGVHQybkUzZi1ENF8wRFl5czRwOTBhS25KSjZJQlh4V0VwTFgyUEw3UTB2bXQzektuamp2THB2NGxSbTVMd2VoZjlsbzZmcmhXeWZuNlVyLWd1MDRKWjNxTWMw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaeTBkcEl6ZkNZNk5rMWhaS0hhQncyOXdsUTdySzlrc2FadnpjVUVVTWM0cHotT3FlS2ZoSWVkckd2TXdGU1ozRFNPMUFoRmNRajRCUUpMVkRwQ3pLQXAydTk2ZFlDdw?oc=5",
      "press": "약업닷컴"
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaeTBkcEl6ZkNZNk5rMWhaS0hhQncyOXdsUTdySzlrc2FadnpjVUVVTWM0cHotT3FlS2ZoSWVkckd2TXdGU1ozRFNPMUFoRmNRajRCUUpMVkRwQ3pLQXAydTk2ZFlDdw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93THRIWHhxdlotNWQ5YU83ekYzZVBGVHQybkUzZi1ENF8wRFl5czRwOTBhS25KSjZJQlh4V0VwTFgyUEw3UTB2bXQzektuamp2THB2NGxSbTVMd2VoZjlsbzZmcmhXeWZuNlVyLWd1MDRKWjNxTWMw?oc=5",
      "press": "약업닷컴"
     },
     {
@@ -2229,77 +2277,57 @@
     }
    ],
    "count": 1
-  },
-  {
-   "ts": "2026-12-03T09:06:53+09:00",
-   "date": "2026-12-03",
-   "time": "09:06",
-   "name": "코나아이",
-   "code": "052400",
-   "market": "코스닥",
-   "sector": "소프트웨어 개발 및 공급업",
-   "category": "급등·특징주",
-   "title": "[특징주] 코나아이, 2.6조원 지역화폐 수혜 기대…상한가",
-   "desc": "[특징주] 코나아이, 2.6조원 지역화폐 수혜 기대…상한가 에너지경제신문",
-   "press": "에너지경제신문",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxd0hPTzBnVkExRHBkN1pkd29pSDJWS2JRNURlbmxqX1ZJTXd0QTM1VUN6TFQ3MjB2VlEwdUswbnh0LTBNbjJsU3M2Y2M0SWRaclZVQ2R1c1Jqdlk?oc=5",
-   "presses": [
-    "에너지경제신문",
-    "Chosunbiz",
-    "브릿지경제",
-    "매일경제",
-    "머니투데이",
-    "뉴스핌",
-    "한스경제",
-    "비즈니스포스트",
-    "شبكة تواصل الإخبارية"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxd0hPTzBnVkExRHBkN1pkd29pSDJWS2JRNURlbmxqX1ZJTXd0QTM1VUN6TFQ3MjB2VlEwdUswbnh0LTBNbjJsU3M2Y2M0SWRaclZVQ2R1c1Jqdlk?oc=5",
-     "press": "에너지경제신문"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNzRaZVB1V1BEbncyd1hPREFyREoxdjJUVUpUb19RZTBPaVdISmxrOTVmZV91QmhXNjBxbExkeHc5em1NOHN1bFJiVFJHUGpjN05vcEVxWWcxc1NMempqT1J4ZkFUMTFYYnNMTERBMVl4dVhzakstSUhKazRnWVZFTjdZejhwbnlM0gGcAUFVX3lxTE5YQUtSeTVVS1lxS1V2NHRnR3ZVVHFvY0RFQjZ3OXVtMXZaX1ZnbjFWVEZxUzJ6ZnVoRUltZXp2cXVOUVhDTVNRc0RwZHlkSVQ4Yi1PTG9qazliRmkzS1BfUHNkQ0RocnF2X1VpQ21UVmxzV2RHeEQxS2o0ak1rTUpiNTU1dm12R1VucTlOQVdEQ19FQzB2NmRWbkdHRg?oc=5",
-     "press": "Chosunbiz"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DcUVxNVZtbmNtWUFIbmVQSmc2WG1BOFFaaWJ5ZVFjemhkY2ZUTFhkZno4UUJfYk5lVmNINERncGJDaXg4UWRzdTVKQ2E4ZHM4NVR5YUdLNDJCQQ?oc=5",
-     "press": "브릿지경제"
-    },
-    {
-     "url": "https://www.mk.co.kr/news/stock/12224784",
-     "press": "매일경제"
-    }
-   ],
-   "count": 4
-  },
-  {
-   "ts": "2026-12-03T09:04:39+09:00",
-   "date": "2026-12-03",
-   "time": "09:04",
-   "name": "인투셀",
-   "code": "287840",
-   "market": "코스닥",
-   "sector": "자연과학 및 공학 연구개발업",
-   "category": "기술수출",
-   "title": "인투셀, 파이프라인 10개로 확대…조기 기술이전 속도전",
-   "desc": "인투셀, 파이프라인 10개로 확대…조기 기술이전 속도전 서울경제TV",
-   "press": "서울경제TV",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kdUEtRUZZNzk2Sks3NG9hRmY4TDY1b1had19SV29UaUJuQkdQOW1MRFZtTzBscGxkZUdrWGM4TVpDLTAyWG0tNDFyNTVMOWYydXJZWG1qSWQ3WEI0YjhtaEJNU2c?oc=5",
-   "presses": [
-    "서울경제TV"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kdUEtRUZZNzk2Sks3NG9hRmY4TDY1b1had19SV29UaUJuQkdQOW1MRFZtTzBscGxkZUdrWGM4TVpDLTAyWG0tNDFyNTVMOWYydXJZWG1qSWQ3WEI0YjhtaEJNU2c?oc=5",
-     "press": "서울경제TV"
-    }
-   ],
-   "count": 1
   }
  ],
  "headlines": [
+  {
+   "time": "12-04 06:36",
+   "title": "\"소방관은 꿀 맞다\"…악플에 현직 소방관이 권한 '이것'",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01597366645675240"
+  },
+  {
+   "time": "12-04 06:34",
+   "title": "조정장 거친 뉴욕증시…JP모간이 꼽은 12월 '원픽' 3선 [ 월가 IB리포트 ]",
+   "press": "한국경제TV",
+   "link": "https://n.news.naver.com/mnews/article/215/0001274964"
+  },
+  {
+   "time": "12-04 06:33",
+   "title": "트럼프 \"젠슨 황 만한 사람 없어…의회, 큰 문제 없으면 조사 끝내야\"",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01561286645675240"
+  },
+  {
+   "time": "12-04 06:31",
+   "title": "20만전자·130만닉스 회복…\"6천피 탈환 시 우상향 지속\" [분석+]",
+   "press": "한국경제",
+   "link": "https://n.news.naver.com/mnews/article/015/0005361820"
+  },
+  {
+   "time": "12-04 06:27",
+   "title": "[전문의 칼럼] “어깨가 아파 팔을 들기 힘들다면?”... 단순 근육통 아닌 석회성건염 의심",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01544886645675240"
+  },
+  {
+   "time": "12-04 06:26",
+   "title": "젠슨황 \"앨리스황과 성적 관계, 올해초까지…사랑한 사이 아냐\"",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01548166645675240"
+  },
+  {
+   "time": "12-04 06:20",
+   "title": "AI 보안 충격에도 나스닥 소폭 상승…마이크론·AMD 급등[월가 업&다운]",
+   "press": "한국경제",
+   "link": "https://www.hankyung.com/article/202612048627i"
+  },
+  {
+   "time": "12-04 06:08",
+   "title": "[속보]美증시 혼조 마감…AI발 암호 해독 공포에 비트코인 급락",
+   "press": "이데일리",
+   "link": "https://n.news.naver.com/mnews/article/018/0006420014"
+  },
   {
    "time": "12-04 06:05",
    "title": "AGF 앞두고 불꽃 튀는 ‘블루 아카이브’ 옛 동료들",
@@ -2308,7 +2336,7 @@
   },
   {
    "time": "12-04 06:05",
-   "title": "지식 쌓기보다 '공부 태도' 길러…매년 특목고생 배출하는 시골中",
+   "title": "3년간 매일 '이것' 쓰게 했더니…특목고생 배출하는 시골中",
    "press": "이데일리",
    "link": "https://www.edaily.co.kr/News/Read?newsId=01348086645675240"
   },
@@ -2323,12 +2351,6 @@
    "title": "학예회 연습이 뭐길래…아이 머리카락까지 뜯었다는 교사",
    "press": "이데일리",
    "link": "https://www.edaily.co.kr/News/Read?newsId=01331686645675240"
-  },
-  {
-   "time": "12-04 06:03",
-   "title": "[속보]美증시 혼조 마감…AI발 암호 해독 공포에 비트코인 급락",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01328406645675240"
   },
   {
    "time": "12-04 06:01",
@@ -2407,48 +2429,6 @@
    "title": "실적 쌓기에 갇힌 K관광…비즈니스 관점으로 정책 전환해야",
    "press": "이데일리",
    "link": "https://www.edaily.co.kr/News/Read?newsId=01295606645675240"
-  },
-  {
-   "time": "12-04 06:00",
-   "title": "KTX에 내리면 막막…외국인이 본 지역관광",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01292326645675240"
-  },
-  {
-   "time": "12-04 06:00",
-   "title": "방한객 2000만명 돌파했지만…관광기금은 '2조' 빚더미",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01289046645675240"
-  },
-  {
-   "time": "12-04 06:00",
-   "title": "LPGA '톱5' 50회…우승보다 빛난 성과",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01285766645675240"
-  },
-  {
-   "time": "12-04 06:00",
-   "title": "증시 급락에 증권사 3분기 순익 60% 급감…3.1조원 줄어",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261203185300002"
-  },
-  {
-   "time": "12-04 06:00",
-   "title": "\"13억 모았다\" 아내와 동반 퇴사 뒤...연봉 '절반'에 재취업, 왜",
-   "press": "머니투데이",
-   "link": "https://n.news.naver.com/mnews/article/008/0005450658"
-  },
-  {
-   "time": "12-04 05:57",
-   "title": "[단독] “1년만에 136억, 100% 먹었습니다”…신한증권 ‘행운의 투자’ 뭐길래",
-   "press": "매일경제",
-   "link": "https://n.news.naver.com/mnews/article/009/0005773185"
-  },
-  {
-   "time": "12-04 05:56",
-   "title": "[마켓인]첨단기업 찾아 나선 중국 자본…韓 자본시장에 '러브콜'",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01282486645675240"
   }
  ]
 }
