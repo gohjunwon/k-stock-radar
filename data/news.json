@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04 19:37",
+ "updatedAt": "2026-12-04 19:50",
  "sources": [
   "네이버 주요뉴스",
   "한국경제",
@@ -62,6 +62,54 @@
     {
      "url": "https://www.edaily.co.kr/News/Read?newsId=04175446645675240",
      "press": "이데일리"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-12-04T18:01:16+09:00",
+   "date": "2026-12-04",
+   "time": "18:01",
+   "name": "삼성전자",
+   "code": "005930",
+   "market": "유가",
+   "sector": "통신 및 방송 장비 제조업",
+   "category": "수주·계약",
+   "title": "삼성전자·애플 D램 장기공급계약 초읽기",
+   "desc": "삼성전자·애플 D램 장기공급계약 초읽기 매일경제",
+   "press": "매일경제",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tR0RwaHE3b2plYVMySVVZQVNBa19hY21za0VKV0U1bEE1cUF0SnhrdTItdm1MZW9keFV1XzNDbVc3R1IzQXpzV3pfVmZjV0FXX01FZGJn?oc=5",
+   "presses": [
+    "매일경제"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tR0RwaHE3b2plYVMySVVZQVNBa19hY21za0VKV0U1bEE1cUF0SnhrdTItdm1MZW9keFV1XzNDbVc3R1IzQXpzV3pfVmZjV0FXX01FZGJn?oc=5",
+     "press": "매일경제"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-12-04T17:53:21+09:00",
+   "date": "2026-12-04",
+   "time": "17:53",
+   "name": "로보티즈",
+   "code": "108490",
+   "market": "코스닥",
+   "sector": "특수 목적용 기계 제조업",
+   "category": "실적",
+   "title": "\"로보티즈, 증설·고부가 제품 확대로 흑자 전환…목표가↑\"",
+   "desc": "\"로보티즈, 증설·고부가 제품 확대로 흑자 전환…목표가↑\" 머니투데이",
+   "press": "머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ydFJ1VUEwMHV2a2ZFamZVNFdxZVJSZFRDQlpVZFRocU56Tldac1lidW9QQVA1QnNkWkNsLWpxVldTV0xfNWNLZnBrNW1pNmdIemU0LWFXZ2hucjZLUkVMMGVOMGszRkd50gFuQVVfeXFMUFRCcHRnbW1qVjVEc1RBcThVWXh4SEJjWHliM3hUSHNRRmxDa1RQcDhQeTV5TE95LWE0eEFFY3lxSTA2S2FRclJyQU9nQ0o5aUNQYmJiWWZycFpFLV8zcHRyMjQwYTNzenVsaEFtVkE?oc=5",
+   "presses": [
+    "머니투데이"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ydFJ1VUEwMHV2a2ZFamZVNFdxZVJSZFRDQlpVZFRocU56Tldac1lidW9QQVA1QnNkWkNsLWpxVldTV0xfNWNLZnBrNW1pNmdIemU0LWFXZ2hucjZLUkVMMGVOMGszRkd50gFuQVVfeXFMUFRCcHRnbW1qVjVEc1RBcThVWXh4SEJjWHliM3hUSHNRRmxDa1RQcDhQeTV5TE95LWE0eEFFY3lxSTA2S2FRclJyQU9nQ0o5aUNQYmJiWWZycFpFLV8zcHRyMjQwYTNzenVsaEFtVkE?oc=5",
+     "press": "머니투데이"
     }
    ],
    "count": 1
@@ -198,17 +246,21 @@
    "title": "BGF에코머티리얼즈, 최대주주 보유비율 77.33%…자사주 소각으로 71.65%서 상승",
    "desc": "BGF에코머티리얼즈, 최대주주 보유비율 77.33%…자사주 소각으로 71.65%서 상승 파이낸스투데이",
    "press": "파이낸스투데이",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YOWdzU21CR0FWNUs2NVhQZ2tBNUNhTHpsMFNHRWtGdmZNYm4xOTdIRl9VOXZhQmhkUWdWX1MtWkxydHViQ3hPZ0tDd2JEZzNYWUFpclZwVUdOek40X2RaeWZCUFJRa1oxM0V1NQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03UVJXeGxncWk3Qi1sUnhuSFNFYmxuZHIzbUZ0Zm1Id1U5VVpxWXUzY05ucTRKeWNYaEhEaHh6Q0NzSzRucHZwbzlXQjhRY1BpemozTlpNaHJCaTkzRFVkT3J6Sk5BcVdRSXVn?oc=5",
    "presses": [
     "파이낸스투데이"
    ],
    "links": [
     {
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03UVJXeGxncWk3Qi1sUnhuSFNFYmxuZHIzbUZ0Zm1Id1U5VVpxWXUzY05ucTRKeWNYaEhEaHh6Q0NzSzRucHZwbzlXQjhRY1BpemozTlpNaHJCaTkzRFVkT3J6Sk5BcVdRSXVn?oc=5",
+     "press": "파이낸스투데이"
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YOWdzU21CR0FWNUs2NVhQZ2tBNUNhTHpsMFNHRWtGdmZNYm4xOTdIRl9VOXZhQmhkUWdWX1MtWkxydHViQ3hPZ0tDd2JEZzNYWUFpclZwVUdOek40X2RaeWZCUFJRa1oxM0V1NQ?oc=5",
      "press": "파이낸스투데이"
     }
    ],
-   "count": 1
+   "count": 2
   },
   {
    "ts": "2026-12-04T16:22:00+09:00",
@@ -2129,57 +2181,39 @@
     }
    ],
    "count": 4
-  },
-  {
-   "ts": "2026-12-04T08:27:20+09:00",
-   "date": "2026-12-04",
-   "time": "08:27",
-   "name": "이마트",
-   "code": "139480",
-   "market": "유가",
-   "sector": "종합 소매업",
-   "category": "정책·수혜",
-   "title": "신한증권 \"이마트 등, 홈플러스 반사수혜…'비중확대' 유지\"",
-   "desc": "(서울=연합뉴스) 고은지 기자 = 신한투자증권은 4일 \"홈플러스 동일 상권 내 경쟁사들의 직접적인 수혜가 기대된다\"며 유통업종에 대해 투자의견 ...",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261204024900008",
-   "presses": [
-    "연합뉴스"
-   ],
-   "links": [
-    {
-     "url": "https://www.yna.co.kr/view/AKR20261204024900008",
-     "press": "연합뉴스"
-    }
-   ],
-   "count": 1
-  },
-  {
-   "ts": "2026-12-04T08:27:04+09:00",
-   "date": "2026-12-04",
-   "time": "08:27",
-   "name": "LG전자",
-   "code": "066570",
-   "market": "유가",
-   "sector": "통신 및 방송 장비 제조업",
-   "category": "급등·특징주",
-   "title": "'이족보행 로봇' 공개에 TV 재편설까지…LG전자 8% 급등 [종목+]",
-   "desc": "",
-   "press": "한국경제",
-   "link": "https://www.hankyung.com/article/2026120487106",
-   "presses": [
-    "한국경제"
-   ],
-   "links": [
-    {
-     "url": "https://www.hankyung.com/article/2026120487106",
-     "press": "한국경제"
-    }
-   ],
-   "count": 1
   }
  ],
  "headlines": [
+  {
+   "time": "12-04 19:46",
+   "title": "[포토] 제설시설·장비 점검하는 최동민 동대문구청장",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04277126645675240"
+  },
+  {
+   "time": "12-04 19:41",
+   "title": "'즉시연금' 분쟁 마무리…생보사 370억 보상·300억 기금조성",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261204169200002"
+  },
+  {
+   "time": "12-04 19:40",
+   "title": "F&F \"센트로이드서 테일러메이드 주식양도 통지…우선매수 검토\"",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261204168700030"
+  },
+  {
+   "time": "12-04 19:39",
+   "title": "쿠팡이츠, 한집배달비 할인 종료…지역별 890∼1천490원 적용",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261204165300030"
+  },
+  {
+   "time": "12-04 19:38",
+   "title": "[포토] 농협-쿠팡이츠, 연말 장보기 할인 프로모션",
+   "press": "이데일리",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04273846645675240"
+  },
   {
    "time": "12-04 19:32",
    "title": "[포토] 서리풀뮤직페스티벌 성공 개최 감사패 수여",
@@ -2299,36 +2333,6 @@
    "title": "日 키옥시아, 18조원 자사주 매입…美 ADS 상장도 추진",
    "press": "한국경제",
    "link": "https://n.news.naver.com/mnews/article/015/0005362198"
-  },
-  {
-   "time": "12-04 18:55",
-   "title": "고양은평선 일산연장 '확정'…고양시 철도사업 정부계획에 대거 반영",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04208246645675240"
-  },
-  {
-   "time": "12-04 18:41",
-   "title": "여전한 노노갈등 속 새 임단협…삼성전자, 더 커진 보상 딜레마",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04204966645675240"
-  },
-  {
-   "time": "12-04 18:41",
-   "title": "美 전력망 투자 기대에 폭등한 전력기기주…다음 주 ETF 수급 희비 갈린다 [투자360]",
-   "press": "헤럴드경제",
-   "link": "https://n.news.naver.com/mnews/article/016/0002732808"
-  },
-  {
-   "time": "12-04 18:38",
-   "title": "암 치료 후보물질 찾고 의사 진료 돕는다…구글, 의료 AI 확대",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04201686645675240"
-  },
-  {
-   "time": "12-04 18:32",
-   "title": "[속보]전국 법원장들 \"재판독립 침해하는 부당한 탄핵 단호히 반대\"",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04198406645675240"
   }
  ]
 }
