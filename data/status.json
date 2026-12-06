@@ -1,6 +1,6 @@
 {
- "checkedAt": "2026-12-06 16:45",
- "updatedAt": "2026-12-06 16:45",
+ "checkedAt": "2026-12-07 02:58",
+ "updatedAt": "2026-12-07 02:58",
  "mode": "news",
  "failed": [],
  "fullAt": "2026-12-04 19:37",
@@ -32,22 +32,22 @@
   },
   {
    "name": "구글뉴스:공급계약 체결",
-   "count": 42,
+   "count": 48,
    "ok": true
   },
   {
    "name": "구글뉴스:수주 계약",
-   "count": 42,
+   "count": 37,
    "ok": true
   },
   {
    "name": "구글뉴스:임상 성공",
-   "count": 11,
+   "count": 15,
    "ok": true
   },
   {
    "name": "구글뉴스:품목허가",
-   "count": 9,
+   "count": 10,
    "ok": true
   },
   {
@@ -57,22 +57,22 @@
   },
   {
    "name": "구글뉴스:자사주 소각",
-   "count": 21,
+   "count": 42,
    "ok": true
   },
   {
    "name": "구글뉴스:최대 실적",
-   "count": 54,
+   "count": 52,
    "ok": true
   },
   {
    "name": "구글뉴스:흑자전환",
-   "count": 24,
+   "count": 28,
    "ok": true
   },
   {
    "name": "구글뉴스:상한가 특징주",
-   "count": 1,
+   "count": 2,
    "ok": true
   },
   {
@@ -81,5 +81,5 @@
    "ok": true
   }
  ],
- "newsUpdatedAt": "2026-12-06 16:45"
+ "newsUpdatedAt": "2026-12-07 02:57"
 }
