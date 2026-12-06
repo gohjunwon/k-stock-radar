@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06 03:07",
+ "updatedAt": "2026-12-06 09:12",
  "sources": [
   "네이버 주요뉴스",
   "한국경제",
@@ -18,6 +18,78 @@
   "구글뉴스:신고가 특징주"
  ],
  "catalysts": [
+  {
+   "ts": "2026-12-06T08:49:30+09:00",
+   "date": "2026-12-06",
+   "time": "08:49",
+   "name": "현대건설",
+   "code": "000720",
+   "market": "유가",
+   "sector": "토목 건설업",
+   "category": "수주·계약",
+   "title": "현대건설, 5.5조원 규모 압구정3구역 도급계약 체결…‘압구정 현대’ 재건축 본궤도",
+   "desc": "현대건설, 5.5조원 규모 압구정3구역 도급계약 체결…‘압구정 현대’ 재건축 본궤도 더퍼블릭",
+   "press": "더퍼블릭",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wZ3NFZ3BwNVBQcHZEX0ZOaFFZdlQ0RWVfUFlvMm05azJmOVhxeXFPREJISDIwbU9DMU1xdWFidGdseDA3WDhGOGxYSUo2dVpKWlJiTnVLdzlXZzM1M01oQ0l6Ri1KNm9VZnU00gFvQVVfeXFMT2Y2b2hyLXdDRGxtNmVuVlNsaEtkTFZLd1VIblZHQ1Z3M0tocVVRVFVNNTFYMkZITndrWHJ5UUg4MnBhRFVQVGo2bEZQejJOR2p0VnRseVQ1NFg4d29NRnpKRlFab0VSMzJfVjVfa2lN?oc=5",
+   "presses": [
+    "더퍼블릭"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wZ3NFZ3BwNVBQcHZEX0ZOaFFZdlQ0RWVfUFlvMm05azJmOVhxeXFPREJISDIwbU9DMU1xdWFidGdseDA3WDhGOGxYSUo2dVpKWlJiTnVLdzlXZzM1M01oQ0l6Ri1KNm9VZnU00gFvQVVfeXFMT2Y2b2hyLXdDRGxtNmVuVlNsaEtkTFZLd1VIblZHQ1Z3M0tocVVRVFVNNTFYMkZITndrWHJ5UUg4MnBhRFVQVGo2bEZQejJOR2p0VnRseVQ1NFg4d29NRnpKRlFab0VSMzJfVjVfa2lN?oc=5",
+     "press": "더퍼블릭"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-12-06T08:00:00+09:00",
+   "date": "2026-12-06",
+   "time": "08:00",
+   "name": "HLB",
+   "code": "028300",
+   "market": "코스닥",
+   "sector": "의료용품 및 기타 의약 관련제품 제조업",
+   "category": "주주환원",
+   "title": "[핀포인트] [HLB] 합병 후 자기주식 375억 딜레마…소각도 매각도 난관",
+   "desc": "[핀포인트] [HLB] 합병 후 자기주식 375억 딜레마…소각도 매각도 난관 DealSite경제TV",
+   "press": "DealSite경제TV",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xNWR2RkdSaFE0M3ZrSUdrNUJPbHdza2FFWWtIOW1GVFhFZUluWXhudGZZYjY4V1FpV1hHOVBIS2FoTmliYmZZaHN0aFhkd3FIQkQ2RDZB?oc=5",
+   "presses": [
+    "DealSite경제TV"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xNWR2RkdSaFE0M3ZrSUdrNUJPbHdza2FFWWtIOW1GVFhFZUluWXhudGZZYjY4V1FpV1hHOVBIS2FoTmliYmZZaHN0aFhkd3FIQkQ2RDZB?oc=5",
+     "press": "DealSite경제TV"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-12-06T06:00:00+09:00",
+   "date": "2026-12-06",
+   "time": "06:00",
+   "name": "펌텍코리아",
+   "code": "251970",
+   "market": "코스닥",
+   "sector": "플라스틱제품 제조업",
+   "category": "M&A·투자",
+   "title": "펌텍코리아 K뷰티 수출 고공행진에 웃는다, 이도훈 증설 카드 주효하며 최대 매출 눈앞",
+   "desc": "펌텍코리아 K뷰티 수출 고공행진에 웃는다, 이도훈 증설 카드 주효하며 최대 매출 눈앞 비즈니스포스트",
+   "press": "비즈니스포스트",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oTWxhMEdGWkNILXhESmRuU3JUTGg4eFpxWk5Gek5oVFVTWlJWVnZ0V05CSDc5RGdTWmJiTW1ndk9tQkZWckUzUUc2U2V3eUgwOGJaRGcycTNIQmFhSmcxNXE3aHpmYmFRTjlPZTk2VQ?oc=5",
+   "presses": [
+    "비즈니스포스트"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oTWxhMEdGWkNILXhESmRuU3JUTGg4eFpxWk5Gek5oVFVTWlJWVnZ0V05CSDc5RGdTWmJiTW1ndk9tQkZWckUzUUc2U2V3eUgwOGJaRGcycTNIQmFhSmcxNXE3aHpmYmFRTjlPZTk2VQ?oc=5",
+     "press": "비즈니스포스트"
+    }
+   ],
+   "count": 1
+  },
   {
    "ts": "2026-12-06T00:00:23+09:00",
    "date": "2026-12-06",
@@ -38,6 +110,30 @@
     {
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5VE9pWVQxbWhDamV1TmZJZloyRFN4TjJsclFDR2hRaE1sQzNKWkxMSUUtVFVZQURnRHVDRXpwajNnak5CMVg1eDNPVEJXNUUyaEo1SmFobHp6N1BfekMxTWQ2Yw?oc=5",
      "press": "더구루"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-12-05T23:55:37+09:00",
+   "date": "2026-12-05",
+   "time": "23:55",
+   "name": "KTcs",
+   "code": "058850",
+   "market": "유가",
+   "sector": "기타 정보 서비스업",
+   "category": "주주환원",
+   "title": "[속보] KTcs, 정규장 이후 애프터마켓서 급등…자사주 346만주 소각·주주환원 정책 발표",
+   "desc": "[속보] KTcs, 정규장 이후 애프터마켓서 급등…자사주 346만주 소각·주주환원 정책 발표 CBC뉴스",
+   "press": "CBC뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT3lQSS0tODBNX0ZGZC00RDhQWTJKbnNiWFhkMEFFVHZTNXIwT1AtR2hOcS1aVFFGWDc3MDhhaG5RMndKWVFmbFJqRXY4b3phSW5zdWRtZTA0VnRVYXJkNmpzaG56d09LWFZnWHc1NGNuTnluWnRBTE1fRXBIZkxXVTJlOE5YQXZuMkFB?oc=5",
+   "presses": [
+    "CBC뉴스"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT3lQSS0tODBNX0ZGZC00RDhQWTJKbnNiWFhkMEFFVHZTNXIwT1AtR2hOcS1aVFFGWDc3MDhhaG5RMndKWVFmbFJqRXY4b3phSW5zdWRtZTA0VnRVYXJkNmpzaG56d09LWFZnWHc1NGNuTnluWnRBTE1fRXBIZkxXVTJlOE5YQXZuMkFB?oc=5",
+     "press": "CBC뉴스"
     }
    ],
    "count": 1
@@ -283,6 +379,30 @@
    "count": 1
   },
   {
+   "ts": "2026-12-05T10:00:00+09:00",
+   "date": "2026-12-05",
+   "time": "10:00",
+   "name": "삼성바이오로직스",
+   "code": "207940",
+   "market": "유가",
+   "sector": "기초 의약물질 제조업",
+   "category": "수주·계약",
+   "title": "삼성바이오로직스, 알테오젠 ‘아이럭스비’ 원료의약품 위탁생산 수주",
+   "desc": "삼성바이오로직스, 알테오젠 ‘아이럭스비’ 원료의약품 위탁생산 수주 서울경제TV",
+   "press": "서울경제TV",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VYXBPWkpnQnk4ajVYY29NYnVraEdGSVh1X0JZcXluU0pkLWdFLWRnUXcyNTBZVlBrOHpSUlJBdG5oaDRMZEZFTkZLN3JvTWxlWHFFOHg1dGR0cnRpbmNFanRLdEI?oc=5",
+   "presses": [
+    "서울경제TV"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VYXBPWkpnQnk4ajVYY29NYnVraEdGSVh1X0JZcXluU0pkLWdFLWRnUXcyNTBZVlBrOHpSUlJBdG5oaDRMZEZFTkZLN3JvTWxlWHFFOHg1dGR0cnRpbmNFanRLdEI?oc=5",
+     "press": "서울경제TV"
+    }
+   ],
+   "count": 1
+  },
+  {
    "ts": "2026-12-05T09:30:00+09:00",
    "date": "2026-12-05",
    "time": "09:30",
@@ -329,263 +449,158 @@
     }
    ],
    "count": 1
-  },
-  {
-   "ts": "2026-12-05T09:10:15+09:00",
-   "date": "2026-12-05",
-   "time": "09:10",
-   "name": "한올바이오파마",
-   "code": "009420",
-   "market": "유가",
-   "sector": "의약품 제조업",
-   "category": "임상·허가",
-   "title": "[ET특징주] 한올바이오파마, 류마티스 치료제 임상 성공… 주가 26% 급등",
-   "desc": "[ET특징주] 한올바이오파마, 류마티스 치료제 임상 성공… 주가 26% 급등 전자신문",
-   "press": "전자신문",
-   "link": "https://news.google.com/rss/articles/CBMi1gZBVV95cUxPLUpqSWtfYzR4ZE52bGd0Q2w2Q3ZoLXYxMFp1WGU1SkljLUlUUnRFRjdaYmZra2Uyb3V2NWlkMWNXQXBEd1hZNm5Yc3hMbkRmYUZ3Q3BhZzFYZXZiQUVXa1JfWGRFdGJtUE1tRXBIUkt4cTBSOWRLNFl1dWowN3JNWjB0STVyT3d4V2ZUZHhpNXp5OGlNMDNUNGZfU0RxRG9ua19RTlZVY2ZzRDFJOVA5TWt4VXhkS0Y1ZldUR3VPd2RzX1Byc2tKMDRYci0tOVJLbC1TellNWkFKRzlTb202WFJsOXBWWFlKM1JOT2VzWFZrQkRnOWQ4dmRtZnI1R0lCLTctMEdTYjFnckNQQjVSNHE2XzVtUk9fWlZhX2JtOWRJTUQtQ0paOTdzY2ZhNG1BUnZKcTZEemN1bXZmSzZYb2F2TVpJbHJESnd4ZEdub3o2X2Jhc291endjUDI0eHVoSi0wWHU5RFg2ZVVZMnpLaTBXVFVrVkZEMnlUNWFYdE9pNjJXR0ozWWNpelI1QWE5ZW00OTBocXV0Q2J5ZnJXbVJUWFNRN2VQOU5nYVp5XzQxZ1FfUFlZU2s0cE9rX0hKRjRHbWxhMFEyOWpVS1VVUjM3S2ZGUEw5cnZDVWlFeVhtYUpuMXk5eEg3MV90Vk5NS2NWazE3dG1KTExPOTlMam1OVXBhZHBOdmpQWkJlaHR1ZTJqVGk2a19YMWJPd2IwWkx3SWhGWjhEUlRSSjdocmJhQUtVdFM2VVlBeWJ5el85Q3RQU051ZFBvUlAyUnV4Q2Z4Vi14U0RIeU94cjVtVXk3U3ZMR1E4clZJVEhxUXpKSzlfSkh6YktRdGFYN1l0bW5ucVJlYlhqYzBndEVUQUV4b3JoQ3ByT0ZSdTVGSWxCNVU3VzhQWVNBRkx1UlFvZkhpcjNzUV9mS3BwMVFwa29IbHB1eG01UXFNcGRSby1PUTBGVy1zVU9YTllfTndVY0ppcmhQZXFsdTlEbF9VRGVBYnhHYlBYUFFFSlVzNlBiSC1UZURfTEVTblFhZnNXMTN4UXFQLUx1OUpzbGw1aHpKSkstb2d6dzJyZkpGU011bFBjaEtPOGM1YUJtMGgxSTBvX0thUW1zTTd1NjFLZFRucGV1dw?oc=5",
-   "presses": [
-    "전자신문"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMi1gZBVV95cUxPLUpqSWtfYzR4ZE52bGd0Q2w2Q3ZoLXYxMFp1WGU1SkljLUlUUnRFRjdaYmZra2Uyb3V2NWlkMWNXQXBEd1hZNm5Yc3hMbkRmYUZ3Q3BhZzFYZXZiQUVXa1JfWGRFdGJtUE1tRXBIUkt4cTBSOWRLNFl1dWowN3JNWjB0STVyT3d4V2ZUZHhpNXp5OGlNMDNUNGZfU0RxRG9ua19RTlZVY2ZzRDFJOVA5TWt4VXhkS0Y1ZldUR3VPd2RzX1Byc2tKMDRYci0tOVJLbC1TellNWkFKRzlTb202WFJsOXBWWFlKM1JOT2VzWFZrQkRnOWQ4dmRtZnI1R0lCLTctMEdTYjFnckNQQjVSNHE2XzVtUk9fWlZhX2JtOWRJTUQtQ0paOTdzY2ZhNG1BUnZKcTZEemN1bXZmSzZYb2F2TVpJbHJESnd4ZEdub3o2X2Jhc291endjUDI0eHVoSi0wWHU5RFg2ZVVZMnpLaTBXVFVrVkZEMnlUNWFYdE9pNjJXR0ozWWNpelI1QWE5ZW00OTBocXV0Q2J5ZnJXbVJUWFNRN2VQOU5nYVp5XzQxZ1FfUFlZU2s0cE9rX0hKRjRHbWxhMFEyOWpVS1VVUjM3S2ZGUEw5cnZDVWlFeVhtYUpuMXk5eEg3MV90Vk5NS2NWazE3dG1KTExPOTlMam1OVXBhZHBOdmpQWkJlaHR1ZTJqVGk2a19YMWJPd2IwWkx3SWhGWjhEUlRSSjdocmJhQUtVdFM2VVlBeWJ5el85Q3RQU051ZFBvUlAyUnV4Q2Z4Vi14U0RIeU94cjVtVXk3U3ZMR1E4clZJVEhxUXpKSzlfSkh6YktRdGFYN1l0bW5ucVJlYlhqYzBndEVUQUV4b3JoQ3ByT0ZSdTVGSWxCNVU3VzhQWVNBRkx1UlFvZkhpcjNzUV9mS3BwMVFwa29IbHB1eG01UXFNcGRSby1PUTBGVy1zVU9YTllfTndVY0ppcmhQZXFsdTlEbF9VRGVBYnhHYlBYUFFFSlVzNlBiSC1UZURfTEVTblFhZnNXMTN4UXFQLUx1OUpzbGw1aHpKSkstb2d6dzJyZkpGU011bFBjaEtPOGM1YUJtMGgxSTBvX0thUW1zTTd1NjFLZFRucGV1dw?oc=5",
-     "press": "전자신문"
-    }
-   ],
-   "count": 1
-  },
-  {
-   "ts": "2026-12-05T07:01:02+09:00",
-   "date": "2026-12-05",
-   "time": "07:01",
-   "name": "올릭스",
-   "code": "226950",
-   "market": "코스닥",
-   "sector": "자연과학 및 공학 연구개발업",
-   "category": "임상·허가",
-   "title": "[임상 업데이트] 올릭스, 탈모치료제 2a상 첫 환자 투여 완료",
-   "desc": "[임상 업데이트] 올릭스, 탈모치료제 2a상 첫 환자 투여 완료 이데일리",
-   "press": "이데일리",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYXcyWjRFN080TUJUNG54bDk1bVVEZXNjaGp6NW52RXhCdi1vNGtQY0FDTGROOWlwalBvUG53bWZxQWx0Y0ZrMERZTG5qeEdkVnc1M1RHRmt3UGEwZ1lrbVFyZzZIRUJheUtDQkg2WUpSRW9IUmduTVREdXozdGJUMQ?oc=5",
-   "presses": [
-    "이데일리"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYXcyWjRFN080TUJUNG54bDk1bVVEZXNjaGp6NW52RXhCdi1vNGtQY0FDTGROOWlwalBvUG53bWZxQWx0Y0ZrMERZTG5qeEdkVnc1M1RHRmt3UGEwZ1lrbVFyZzZIRUJheUtDQkg2WUpSRW9IUmduTVREdXozdGJUMQ?oc=5",
-     "press": "이데일리"
-    }
-   ],
-   "count": 1
-  },
-  {
-   "ts": "2026-12-05T07:00:02+09:00",
-   "date": "2026-12-05",
-   "time": "07:00",
-   "name": "삼성바이오로직스",
-   "code": "207940",
-   "market": "유가",
-   "sector": "기초 의약물질 제조업",
-   "category": "수주·계약",
-   "title": "삼성바이오로직스, 알테오젠 바이오시밀러 원료 수주",
-   "desc": "삼성바이오로직스, 알테오젠 바이오시밀러 원료 수주 데일리바이트(DAILY BYTE)",
-   "press": "데일리바이트(DAILY BYTE)",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcmN1eEdicXFWdkNCSV9mZEQ0V29MR1Q1Ym81U2FYbFlJem92V0l6R3lOU1pKaU55akRnRmtHRWRsMEVnZjlRTktjd3lPWVdFZTF4VnpRQWpHYzVmT0lFV1hIcGZiRTNid3g1Tkg4UVh5VTFQd1luWnFJdUV5Y2hETDlpelQ5QQ?oc=5",
-   "presses": [
-    "데일리바이트(DAILY BYTE)",
-    "서울경제TV"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcmN1eEdicXFWdkNCSV9mZEQ0V29MR1Q1Ym81U2FYbFlJem92V0l6R3lOU1pKaU55akRnRmtHRWRsMEVnZjlRTktjd3lPWVdFZTF4VnpRQWpHYzVmT0lFV1hIcGZiRTNid3g1Tkg4UVh5VTFQd1luWnFJdUV5Y2hETDlpelQ5QQ?oc=5",
-     "press": "데일리바이트(DAILY BYTE)"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT2FrQ1JjOXoxcGNKLVRQNzZsRzNSRkFKT1RqZFhkc1V3bkJhcDZFR2tmakZOaXBiTlpyZWl0V1ZqR25FM3BVYTB2XzlZemJfVk90ajJCMWpXb0RRWHo4ZUxYUDdyWXhsZl9qbEl4WXRXTXJzQWM0dzRveEhidVMwZ0NzMXBnaDFyMEVHUWhYeUk3dUktRXc?oc=5",
-     "press": "데일리바이트(DAILY BYTE)"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VYXBPWkpnQnk4ajVYY29NYnVraEdGSVh1X0JZcXluU0pkLWdFLWRnUXcyNTBZVlBrOHpSUlJBdG5oaDRMZEZFTkZLN3JvTWxlWHFFOHg1dGR0cnRpbmNFanRLdEI?oc=5",
-     "press": "서울경제TV"
-    }
-   ],
-   "count": 3
-  },
-  {
-   "ts": "2026-12-05T06:00:00+09:00",
-   "date": "2026-12-05",
-   "time": "06:00",
-   "name": "엘앤케이바이오",
-   "code": "156100",
-   "market": "코스닥",
-   "sector": "의료용 기기 제조업",
-   "category": "임상·허가",
-   "title": "엘앤케이바이오의 ‘높이확장형 케이지’… 브라질서 품목허가",
-   "desc": "엘앤케이바이오의 ‘높이확장형 케이지’… 브라질서 품목허가 세계비즈",
-   "press": "세계비즈",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSbTZHZHdUYmFNUVd0NFNtQmlRcEpHSXJ2NkxrV05KSTdTZ1g1ZU1QNFphQ3daVUpyUkU4VGd3Z0s0SW1TbnFxeWEwd2lHU29OUnMzcjBrVFZsZw?oc=5",
-   "presses": [
-    "세계비즈"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSbTZHZHdUYmFNUVd0NFNtQmlRcEpHSXJ2NkxrV05KSTdTZ1g1ZU1QNFphQ3daVUpyUkU4VGd3Z0s0SW1TbnFxeWEwd2lHU29OUnMzcjBrVFZsZw?oc=5",
-     "press": "세계비즈"
-    }
-   ],
-   "count": 1
   }
  ],
  "headlines": [
   {
-   "time": "12-06 01:10",
-   "title": "달러 약세에 \"훌륭하다\"던 트럼프…지금은 사정이 달라졌다, 왜",
-   "press": "한국경제TV",
-   "link": "https://n.news.naver.com/mnews/article/215/0001275131"
-  },
-  {
-   "time": "12-06 00:11",
-   "title": "FOMC·물가지표, 외인 탈출 명분될까…코스피 5000~5900 [주간 증시 전망]",
-   "press": "데일리안",
-   "link": "https://n.news.naver.com/mnews/article/119/0003163006"
-  },
-  {
-   "time": "12-05 23:20",
-   "title": "삼전닉스 급락에 개미들 '조마조마'…월요일 장 앞두고 나온 분석",
-   "press": "한국경제TV",
-   "link": "https://n.news.naver.com/mnews/article/215/0001275130"
-  },
-  {
-   "time": "12-05 22:41",
-   "title": "1조원 더 커진 지역화폐 예산…수혜주로 떠오른 ‘코나아이’ [종목Pick]",
-   "press": "헤럴드경제",
-   "link": "https://n.news.naver.com/mnews/article/016/0002733017"
-  },
-  {
-   "time": "12-05 21:30",
-   "title": "맘스터치·케이조선·BKR…올해 ‘빅 딜’ 해 넘길까 [M&A복덕방]",
-   "press": "매일경제",
-   "link": "https://n.news.naver.com/mnews/article/009/0005773786"
-  },
-  {
-   "time": "12-05 21:02",
-   "title": "'투자의 귀재' 버핏도 손실 본 적 있었다…그의 매도 기준은?",
-   "press": "아시아경제",
-   "link": "https://n.news.naver.com/mnews/article/277/0005852429"
-  },
-  {
-   "time": "12-05 20:40",
-   "title": "애플·엔비디아 주식, 낮에도 산다고? [투자360]",
-   "press": "헤럴드경제",
-   "link": "https://n.news.naver.com/mnews/article/016/0002733007"
-  },
-  {
-   "time": "12-05 20:01",
-   "title": "‘FSD 열풍’ 테슬라, 한국서 급속충전 선호도 높인다 [김기혁의 테슬라월드]",
-   "press": "서울경제",
-   "link": "https://n.news.naver.com/mnews/article/011/0004689754"
-  },
-  {
-   "time": "12-05 19:59",
-   "title": "바이낸스, 양자컴 보안 연구에 131억 지원…비트코인 12% 하락",
-   "press": "한국경제",
-   "link": "https://www.hankyung.com/article/2026120514307"
-  },
-  {
-   "time": "12-05 19:29",
-   "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
+   "time": "12-06 09:04",
+   "title": "G마켓 \"중소 판매자 지원 온라인박람회 거래액 1조3천억원 돌파\"",
    "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261205049800030"
+   "link": "https://www.yna.co.kr/view/AKR20261206013900030"
   },
   {
-   "time": "12-05 19:27",
-   "title": "국내 연안 참다랑어 어획량 늘린다…대형어 쿼터 75.8% 확대",
+   "time": "12-06 09:02",
+   "title": "마더스제약·인터엑스 등 4곳 청약…엔키화이트햇 상장[증시캘린더]",
+   "press": "이데일리",
+   "link": "https://n.news.naver.com/mnews/article/018/0006420758"
+  },
+  {
+   "time": "12-06 09:01",
+   "title": "용인 '팜앤포레스트 타운' 내년 6월 건축 착공…2029년 개장",
    "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261204169900051"
+   "link": "https://www.yna.co.kr/view/AKR20261204111700061"
   },
   {
-   "time": "12-05 19:22",
-   "title": "\"날개 달린 주식은 사지 마라\"…여러 번 물린 버핏이 세운 철칙",
-   "press": "한국경제",
-   "link": "https://n.news.naver.com/mnews/article/015/0005362337"
-  },
-  {
-   "time": "12-05 18:55",
-   "title": "삼전닉스가 내년 물가도 올린다…금리 추가인상될 수도[주末머니]",
-   "press": "아시아경제",
-   "link": "https://n.news.naver.com/mnews/article/277/0005852417"
-  },
-  {
-   "time": "12-05 17:40",
-   "title": "상장 한 달 만에 나스닥 입성…앤트로픽 사야 할 127억달러 ‘뭉칫돈’ [투자360]",
-   "press": "헤럴드경제",
-   "link": "https://n.news.naver.com/mnews/article/016/0002732989"
-  },
-  {
-   "time": "12-05 16:02",
-   "title": "서학개미, 오전 11시에도 거래 가능...美 증시 '야간거래' 시작",
-   "press": "이코노미스트",
-   "link": "https://n.news.naver.com/mnews/article/243/0000106753"
-  },
-  {
-   "time": "12-05 16:00",
-   "title": "김용범이 남긴 증시 숙제, 또 다른 김용범이 풀까[취재수첩]",
-   "press": "디지털데일리",
-   "link": "https://n.news.naver.com/mnews/article/138/0002251115"
-  },
-  {
-   "time": "12-05 15:57",
-   "title": "AI ‘보안 공포’에 엑스게이트 일주일 새 134% 폭등 [이주의 Bull기둥]",
-   "press": "매일경제",
-   "link": "https://n.news.naver.com/mnews/article/009/0005773747"
-  },
-  {
-   "time": "12-05 15:54",
-   "title": "주가 ‘50%’ 폭등했는데 “잘 먹고 갑니다”…외국인들 TSMC서 줄줄이 발 빼는 이유는",
-   "press": "서울경제",
-   "link": "https://n.news.naver.com/mnews/article/011/0004689729"
-  },
-  {
-   "time": "12-05 15:01",
-   "title": "'삼전닉스만 보고 있었는데'…전문가가 찍은 다음 승부처 [이수의 ETF줌인]",
-   "press": "한국경제",
-   "link": "https://n.news.naver.com/mnews/article/015/0005362313"
-  },
-  {
-   "time": "12-05 15:00",
-   "title": "엔화는 약한데, 왜 지금 엔 캐리를 봐야 하나 [이주영의 시장을 꿰뚫는 기술]",
-   "press": "한국경제",
-   "link": "https://www.hankyung.com/article/202612037353i"
-  },
-  {
-   "time": "12-05 14:33",
-   "title": "세계식량가격지수 두 달 연속 하락…설탕 가격 9.7% 내려",
+   "time": "12-06 09:00",
+   "title": "평창군, 진부면 도시재생대학 운영…주민 주도 마을관리 지원",
    "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261205035000030"
+   "link": "https://www.yna.co.kr/view/AKR20261204069600062"
   },
   {
-   "time": "12-05 14:01",
-   "title": "\"고작 월 20만원인데\" 우습게 봤다간 …30년 뒤 벌어지는 일",
-   "press": "한국경제",
-   "link": "https://n.news.naver.com/mnews/article/015/0005362302"
-  },
-  {
-   "time": "12-05 14:00",
-   "title": "송미령 장관 \"화천, 지역자산 활용 기본소득 모범 사례\"",
+   "time": "12-06 09:00",
+   "title": "'부장님 닮은 AI' 만드는 신한금융…내년 그룹 전반 확대",
    "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261205021000030"
+   "link": "https://www.yna.co.kr/view/AKR20261204166500002"
   },
   {
-   "time": "12-05 12:24",
-   "title": "비트코인, 한때 6000만원선마저 깨져…양자컴퓨터發 공포 확산",
+   "time": "12-06 09:00",
+   "title": "우리은행·서울교육청, 청소년 도박 예방 위해 학교 현장 지원",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261204167000002"
+  },
+  {
+   "time": "12-06 09:00",
+   "title": "주가 상승에 금융자산 10억 이상 부자 50만명 첫 돌파",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261205045700002"
+  },
+  {
+   "time": "12-06 09:00",
+   "title": "얼어붙은 코인 시장에 봄은 다시 올까…전문가 4인이 짚은 내년 변수[2027 코인 전망⑤]",
    "press": "뉴시스",
-   "link": "https://n.news.naver.com/mnews/article/003/0014365256"
+   "link": "https://n.news.naver.com/mnews/article/003/0014365703"
   },
   {
-   "time": "12-05 12:13",
-   "title": "\"손절·물타기 하지 말고 버텨야\"…삼전닉스 물린 개미들에 조언 \"더 빠질 여지 없다\"",
-   "press": "파이낸셜뉴스",
-   "link": "https://n.news.naver.com/mnews/article/014/0005614692"
+   "time": "12-06 08:57",
+   "title": "창원시, 겨울방학 대학생 알바 9일 신청 마감…100명 선발",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261204147600052"
+  },
+  {
+   "time": "12-06 08:56",
+   "title": "증권사 CEO 인사 새바람…'투톱 경영' 대세로",
+   "press": "이데일리",
+   "link": "https://n.news.naver.com/mnews/article/018/0006420755"
+  },
+  {
+   "time": "12-06 08:53",
+   "title": "“배당 받아 용돈 좀 벌어보려는데…지금 사도 되나요?”",
+   "press": "매일경제",
+   "link": "https://www.mk.co.kr/news/stock/12226993"
+  },
+  {
+   "time": "12-06 08:53",
+   "title": "\"일주일 새 65% 폭등\"…SK하닉 레버리지 ETF 수익률 싹쓸이[펀드와치]",
+   "press": "이데일리",
+   "link": "https://n.news.naver.com/mnews/article/018/0006420754"
+  },
+  {
+   "time": "12-06 08:47",
+   "title": "비트코인 한 달 새 반토막…AI·양자컴퓨터 공포에 4만달러 턱밑",
+   "press": "매일경제",
+   "link": "https://n.news.naver.com/mnews/article/009/0005773810"
+  },
+  {
+   "time": "12-06 08:33",
+   "title": "“코스피 20% 반등 후 단기 조정…CPI·앤트로픽 매출 확인 중요”",
+   "press": "디지털타임스",
+   "link": "https://n.news.naver.com/mnews/article/029/0003062900"
+  },
+  {
+   "time": "12-06 08:28",
+   "title": "재건축 이주·학군수요…내년 강남발 전월세 수급 '뇌관'",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261206002300003"
+  },
+  {
+   "time": "12-06 08:09",
+   "title": "'회사 화장실 내일부터 더 붐비겠네'…나스닥 거래시간 확 늘어난다",
+   "press": "한국경제TV",
+   "link": "https://n.news.naver.com/mnews/article/215/0001275140"
+  },
+  {
+   "time": "12-06 08:01",
+   "title": "개미들 '비명' 터졌는데…'코스피 또 고비 온다' 서늘한 경고 [주간전망]",
+   "press": "한국경제",
+   "link": "https://n.news.naver.com/mnews/article/015/0005362369"
+  },
+  {
+   "time": "12-06 08:00",
+   "title": "부산서 '북극협력주간'…북극 관련 국제협력 논의",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261204164600051"
+  },
+  {
+   "time": "12-06 08:00",
+   "title": "[팩트체크] 자동차 사고 당해도 이제 합의금 없다?…달라진 보상 기준은",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261202171800518"
+  },
+  {
+   "time": "12-06 08:00",
+   "title": "공모시장 한파에도 마더스제약 등 4곳 청약[공모주달력]",
+   "press": "비즈워치",
+   "link": "https://n.news.naver.com/mnews/article/648/0000053297"
+  },
+  {
+   "time": "12-06 08:00",
+   "title": "배당에 자사주 소각까지…'주주환원 빅뱅' 오나[갈림길 선 코스피②]",
+   "press": "뉴시스",
+   "link": "https://n.news.naver.com/mnews/article/003/0014365664"
+  },
+  {
+   "time": "12-06 08:00",
+   "title": "12월 둘째 주 수요예측·청약 일정[이번주 IPO]",
+   "press": "아시아경제",
+   "link": "https://n.news.naver.com/mnews/article/277/0005852438"
+  },
+  {
+   "time": "12-06 08:00",
+   "title": "운동복만 입던 10대들 돌변…'옷가게' 줄 서자 돈 쌓이는 회사",
+   "press": "머니투데이",
+   "link": "https://n.news.naver.com/mnews/article/008/0005451208"
+  },
+  {
+   "time": "12-06 07:53",
+   "title": "개미들 반등에 환호할 때…공매도 잔고는 더 쌓였다",
+   "press": "한국경제TV",
+   "link": "https://n.news.naver.com/mnews/article/215/0001275138"
+  },
+  {
+   "time": "12-06 07:53",
+   "title": "스페이스X가 쏘아올린 공…국내 통신장비주 성장 기회[주末머니]",
+   "press": "아시아경제",
+   "link": "https://n.news.naver.com/mnews/article/277/0005852436"
   }
  ]
 }
