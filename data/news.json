@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07 11:26",
+ "updatedAt": "2026-12-07 11:55",
  "sources": [
   "네이버 주요뉴스",
   "한국경제",
@@ -18,6 +18,54 @@
   "구글뉴스:신고가 특징주"
  ],
  "catalysts": [
+  {
+   "ts": "2026-12-07T11:36:00+09:00",
+   "date": "2026-12-07",
+   "time": "11:36",
+   "name": "HJ중공업",
+   "code": "097230",
+   "market": "유가",
+   "sector": "토목 건설업",
+   "category": "M&A·투자",
+   "title": "HJ중공업, 군산조선소 인수위해 CB발행 추진",
+   "desc": "HJ중공업이 10년 만에 전환사채(CB) 발행에 나선다. 2000억원을 조달해 군산조선소 인수대금으로 투입할 계획이다. 조선업 호황에도 영도조선소의 생산능력 한계로 추가 수주에 어려움을 겪어온 HJ중공업이 군산조선소",
+   "press": "헤럴드경제",
+   "link": "https://n.news.naver.com/mnews/article/016/0002733501",
+   "presses": [
+    "헤럴드경제"
+   ],
+   "links": [
+    {
+     "url": "https://n.news.naver.com/mnews/article/016/0002733501",
+     "press": "헤럴드경제"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-12-07T11:20:03+09:00",
+   "date": "2026-12-07",
+   "time": "11:20",
+   "name": "앤씨앤",
+   "code": "092600",
+   "market": "코스닥",
+   "sector": "반도체 제조업",
+   "category": "실적",
+   "title": "앤씨앤, 2027년 별도 매출 657억원·영업이익 흑자전환 목표 기업가치 제고 계획 공시",
+   "desc": "앤씨앤, 2027년 별도 매출 657억원·영업이익 흑자전환 목표 기업가치 제고 계획 공시 디지털투데이",
+   "press": "디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iZDRBelhiTFJqZjVWMVlJZkxxQjdGVHE3OW1jWjZvNENPT3JCN2R4czZyalBqbl9mTWZ4aUx5OWpNSnpjVjNRNDRtT24wWkdmV3R3dm9EbXJocDJzVThxOWYtMjVMRWxMX2JDdVloVlo1S0ItcVY5ZGtXbw?oc=5",
+   "presses": [
+    "디지털투데이"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iZDRBelhiTFJqZjVWMVlJZkxxQjdGVHE3OW1jWjZvNENPT3JCN2R4czZyalBqbl9mTWZ4aUx5OWpNSnpjVjNRNDRtT24wWkdmV3R3dm9EbXJocDJzVThxOWYtMjVMRWxMX2JDdVloVlo1S0ItcVY5ZGtXbw?oc=5",
+     "press": "디지털투데이"
+    }
+   ],
+   "count": 1
+  },
   {
    "ts": "2026-12-07T11:09:24+09:00",
    "date": "2026-12-07",
@@ -255,15 +303,20 @@
    "sector": "특수 목적용 기계 제조업",
    "category": "수주·계약",
    "title": "에스티아이, 965억 규모 반도체 제조장비 공급계약 체결",
-   "desc": "에스티아이, 965억 규모 반도체 제조장비 공급계약 체결 마켓인",
-   "press": "마켓인",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53RjJoN3VKcnZxanVWa3RkUV9OZHNiLXNNSGZCd1JJRXNnekc5aVhVZldES3VFMElONTFXZzJwTkROY09mSms0TmlsbDhvYWQ0NkxXZWNkMnl3eXhISXlISVNzVkZHQy11ZktkdHUxeC1xZWs?oc=5",
+   "desc": "에스티아이, 965억 규모 반도체 제조장비 공급계약 체결 이데일리",
+   "press": "이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX0ZtNnpJLUp3Q2dXTEcxR3FZVzdfdHhROHFfZHc4dWl4MnlkVEpFSTRFa0ViU3NTUEN0R0YtT01rOXlYVUp1YVpLNThxakNVamVpWE9PMEdHUVVlTGVtTXBxbWlRdkJ5OWZpXzlxaXJiMHI0ZmpqMUZ2N3BQcHNZSA?oc=5",
    "presses": [
+    "이데일리",
     "마켓인",
     "CBC뉴스",
     "디지털투데이"
    ],
    "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX0ZtNnpJLUp3Q2dXTEcxR3FZVzdfdHhROHFfZHc4dWl4MnlkVEpFSTRFa0ViU3NTUEN0R0YtT01rOXlYVUp1YVpLNThxakNVamVpWE9PMEdHUVVlTGVtTXBxbWlRdkJ5OWZpXzlxaXJiMHI0ZmpqMUZ2N3BQcHNZSA?oc=5",
+     "press": "이데일리"
+    },
     {
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53RjJoN3VKcnZxanVWa3RkUV9OZHNiLXNNSGZCd1JJRXNnekc5aVhVZldES3VFMElONTFXZzJwTkROY09mSms0TmlsbDhvYWQ0NkxXZWNkMnl3eXhISXlISVNzVkZHQy11ZktkdHUxeC1xZWs?oc=5",
      "press": "마켓인"
@@ -277,7 +330,7 @@
      "press": "디지털투데이"
     }
    ],
-   "count": 3
+   "count": 4
   },
   {
    "ts": "2026-12-07T10:00:00+09:00",
@@ -341,15 +394,24 @@
    "press": "Daum",
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9nZGs3UE1rT1hDTXRvRHp1ak1JbjZJcERSUHJUSFZaLV9mTGxKSDRHSkdzYW5pUW51ZG1QUm5OSzhoYmlQQkE?oc=5",
    "presses": [
-    "Daum"
+    "Daum",
+    "매일경제"
    ],
    "links": [
     {
      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9nZGs3UE1rT1hDTXRvRHp1ak1JbjZJcERSUHJUSFZaLV9mTGxKSDRHSkdzYW5pUW51ZG1QUm5OSzhoYmlQQkE?oc=5",
      "press": "Daum"
+    },
+    {
+     "url": "https://www.mk.co.kr/news/stock/12227636",
+     "press": "매일경제"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zTUVTZl9xTGNPYUh4RmtXRVFnN0RQYUpfS1Q1OWRLSWdCQUpYV3dKV2ZYT1FsZUttNm9XbTJYdkFMaWxINVlYaTJKUzMyYm05WUE?oc=5",
+     "press": "매일경제"
     }
    ],
-   "count": 1
+   "count": 3
   },
   {
    "ts": "2026-12-07T09:44:58+09:00",
@@ -438,7 +500,8 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HVzRvbVJCVUFKT1RoanZqX0JuOUFFeDdqYnhIcVk4V1JZb3dwS0V4UUMzTnJOSmRBanhOa3lzU1R6Qi1aTTlucFdTN2VhWTNoVFNDTmRJZlgtR2MwS0FncU5ZSFVua1lT0gFuQVVfeXFMT0tyOHNwU041UXIybzlhNU9WZTVCQ0dLdGxIdEd0WGVQVHVER3pIal9INHloV0ZYTFFjTWkxMHROS1NTT0pBQlVhc213NU5GV055LW5ZZzJVRUo1ekZLVHVkaU9KcHB0UHdqTnhsbmc?oc=5",
    "presses": [
     "머니투데이",
-    "비즈니스플러스"
+    "비즈니스플러스",
+    "에너지경제신문"
    ],
    "links": [
     {
@@ -448,9 +511,13 @@
     {
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xV2ZPSUxIcXg5UjNxNXhnNmVPbkhmMmZNUFdmM2pjZ0ZYZk5uenF2bEVpcjZfaVdxTVhCeERqQTNlQTRfcHFoMzRka0xNSDlvODl3VWxMNXdibUtNalFrRWNkZjFFaVlzemxtVEpuRQ?oc=5",
      "press": "비즈니스플러스"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QV2hQXzNKMXN4bFAxY1phdDFPd2NBN3JzSjA5UXBnbHRseFdaaHlRdWJXb0wtM2hnczFsOEFVcUsxbGY4NktrQ1VLQkhpdDRpcTdYUTRibldiSmVKLVNEOFl0TQ?oc=5",
+     "press": "에너지경제신문"
     }
    ],
-   "count": 2
+   "count": 3
   },
   {
    "ts": "2026-12-07T09:29:00+09:00",
@@ -632,9 +699,12 @@
     "연합뉴스",
     "데일리한국",
     "녹색경제신문",
-    "Korea IT Times",
     "시사포커스",
-    "조세일보"
+    "뉴스웍스",
+    "스마트경제",
+    "마이데일리",
+    "조세일보",
+    "히트뉴스"
    ],
    "links": [
     {
@@ -924,7 +994,7 @@
     "데일리매거진",
     "아시아타임즈",
     "https://www.ppss.kr/",
-    "이슈밸리",
+    "팝콘뉴스",
     "한국경제"
    ],
    "links": [
@@ -967,9 +1037,13 @@
     {
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wczZ4N1BOTy1hVm1MNTdmajRDT0c1ajljbUxhY2xSM05QOGtJN3gyUTM3VWR4TTlsTWwxeE5QeW5YbG9jSWRZMkV4a1Y0YUV1YkpPLW1RanUyaWhSNDl5VlhiNFd4ME5oQVZYYtIBb0FVX3lxTFAtaURsRzhQTGhMNVZ3T3Ixbnl1b2ZldGk3ZjdfeENuaGNqYWwtTEQzWlE4emVkQUlkWlFZNlhPSE9ZWjVPN1Q0cFdDb3JuME9ZZDRMMzlwNkF0SnNJeGJSWFNkckxQZWF0amM4ZXM4aw?oc=5",
      "press": "데일리인베스트"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtaURsRzhQTGhMNVZ3T3Ixbnl1b2ZldGk3ZjdfeENuaGNqYWwtTEQzWlE4emVkQUlkWlFZNlhPSE9ZWjVPN1Q0cFdDb3JuME9ZZDRMMzlwNkF0SnNJeGJSWFNkckxQZWF0amM4ZXM4a9IBb0FVX3lxTFAtaURsRzhQTGhMNVZ3T3Ixbnl1b2ZldGk3ZjdfeENuaGNqYWwtTEQzWlE4emVkQUlkWlFZNlhPSE9ZWjVPN1Q0cFdDb3JuME9ZZDRMMzlwNkF0SnNJeGJSWFNkckxQZWF0amM4ZXM4aw?oc=5",
+     "press": "데일리인베스트"
     }
    ],
-   "count": 1
+   "count": 2
   },
   {
    "ts": "2026-12-07T08:07:43+09:00",
@@ -1428,6 +1502,7 @@
     "머니투데이",
     "헤럴드경제",
     "연합뉴스",
+    "직썰",
     "Chosunbiz",
     "매일경제",
     "뉴스인사이드",
@@ -1630,10 +1705,124 @@
  ],
  "headlines": [
   {
+   "time": "12-07 11:52",
+   "title": "[게시판] 미래에셋증권 MAPS, 1년 연속 월간 활성 이용자수 1위",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207082400008"
+  },
+  {
+   "time": "12-07 11:50",
+   "title": "경남·부산은행 합병 검토에 성명 낸 경남도 \"투뱅크 유지해야\"",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207079500052"
+  },
+  {
+   "time": "12-07 11:44",
+   "title": "국힘 \"대출 총량제 법적 근거 없어…'내집 마련' 권리 지킬 것\"",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207077800001"
+  },
+  {
+   "time": "12-07 11:41",
+   "title": "우상호 강원지사, 남측 접경지역에 제2·제3 개성공단 구상",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207080100062"
+  },
+  {
+   "time": "12-07 11:41",
+   "title": "AI發 암호 해독 공포…비트코인 투매 부르나 [이슈&뷰]",
+   "press": "헤럴드경제",
+   "link": "https://n.news.naver.com/mnews/article/016/0002733524"
+  },
+  {
+   "time": "12-07 11:40",
+   "title": "국고채 금리 대체로 하락…3년물 장중 연 3.738%",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207080500008"
+  },
+  {
+   "time": "12-07 11:38",
+   "title": "[오전시황] 낙폭 딛고 '양전' 코스피…'23시간 거래' 엔비디아는 1%대 하락",
+   "press": "한국경제",
+   "link": "https://www.hankyung.com/article/202612073739i"
+  },
+  {
+   "time": "12-07 11:36",
+   "title": "HJ중공업, 군산조선소 인수위해 CB발행 추진",
+   "press": "헤럴드경제",
+   "link": "https://n.news.naver.com/mnews/article/016/0002733501"
+  },
+  {
+   "time": "12-07 11:36",
+   "title": "“모범사례 더존비즈온·롯데렌탈”…100% 의무공개매수 확대 가나",
+   "press": "헤럴드경제",
+   "link": "https://n.news.naver.com/mnews/article/016/0002733500"
+  },
+  {
+   "time": "12-07 11:34",
+   "title": "1월 우선주 중심 자사주 매입 발표 기대에...삼성전자 팔고 우선주 담은 초고수 [주식 초고수는 지금]",
+   "press": "매일경제",
+   "link": "https://www.mk.co.kr/news/stock/12227636"
+  },
+  {
+   "time": "12-07 11:32",
+   "title": "트럼프 300% 관세압박에 삼성·SK 고심…미국 추가투자 나서나",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207065300003"
+  },
+  {
+   "time": "12-07 11:31",
+   "title": "자본시장대전환위 “다올증권 지분 거래, 일반주주 이익 보호못해”",
+   "press": "매일경제",
+   "link": "https://www.mk.co.kr/news/stock/12227629"
+  },
+  {
+   "time": "12-07 11:29",
+   "title": "‘67만전자·470만닉스’ 목표 철회한 노무라…“59만전자·380만닉스 간다”",
+   "press": "매일경제",
+   "link": "https://n.news.naver.com/mnews/article/009/0005774237"
+  },
+  {
+   "time": "12-07 11:26",
+   "title": "정책 주택담보대출 못 갚는 1등급 차주 3년 새 2.5배로…빌린 돈 9% 늘 때 연체액은 3배로 늘어",
+   "press": "조선일보",
+   "link": "https://n.news.naver.com/mnews/article/023/0004013865"
+  },
+  {
+   "time": "12-07 11:24",
+   "title": "한국경제硏 \"내년 한국 경제 3.9% 성장…반도체 제외시 1.6%\"(종합)",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261206026301003"
+  },
+  {
+   "time": "12-07 11:23",
+   "title": "[동포의 창] 김성수 코참 회장 \"캄보디아, 위험국 아닌 기회의 동반자\"",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261206045500371"
+  },
+  {
    "time": "12-07 11:22",
    "title": "GS건설, 이틀간 정비사업 1.6조 수주…11년 만에 최대 실적",
    "press": "한국경제",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZYlN3YW02WFdjM2t5cHNwcmFBazB5a2RCWWdLMmh4dmtMd0xILUt6dEpJYUEwbFZCMm1CalhrRzFQUEVOV3o1eTBPbVIta3c1WUtxRjlDUHlEZw?oc=5"
+  },
+  {
+   "time": "12-07 11:20",
+   "title": "iM뱅크, 친환경 특화 'e에너지 적금' 출시…최고 연 8.0%",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207074400053"
+  },
+  {
+   "time": "12-07 11:18",
+   "title": "다올 사는 유진투자증권…최대주주 '투자금 회수권'도 얽혔다",
+   "press": "더팩트",
+   "link": "https://n.news.naver.com/mnews/article/629/0000558964"
+  },
+  {
+   "time": "12-07 11:17",
+   "title": "KCGI 설문 \"은퇴후 부부 월 적정 연금 '374만원'\"",
+   "press": "아시아경제",
+   "link": "https://n.news.naver.com/mnews/article/277/0005852871"
   },
   {
    "time": "12-07 11:16",
@@ -1649,135 +1838,21 @@
   },
   {
    "time": "12-07 11:11",
+   "title": "월평균 176만원씩 '따박따박'…부자들의 남다른 돈버는 비결 [김익환의 부처 핸즈업]",
+   "press": "한국경제",
+   "link": "https://www.hankyung.com/article/202612073630i"
+  },
+  {
+   "time": "12-07 11:11",
    "title": "은행 뚫리고 공장까지 멈췄다…해킹 공포에 보안주 '줄상한가'",
    "press": "머니투데이",
    "link": "https://n.news.naver.com/mnews/article/008/0005451595"
   },
   {
    "time": "12-07 11:07",
-   "title": "한일, 초고령사회 고령층 통신 이용자 보호방안 논의",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261207058600017"
-  },
-  {
-   "time": "12-07 11:04",
-   "title": "코닉오토메이션, 110억 규모 공급 계약 체결",
-   "press": "이데일리",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcVduWENqRXB1TUFjdlFrSEQybVNMN2N0RG9vYUFBYllEYXBybUw3LWFuWXhGUmRGRDlXWC1zM1dWWWtidjIxcnQ4b2tMd1B4STBNdDNhUDNjaGZaYnVZRGRHR1dEandaelJXaGRQWE4xLW5hUy1iMDVsM2JzZ3VXRg?oc=5"
-  },
-  {
-   "time": "12-07 11:03",
-   "title": "김치로 3100억 번 홍진경도 “97%손실, 10년째 못 판다”…올해 개미들의 주식 현실",
-   "press": "서울경제",
-   "link": "https://n.news.naver.com/mnews/article/011/0004690115"
-  },
-  {
-   "time": "12-07 11:02",
-   "title": "“개미들 고점 매수 물량 쌓였다”…신영證 “코스피 반등해도 6000선 부담”",
-   "press": "디지털데일리",
-   "link": "https://n.news.naver.com/mnews/article/138/0002251199"
-  },
-  {
-   "time": "12-07 11:00",
-   "title": "해수부, 섬 여행 영상 공모전 수상작 7편 선정",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261207022200051"
-  },
-  {
-   "time": "12-07 11:00",
-   "title": "올해 '장보고 대상' 한성기업…\"K-수산물 해외판로 개척\"",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261207025700051"
-  },
-  {
-   "time": "12-07 11:00",
-   "title": "코트라, 내년도 해외공동물류센터 참여기업 20일까지 모집",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261207021100003"
-  },
-  {
-   "time": "12-07 11:00",
-   "title": "농식품부, 전통주 판로 확대…용산역 판매장 열고 백화점 특별전",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261207052000030"
-  },
-  {
-   "time": "12-07 11:00",
-   "title": "제주 탑동에 창업·문화관광 복합거점 조성…2천515억원 투입",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261207054000003"
-  },
-  {
-   "time": "12-07 10:56",
-   "title": "코스피 운명 가를 10일…'슈퍼 목요일' 폭풍전야",
-   "press": "뉴시스",
-   "link": "https://n.news.naver.com/mnews/article/003/0014367227"
-  },
-  {
-   "time": "12-07 10:53",
-   "title": "신세계면세점, 베트남 카드 할부 서비스 인천공항점까지 확대",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261207064900030"
-  },
-  {
-   "time": "12-07 10:47",
-   "title": "11월 전국 아파트 경매건수 올해 최다…서울은 경쟁 둔화",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261207062200003"
-  },
-  {
-   "time": "12-07 10:40",
-   "title": "인천 가정·가좌동 일대 재개발구역 지정…3천400세대 규모",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261207064100065"
-  },
-  {
-   "time": "12-07 10:37",
-   "title": "현대건설, 1조1천148억원 규모 송파 마천5구역 재개발 수주",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261207063700003"
-  },
-  {
-   "time": "12-07 10:37",
-   "title": "[인사] 리가켐바이오사이언스",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261207063100017"
-  },
-  {
-   "time": "12-07 10:37",
-   "title": "수입물품 매점매석 의심되면 관세청 현장검사…불응시 과태료",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261207061500002"
-  },
-  {
-   "time": "12-07 10:32",
-   "title": "대신증권, 주식 모으기 일수 따라 현금·무신사머니 추첨 이벤트",
+   "title": "초고수들, 하루 만에 삼전닉스 매도…가장 많이 사들인 종목은?",
    "press": "한국경제",
-   "link": "https://www.hankyung.com/article/2026120735946"
-  },
-  {
-   "time": "12-07 10:31",
-   "title": "“은퇴 후 월 400만원도 빠듯”…노후엔 돈 덜 쓸 줄 알았는데",
-   "press": "이데일리",
-   "link": "https://n.news.naver.com/mnews/article/018/0006421190"
-  },
-  {
-   "time": "12-07 10:30",
-   "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261207059500011"
-  },
-  {
-   "time": "12-07 10:29",
-   "title": "리가켐바이오 창업자 김용주 회장, 대표직에 복귀",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261207055100017"
-  },
-  {
-   "time": "12-07 10:28",
-   "title": "이천시, 내년 노인일자리 및 사회활동 참여자 3천62명 모집",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261207061100061"
+   "link": "https://www.hankyung.com/article/202612073643i"
   }
  ]
 }
