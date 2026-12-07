@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07 11:55",
+ "updatedAt": "2026-12-07 12:47",
  "sources": [
   "네이버 주요뉴스",
   "한국경제",
@@ -18,6 +18,78 @@
   "구글뉴스:신고가 특징주"
  ],
  "catalysts": [
+  {
+   "ts": "2026-12-07T12:11:54+09:00",
+   "date": "2026-12-07",
+   "time": "12:11",
+   "name": "유진증권",
+   "code": "001200",
+   "market": "유가",
+   "sector": "금융 지원 서비스업",
+   "category": "M&A·투자",
+   "title": "자본시장대위원위 비판에…유진증권, 다올 인수조건 재검토 시사",
+   "desc": "(서울=연합뉴스) 곽윤아 정회인 기자 = 자본시장대전환위원회가 출범 후 첫 메시지로 유진투자증권[001200]의 다올투자증권[030210] 인수...",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207068300008",
+   "presses": [
+    "연합뉴스"
+   ],
+   "links": [
+    {
+     "url": "https://www.yna.co.kr/view/AKR20261207068300008",
+     "press": "연합뉴스"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-12-07T12:05:00+09:00",
+   "date": "2026-12-07",
+   "time": "12:05",
+   "name": "압타바이오",
+   "code": "293780",
+   "market": "코스닥",
+   "sector": "자연과학 및 공학 연구개발업",
+   "category": "기술수출",
+   "title": "압타바이오, '먹는 망막질환약' 1상서 환자 유효성 노려…조기 기술수출 정조준",
+   "desc": "압타바이오, '먹는 망막질환약' 1상서 환자 유효성 노려…조기 기술수출 정조준 바이오북미디어",
+   "press": "바이오북미디어",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Qd3lkUFJxOTR2VUxpTDZ6eWJvTmF2VGZIUDIyMXVuMkJfeG5VeVlCT1MySWNNcnFVRkFWaEdmQmNnZzFOZjI3SkRjRExVczFkaG16X3J3?oc=5",
+   "presses": [
+    "바이오북미디어"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Qd3lkUFJxOTR2VUxpTDZ6eWJvTmF2VGZIUDIyMXVuMkJfeG5VeVlCT1MySWNNcnFVRkFWaEdmQmNnZzFOZjI3SkRjRExVczFkaG16X3J3?oc=5",
+     "press": "바이오북미디어"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-12-07T12:00:59+09:00",
+   "date": "2026-12-07",
+   "time": "12:00",
+   "name": "KB금융",
+   "code": "105560",
+   "market": "유가",
+   "sector": "기타 금융업",
+   "category": "주주환원",
+   "title": "[밸류업 3년 결산] KB금융, 4대 지주 중 자사주 소각률 ‘1위’",
+   "desc": "[밸류업 3년 결산] KB금융, 4대 지주 중 자사주 소각률 ‘1위’ PRESS9",
+   "press": "PRESS9",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ncnRpaUFIU3EwMlp6NmhPWXVIamt4RWIwOXppZXR1STR2b3A2XzVVT2UxYzNkaXpGZGRKVlRoRVN2aE5QQklEUWRQUFdxYU41UmY0Y2EyU3RkeUlOVEdOUl95ME8?oc=5",
+   "presses": [
+    "PRESS9"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ncnRpaUFIU3EwMlp6NmhPWXVIamt4RWIwOXppZXR1STR2b3A2XzVVT2UxYzNkaXpGZGRKVlRoRVN2aE5QQklEUWRQUFdxYU41UmY0Y2EyU3RkeUlOVEdOUl95ME8?oc=5",
+     "press": "PRESS9"
+    }
+   ],
+   "count": 1
+  },
   {
    "ts": "2026-12-07T11:36:00+09:00",
    "date": "2026-12-07",
@@ -80,15 +152,20 @@
    "press": "데이터투자",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3MnBvVFRpOEFoX0FmbkVwSmwtRi12Wlp2UHZJcFZ4QkNvVF94TkdFMmRsUFlyUjZfRWNhc2JTblByc282YmlieDA5aGJ1X2daUG45dVNfZnJHZWlVOFJiT1dmclh2c1U4VlMxZVMzbG5tdVU?oc=5",
    "presses": [
-    "데이터투자"
+    "데이터투자",
+    "증권일보"
    ],
    "links": [
     {
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3MnBvVFRpOEFoX0FmbkVwSmwtRi12Wlp2UHZJcFZ4QkNvVF94TkdFMmRsUFlyUjZfRWNhc2JTblByc282YmlieDA5aGJ1X2daUG45dVNfZnJHZWlVOFJiT1dmclh2c1U4VlMxZVMzbG5tdVU?oc=5",
      "press": "데이터투자"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MM2VpUXh4NlVJUmxFSFVuc2xJZTJnOHVISk4yVl9SRmM4SWdxODZocGt1VFJrY1dmSlhvNjFtS0lzdFRIQ1RNUzRRMXhQV2Z5c0RFVjJlTWxIY3BkcHppUA?oc=5",
+     "press": "증권일보"
     }
    ],
-   "count": 1
+   "count": 2
   },
   {
    "ts": "2026-12-07T11:08:51+09:00",
@@ -155,7 +232,8 @@
     "데이터투자",
     "CBC뉴스",
     "디지털투데이",
-    "이데일리"
+    "이데일리",
+    "데일리인베스트"
    ],
    "links": [
     {
@@ -194,7 +272,8 @@
     "데이터투자",
     "파이낸스투데이",
     "마켓인",
-    "디지털투데이"
+    "디지털투데이",
+    "이데일리"
    ],
    "links": [
     {
@@ -228,17 +307,21 @@
    "title": "채무인수 리스크 털어낸 웰크론… 부가장갑·자회사 업고 재평가 노린다",
    "desc": "채무인수 리스크 털어낸 웰크론… 부가장갑·자회사 업고 재평가 노린다 머니투데이",
    "press": "머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OTFE1RWpDdHZsczk4d3FWQ3E5QzV5NWxKUVoxYVB1aUtGc1lVMU1KLVpsMzNQTlZZekVEdDVWYU41TTh4ejhjNEV1eVduTmdxN3AxRjMxWGpPYXZrLVVNbVNzVW14TGly0gFuQVVfeXFMTURISVdpdEg5X3BrdnVjSUZiV3RkWTJ1VWE5UmF1ZkFQdkctZ05zS210UkEyeE5VRzlVdnE4dDc2VDVzWVMzYnZWQjFsMXR2c3plMURLLXdocGUtODZjOTZCX1VkWmdteTJLRHZOc3c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ESElXaXRIOV9wa3Z1Y0lGYld0ZFkydVVhOVJhdWZBUHZHLWdOc0ttdFJBMnhOVUc5VXZxOHQ3NlQ1c1lTM2J2VkIxbDF0dnN6ZTFESy13aHBlLTg2Yzk2Ql9VZFpnbXkyS0R2TnN30gFuQVVfeXFMTURISVdpdEg5X3BrdnVjSUZiV3RkWTJ1VWE5UmF1ZkFQdkctZ05zS210UkEyeE5VRzlVdnE4dDc2VDVzWVMzYnZWQjFsMXR2c3plMURLLXdocGUtODZjOTZCX1VkWmdteTJLRHZOc3c?oc=5",
    "presses": [
     "머니투데이"
    ],
    "links": [
     {
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ESElXaXRIOV9wa3Z1Y0lGYld0ZFkydVVhOVJhdWZBUHZHLWdOc0ttdFJBMnhOVUc5VXZxOHQ3NlQ1c1lTM2J2VkIxbDF0dnN6ZTFESy13aHBlLTg2Yzk2Ql9VZFpnbXkyS0R2TnN30gFuQVVfeXFMTURISVdpdEg5X3BrdnVjSUZiV3RkWTJ1VWE5UmF1ZkFQdkctZ05zS210UkEyeE5VRzlVdnE4dDc2VDVzWVMzYnZWQjFsMXR2c3plMURLLXdocGUtODZjOTZCX1VkWmdteTJLRHZOc3c?oc=5",
+     "press": "머니투데이"
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OTFE1RWpDdHZsczk4d3FWQ3E5QzV5NWxKUVoxYVB1aUtGc1lVMU1KLVpsMzNQTlZZekVEdDVWYU41TTh4ejhjNEV1eVduTmdxN3AxRjMxWGpPYXZrLVVNbVNzVW14TGly0gFuQVVfeXFMTURISVdpdEg5X3BrdnVjSUZiV3RkWTJ1VWE5UmF1ZkFQdkctZ05zS210UkEyeE5VRzlVdnE4dDc2VDVzWVMzYnZWQjFsMXR2c3plMURLLXdocGUtODZjOTZCX1VkWmdteTJLRHZOc3c?oc=5",
      "press": "머니투데이"
     }
    ],
-   "count": 1
+   "count": 2
   },
   {
    "ts": "2026-12-07T10:37:35+09:00",
@@ -698,9 +781,9 @@
     "파이낸셜포스트",
     "연합뉴스",
     "데일리한국",
+    "이투데이",
     "녹색경제신문",
     "시사포커스",
-    "뉴스웍스",
     "스마트경제",
     "마이데일리",
     "조세일보",
@@ -1501,8 +1584,6 @@
     "아주경제",
     "머니투데이",
     "헤럴드경제",
-    "연합뉴스",
-    "직썰",
     "Chosunbiz",
     "매일경제",
     "뉴스인사이드",
@@ -1705,6 +1786,114 @@
  ],
  "headlines": [
   {
+   "time": "12-07 12:32",
+   "title": "10대 그룹사 중 9곳 올해 회사채 순상환…금리 상승에 조달 부담",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207083700008"
+  },
+  {
+   "time": "12-07 12:11",
+   "title": "자본시장대위원위 비판에…유진증권, 다올 인수조건 재검토 시사",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207068300008"
+  },
+  {
+   "time": "12-07 12:10",
+   "title": "“평생 모은 6억원 몽땅 날렸다”…올해 5130명이 피해 본 ‘가짜 주식 앱’ 뭐길래",
+   "press": "매일경제",
+   "link": "https://www.mk.co.kr/news/economy/12227673"
+  },
+  {
+   "time": "12-07 12:00",
+   "title": "\"내구성은 '합격'…모션데스크, 높이조절범위·편의성 따져봐야\"",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261204079400030"
+  },
+  {
+   "time": "12-07 12:00",
+   "title": "[게시판] 데이터처, 겨울방학 실용·AI 통계교육 교사 연수",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207031700002"
+  },
+  {
+   "time": "12-07 12:00",
+   "title": "주병기 공정위원장, OECD 경쟁위 참석…에이전틱 AI 논의",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207044400002"
+  },
+  {
+   "time": "12-07 12:00",
+   "title": "프리랜서·배달기사라면 챙기세요…고용보험료·출산급여 지원",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207033500530"
+  },
+  {
+   "time": "12-07 12:00",
+   "title": "부안·울릉 지역사랑상품권, 우체국 체크카드로 쓴다",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207045600017"
+  },
+  {
+   "time": "12-07 12:00",
+   "title": "금융위, 신산업·정책펀드 투융자 면책 확대…대상 442조원",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207068000002"
+  },
+  {
+   "time": "12-07 12:00",
+   "title": "금감원, 발행어음·IMA 정보교류 차단장치 마련 주문",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207068400002"
+  },
+  {
+   "time": "12-07 12:00",
+   "title": "중기부, '1차 모두의 창업' 결선 진출자 100명 확정",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207064200030"
+  },
+  {
+   "time": "12-07 12:00",
+   "title": "농림축산식품 과학기술대상 시상…서건호 교수 등 27명 수상",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207064800030"
+  },
+  {
+   "time": "12-07 12:00",
+   "title": "증권사 사칭 리딩방의 덫…50·60대 노후자금 노렸다",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207079800002"
+  },
+  {
+   "time": "12-07 12:00",
+   "title": "KDI \"주 52시간제 기업 활동 영향 미미…상한 유지해야\"",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207079900002"
+  },
+  {
+   "time": "12-07 12:00",
+   "title": "내년부터 보험약관 확 줄인다…가입한 특약만 담고 용어 쉽게",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207080400002"
+  },
+  {
+   "time": "12-07 12:00",
+   "title": "\"20거래일 만에 600% 수익\" 증권사 사칭 앱에 6억 날렸다",
+   "press": "아시아경제",
+   "link": "https://n.news.naver.com/mnews/article/277/0005852896"
+  },
+  {
+   "time": "12-07 11:58",
+   "title": "CU 연세우유 생크림빵서 식중독균 검출…판매 중단",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261207083200030"
+  },
+  {
+   "time": "12-07 11:56",
+   "title": "잠들지 않는 미국증시… 서학개미 종일 몰려 한국 변동성 커지나",
+   "press": "문화일보",
+   "link": "https://n.news.naver.com/mnews/article/021/0002838169"
+  },
+  {
    "time": "12-07 11:52",
    "title": "[게시판] 미래에셋증권 MAPS, 1년 연속 월간 활성 이용자수 1위",
    "press": "연합뉴스",
@@ -1745,114 +1934,6 @@
    "title": "[오전시황] 낙폭 딛고 '양전' 코스피…'23시간 거래' 엔비디아는 1%대 하락",
    "press": "한국경제",
    "link": "https://www.hankyung.com/article/202612073739i"
-  },
-  {
-   "time": "12-07 11:36",
-   "title": "HJ중공업, 군산조선소 인수위해 CB발행 추진",
-   "press": "헤럴드경제",
-   "link": "https://n.news.naver.com/mnews/article/016/0002733501"
-  },
-  {
-   "time": "12-07 11:36",
-   "title": "“모범사례 더존비즈온·롯데렌탈”…100% 의무공개매수 확대 가나",
-   "press": "헤럴드경제",
-   "link": "https://n.news.naver.com/mnews/article/016/0002733500"
-  },
-  {
-   "time": "12-07 11:34",
-   "title": "1월 우선주 중심 자사주 매입 발표 기대에...삼성전자 팔고 우선주 담은 초고수 [주식 초고수는 지금]",
-   "press": "매일경제",
-   "link": "https://www.mk.co.kr/news/stock/12227636"
-  },
-  {
-   "time": "12-07 11:32",
-   "title": "트럼프 300% 관세압박에 삼성·SK 고심…미국 추가투자 나서나",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261207065300003"
-  },
-  {
-   "time": "12-07 11:31",
-   "title": "자본시장대전환위 “다올증권 지분 거래, 일반주주 이익 보호못해”",
-   "press": "매일경제",
-   "link": "https://www.mk.co.kr/news/stock/12227629"
-  },
-  {
-   "time": "12-07 11:29",
-   "title": "‘67만전자·470만닉스’ 목표 철회한 노무라…“59만전자·380만닉스 간다”",
-   "press": "매일경제",
-   "link": "https://n.news.naver.com/mnews/article/009/0005774237"
-  },
-  {
-   "time": "12-07 11:26",
-   "title": "정책 주택담보대출 못 갚는 1등급 차주 3년 새 2.5배로…빌린 돈 9% 늘 때 연체액은 3배로 늘어",
-   "press": "조선일보",
-   "link": "https://n.news.naver.com/mnews/article/023/0004013865"
-  },
-  {
-   "time": "12-07 11:24",
-   "title": "한국경제硏 \"내년 한국 경제 3.9% 성장…반도체 제외시 1.6%\"(종합)",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261206026301003"
-  },
-  {
-   "time": "12-07 11:23",
-   "title": "[동포의 창] 김성수 코참 회장 \"캄보디아, 위험국 아닌 기회의 동반자\"",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261206045500371"
-  },
-  {
-   "time": "12-07 11:22",
-   "title": "GS건설, 이틀간 정비사업 1.6조 수주…11년 만에 최대 실적",
-   "press": "한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZYlN3YW02WFdjM2t5cHNwcmFBazB5a2RCWWdLMmh4dmtMd0xILUt6dEpJYUEwbFZCMm1CalhrRzFQUEVOV3o1eTBPbVIta3c1WUtxRjlDUHlEZw?oc=5"
-  },
-  {
-   "time": "12-07 11:20",
-   "title": "iM뱅크, 친환경 특화 'e에너지 적금' 출시…최고 연 8.0%",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261207074400053"
-  },
-  {
-   "time": "12-07 11:18",
-   "title": "다올 사는 유진투자증권…최대주주 '투자금 회수권'도 얽혔다",
-   "press": "더팩트",
-   "link": "https://n.news.naver.com/mnews/article/629/0000558964"
-  },
-  {
-   "time": "12-07 11:17",
-   "title": "KCGI 설문 \"은퇴후 부부 월 적정 연금 '374만원'\"",
-   "press": "아시아경제",
-   "link": "https://n.news.naver.com/mnews/article/277/0005852871"
-  },
-  {
-   "time": "12-07 11:16",
-   "title": "쓰리에이로직스, 700만불 수출의 탑 수상…차량용 NFC 칩 수출 확대",
-   "press": "이데일리",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMU10cWRQa0Q5YXVjZnRIcUtrbUJrbmVGZzJ4b1ZWSGZ6MWU1NDZtcmhmdHEtNE1QeWR4M29oNl9JSjB2aUhrcEhCcXc3M01fTEVrWUxhWl9rNVhHdVRPYXdjb3l0SjBndWFmNDloZnl2akxOY2RVY2JTSV84Uk5ZTQ?oc=5"
-  },
-  {
-   "time": "12-07 11:14",
-   "title": "“미장에서 짭짤했는데, 세금 안내도 돼?”…서학개미 절세 꿀팁 살펴보니",
-   "press": "매일경제",
-   "link": "https://n.news.naver.com/mnews/article/009/0005774213"
-  },
-  {
-   "time": "12-07 11:11",
-   "title": "월평균 176만원씩 '따박따박'…부자들의 남다른 돈버는 비결 [김익환의 부처 핸즈업]",
-   "press": "한국경제",
-   "link": "https://www.hankyung.com/article/202612073630i"
-  },
-  {
-   "time": "12-07 11:11",
-   "title": "은행 뚫리고 공장까지 멈췄다…해킹 공포에 보안주 '줄상한가'",
-   "press": "머니투데이",
-   "link": "https://n.news.naver.com/mnews/article/008/0005451595"
-  },
-  {
-   "time": "12-07 11:07",
-   "title": "초고수들, 하루 만에 삼전닉스 매도…가장 많이 사들인 종목은?",
-   "press": "한국경제",
-   "link": "https://www.hankyung.com/article/202612073643i"
   }
  ]
 }
