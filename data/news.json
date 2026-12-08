@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08 16:19",
+ "updatedAt": "2026-12-08 16:52",
  "sources": [
   "네이버 주요뉴스",
   "한국경제",
@@ -18,6 +18,54 @@
   "구글뉴스:신고가 특징주"
  ],
  "catalysts": [
+  {
+   "ts": "2026-12-08T16:32:02+09:00",
+   "date": "2026-12-08",
+   "time": "16:32",
+   "name": "한미약품",
+   "code": "128940",
+   "market": "유가",
+   "sector": "의약품 제조업",
+   "category": "기술수출",
+   "title": "메리츠증권 \"글로벌 제약사 특허 절벽 시작…한미약품 신약 기술수출 기회 쑥쑥\"",
+   "desc": "메리츠증권 \"글로벌 제약사 특허 절벽 시작…한미약품 신약 기술수출 기회 쑥쑥\" 핀포인트뉴스",
+   "press": "핀포인트뉴스",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1SEM5NDFGbUlfS1R3NXBvRWNoUUdhLUpzWTNsVmJWeUw4MlBqR0JCRDFlN3FrRjFkelo3THVPd1hrSy1BYjQyU2lzaXVCblc1anhmUHN2UWs0NTVnaHMxWEVuV0hkeDhVbEduYjJuMFg4VEk?oc=5",
+   "presses": [
+    "핀포인트뉴스"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1SEM5NDFGbUlfS1R3NXBvRWNoUUdhLUpzWTNsVmJWeUw4MlBqR0JCRDFlN3FrRjFkelo3THVPd1hrSy1BYjQyU2lzaXVCblc1anhmUHN2UWs0NTVnaHMxWEVuV0hkeDhVbEduYjJuMFg4VEk?oc=5",
+     "press": "핀포인트뉴스"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-12-08T16:26:40+09:00",
+   "date": "2026-12-08",
+   "time": "16:26",
+   "name": "GS건설",
+   "code": "006360",
+   "market": "유가",
+   "sector": "건물 건설업",
+   "category": "수주·계약",
+   "title": "GS건설, 이틀간 1조6천억원 규모 수주... 도시정비사업 역대 최대 실적",
+   "desc": "GS건설, 이틀간 1조6천억원 규모 수주... 도시정비사업 역대 최대 실적 민중의소리",
+   "press": "민중의소리",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yWVpfZ1kwVTZ0dWQtRDJJTy1yeHFEZkhLMnlrSnYySUtrekVXS01CbktxcVJpR3MtUGZyRzY2RXNSNzVOeFE0WkxsWQ?oc=5",
+   "presses": [
+    "민중의소리"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yWVpfZ1kwVTZ0dWQtRDJJTy1yeHFEZkhLMnlrSnYySUtrekVXS01CbktxcVJpR3MtUGZyRzY2RXNSNzVOeFE0WkxsWQ?oc=5",
+     "press": "민중의소리"
+    }
+   ],
+   "count": 1
+  },
   {
    "ts": "2026-12-08T16:10:35+09:00",
    "date": "2026-12-08",
@@ -54,14 +102,42 @@
    "title": "대우건설, 도시정비 '8조 클럽' 눈앞···역대 최대 실적 새로 쓴다",
    "desc": "대우건설, 도시정비 '8조 클럽' 눈앞···역대 최대 실적 새로 쓴다 뉴스웨이",
    "press": "뉴스웨이",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmN3FnU0tYd000enVlTGZhRVh0YkxhcjlWMXpVNDQ1R2l4NGZBUC1wdkVZZk9YOURYbGJJZTY3U2g1b2w2OWVYRkZxSEZzTVF1OW10WnNGYjFnV1ZPbWd1SV94ZFFqQ2Uw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MdE5BYndsbUFubzh1S3VxOEZmb3JDZ2pLWUhsQmdyYVFsLWVTNFJVazIxdHNLa0poMEdURGZEUjdsNkk5WXAwVElKbDhQclRtSUN6a0drTkNzOC15TVNSMGp4c0dmb2NGS3c?oc=5",
    "presses": [
     "뉴스웨이"
    ],
    "links": [
     {
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MdE5BYndsbUFubzh1S3VxOEZmb3JDZ2pLWUhsQmdyYVFsLWVTNFJVazIxdHNLa0poMEdURGZEUjdsNkk5WXAwVElKbDhQclRtSUN6a0drTkNzOC15TVNSMGp4c0dmb2NGS3c?oc=5",
+     "press": "뉴스웨이"
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmN3FnU0tYd000enVlTGZhRVh0YkxhcjlWMXpVNDQ1R2l4NGZBUC1wdkVZZk9YOURYbGJJZTY3U2g1b2w2OWVYRkZxSEZzTVF1OW10WnNGYjFnV1ZPbWd1SV94ZFFqQ2Uw?oc=5",
      "press": "뉴스웨이"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "ts": "2026-12-08T16:05:16+09:00",
+   "date": "2026-12-08",
+   "time": "16:05",
+   "name": "에피소드컴퍼니",
+   "code": "317530",
+   "market": "코스닥",
+   "sector": "영화, 비디오물, 방송프로그램 제작 및 배급업",
+   "category": "주주환원",
+   "title": "160억 유증 직후 10억 자사주 꺼낸 에피소드컴퍼니…‘주가 방어’ 신호탄인가, ‘명분 쌓기’인가",
+   "desc": "160억 유증 직후 10억 자사주 꺼낸 에피소드컴퍼니…‘주가 방어’ 신호탄인가, ‘명분 쌓기’인가 뉴스퀘스트",
+   "press": "뉴스퀘스트",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QUEg1VUhWOTdubHdpc2xHeW5ka1lzREtMeURDN1F6WEIzM3IwUEl1WkVaczN3NlR4S3k0WVZCTGxYVkFFRFRXNW1nNl8wMFV1SEJyb2tzb1pFTFY0N1hWZmxSUi14ak52SzJuX241SQ?oc=5",
+   "presses": [
+    "뉴스퀘스트"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QUEg1VUhWOTdubHdpc2xHeW5ka1lzREtMeURDN1F6WEIzM3IwUEl1WkVaczN3NlR4S3k0WVZCTGxYVkFFRFRXNW1nNl8wMFV1SEJyb2tzb1pFTFY0N1hWZmxSUi14ak52SzJuX241SQ?oc=5",
+     "press": "뉴스퀘스트"
     }
    ],
    "count": 1
@@ -139,6 +215,30 @@
    "count": 1
   },
   {
+   "ts": "2026-12-08T15:42:28+09:00",
+   "date": "2026-12-08",
+   "time": "15:42",
+   "name": "삼성전자",
+   "code": "005930",
+   "market": "유가",
+   "sector": "통신 및 방송 장비 제조업",
+   "category": "주주환원",
+   "title": "삼성전자는 주주환원, 하이닉스는 가격 매력",
+   "desc": "",
+   "press": "한국경제",
+   "link": "https://www.hankyung.com/article/2026120859081",
+   "presses": [
+    "한국경제"
+   ],
+   "links": [
+    {
+     "url": "https://www.hankyung.com/article/2026120859081",
+     "press": "한국경제"
+    }
+   ],
+   "count": 1
+  },
+  {
    "ts": "2026-12-08T15:37:43+09:00",
    "date": "2026-12-08",
    "time": "15:37",
@@ -152,15 +252,20 @@
    "press": "데이터투자",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85VmkzNllqUjBwMXhEempLaXRQeDBQU0djaTRYSkUyb2xPdWlnM0lGUkRvTjJUYm15bXo5d2c1aU1mb1ZpSWs2Y1ZOLXNDcC1GdVdLMWNSU0J0aTJkSDNVelFNemVHVnA4dENtdHl1RWp5Z2s?oc=5",
    "presses": [
-    "데이터투자"
+    "데이터투자",
+    "블로터"
    ],
    "links": [
     {
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85VmkzNllqUjBwMXhEempLaXRQeDBQU0djaTRYSkUyb2xPdWlnM0lGUkRvTjJUYm15bXo5d2c1aU1mb1ZpSWs2Y1ZOLXNDcC1GdVdLMWNSU0J0aTJkSDNVelFNemVHVnA4dENtdHl1RWp5Z2s?oc=5",
      "press": "데이터투자"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zSWRnOHlQY0tLa0oxUTBrYnQ3amxTdm1EcWFTU0RSeDJIRWh2ZnNJUlNCRWlveTQ1WmU1S0t4cEVDdWVZTndCN0liS0RXc3hrZFZMdWxLSEJiTXowcHV6RF9wakNKVm5j0gFsQVVfeXFMUHljUXRGdnkycmJoVUx3ejhCbU9yUkxRdmlhYnU4UDVwY2RfU3d2X3NFX0NQektfdllqcTQwVFAtSWlvZ1c2eGZIRWVyYVNZOHlENTNwbU5SWmQwVUhpM3F0N2lnbHRTa3g0bGhV?oc=5",
+     "press": "블로터"
     }
    ],
-   "count": 1
+   "count": 2
   },
   {
    "ts": "2026-12-08T15:15:09+09:00",
@@ -195,30 +300,6 @@
     }
    ],
    "count": 3
-  },
-  {
-   "ts": "2026-12-08T14:52:45+09:00",
-   "date": "2026-12-08",
-   "time": "14:52",
-   "name": "대웅제약",
-   "code": "069620",
-   "market": "유가",
-   "sector": "의약품 제조업",
-   "category": "수주·계약",
-   "title": "대웅제약 '엔블로', 사하라 이남 아프리카 첫 진출…남아공·튀니지 공급 계약",
-   "desc": "대웅제약 '엔블로', 사하라 이남 아프리카 첫 진출…남아공·튀니지 공급 계약 메디코파마",
-   "press": "메디코파마",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9peHNIYWxzNFh4bzhZdkxNQkphTmNMU3JMOHhxd1YxUmhsd1YxOHVrY3VVV2JZRUFFc3MtYUJudmNOMUJLdVdDaERkU19hbXNXa1NWWENSX3E3X09WU1Nqd0FlNk51YkxnT0xaTmRYTU1wUQ?oc=5",
-   "presses": [
-    "메디코파마"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9peHNIYWxzNFh4bzhZdkxNQkphTmNMU3JMOHhxd1YxUmhsd1YxOHVrY3VVV2JZRUFFc3MtYUJudmNOMUJLdVdDaERkU19hbXNXa1NWWENSX3E3X09WU1Nqd0FlNk51YkxnT0xaTmRYTU1wUQ?oc=5",
-     "press": "메디코파마"
-    }
-   ],
-   "count": 1
   },
   {
    "ts": "2026-12-08T14:50:20+09:00",
@@ -309,14 +390,42 @@
    "title": "솔트룩스 26.08% 급등…3분기 영업이익 흑자 전환",
    "desc": "솔트룩스 26.08% 급등…3분기 영업이익 흑자 전환 잡포스트",
    "press": "잡포스트",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TSGpOamRRMFJhQ0duSm5GYmlSQjBnR1ltNHU0OGxlR1pzZm5uamdWdzRCMkwwSXZQcXdQLVJtT1VtRWFJa0txSDlsWUpNUnRlWHp6ODVZTFpKTzNWSVFkOTdJLURNQ003V3I5R0I5WUxMd9IBckFVX3lxTE9TSGpOamRRMFJhQ0duSm5GYmlSQjBnR1ltNHU0OGxlR1pzZm5uamdWdzRCMkwwSXZQcXdQLVJtT1VtRWFJa0txSDlsWUpNUnRlWHp6ODVZTFpKTzNWSVFkOTdJLURNQ003V3I5R0I5WUxMdw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DeXNBWHBoYXRRemxQV0xlNTBla2JMbDdWVHlZVnlBR2htS0V5cW12NFlTdGQ4TjJERVRVdTB5LW5SS1BtekhoRFA2NDBmYmFtOXBnUHhiVGZRY0NWNnpDUWVnMWVlTllndzFKSWhn0gFyQVVfeXFMT1NIak5qZFEwUmFDR25KbkZiaVJCMGdHWW00dTQ4bGVHWnNmbm5qZ1Z3NEIyTDBJdlBxd1AtUm1PVW1FYUlrS3FIOWxZSk1SdGVYeno4NVlMWkpPM1ZJUWQ5N0ktRE1DTTdXcjlHQjlZTEx3?oc=5",
    "presses": [
     "잡포스트"
    ],
    "links": [
     {
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DeXNBWHBoYXRRemxQV0xlNTBla2JMbDdWVHlZVnlBR2htS0V5cW12NFlTdGQ4TjJERVRVdTB5LW5SS1BtekhoRFA2NDBmYmFtOXBnUHhiVGZRY0NWNnpDUWVnMWVlTllndzFKSWhn0gFyQVVfeXFMT1NIak5qZFEwUmFDR25KbkZiaVJCMGdHWW00dTQ4bGVHWnNmbm5qZ1Z3NEIyTDBJdlBxd1AtUm1PVW1FYUlrS3FIOWxZSk1SdGVYeno4NVlMWkpPM1ZJUWQ5N0ktRE1DTTdXcjlHQjlZTEx3?oc=5",
+     "press": "잡포스트"
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TSGpOamRRMFJhQ0duSm5GYmlSQjBnR1ltNHU0OGxlR1pzZm5uamdWdzRCMkwwSXZQcXdQLVJtT1VtRWFJa0txSDlsWUpNUnRlWHp6ODVZTFpKTzNWSVFkOTdJLURNQ003V3I5R0I5WUxMd9IBckFVX3lxTE9TSGpOamRRMFJhQ0duSm5GYmlSQjBnR1ltNHU0OGxlR1pzZm5uamdWdzRCMkwwSXZQcXdQLVJtT1VtRWFJa0txSDlsWUpNUnRlWHp6ODVZTFpKTzNWSVFkOTdJLURNQ003V3I5R0I5WUxMdw?oc=5",
      "press": "잡포스트"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "ts": "2026-12-08T14:33:32+09:00",
+   "date": "2026-12-08",
+   "time": "14:33",
+   "name": "씨어스",
+   "code": "458870",
+   "market": "코스닥",
+   "sector": "의료용 기기 제조업",
+   "category": "임상·허가",
+   "title": "씨어스, 심전도 분석 ‘모비케어’ 호주 품목허가 취득…북미 이어 오세아니아 진출",
+   "desc": "씨어스, 심전도 분석 ‘모비케어’ 호주 품목허가 취득…북미 이어 오세아니아 진출 더스탁(The Stock)",
+   "press": "더스탁(The Stock)",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tWDFKeU9CSHRpRjB6bFU2cl9ZMUZYcHJydWpyQnZwQmU4U0hNN2FsTmJocUJucnVlYmNMcXFDVEJscUR1QnFCTXNSaGFpT3dDam9TLWRGNklMUnVORGJKZTg4OGdJcmtoV0E?oc=5",
+   "presses": [
+    "더스탁(The Stock)"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tWDFKeU9CSHRpRjB6bFU2cl9ZMUZYcHJydWpyQnZwQmU4U0hNN2FsTmJocUJucnVlYmNMcXFDVEJscUR1QnFCTXNSaGFpT3dDam9TLWRGNklMUnVORGJKZTg4OGdJcmtoV0E?oc=5",
+     "press": "더스탁(The Stock)"
     }
    ],
    "count": 1
@@ -392,6 +501,40 @@
     }
    ],
    "count": 1
+  },
+  {
+   "ts": "2026-12-08T14:24:27+09:00",
+   "date": "2026-12-08",
+   "time": "14:24",
+   "name": "대웅제약",
+   "code": "069620",
+   "market": "유가",
+   "sector": "의약품 제조업",
+   "category": "수주·계약",
+   "title": "대웅제약, 남아공·튀니지에 당뇨 신약 '엔블로' 공급계약",
+   "desc": "대웅제약, 남아공·튀니지에 당뇨 신약 '엔블로' 공급계약 메디소비자뉴스",
+   "press": "메디소비자뉴스",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBORkxncVRsdU41OHNZR2hDSEM5YzgteWxJVTRuNm5vQWgtaG9saGhuTHdPeV9oMVVhem51U2tEOWtGTW5GQ2dlbF9fVEx6ck9sQjdTRXowMklTZGcwcE96bklZZldGS2I3eHdWWTlXaVJ2Z1nSAXZBVV95cUxOTGowQW0wbmwwdkpjUzEtTUVHR3FaeTNiam9QcjVPUm9nbFpHeEtHU01xYkpKUTQ0YlpTZDVPY1RLdkpqNk9IOWhPT3JGSVE2a1lxWXBIU1FMVFJzVmcxS2h5LV93ckpxTXRWTGVHcFFtRVlNbExn?oc=5",
+   "presses": [
+    "메디소비자뉴스",
+    "메디코파마",
+    "뉴데일리 경제"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBORkxncVRsdU41OHNZR2hDSEM5YzgteWxJVTRuNm5vQWgtaG9saGhuTHdPeV9oMVVhem51U2tEOWtGTW5GQ2dlbF9fVEx6ck9sQjdTRXowMklTZGcwcE96bklZZldGS2I3eHdWWTlXaVJ2Z1nSAXZBVV95cUxOTGowQW0wbmwwdkpjUzEtTUVHR3FaeTNiam9QcjVPUm9nbFpHeEtHU01xYkpKUTQ0YlpTZDVPY1RLdkpqNk9IOWhPT3JGSVE2a1lxWXBIU1FMVFJzVmcxS2h5LV93ckpxTXRWTGVHcFFtRVlNbExn?oc=5",
+     "press": "메디소비자뉴스"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9peHNIYWxzNFh4bzhZdkxNQkphTmNMU3JMOHhxd1YxUmhsd1YxOHVrY3VVV2JZRUFFc3MtYUJudmNOMUJLdVdDaERkU19hbXNXa1NWWENSX3E3X09WU1Nqd0FlNk51YkxnT0xaTmRYTU1wUQ?oc=5",
+     "press": "메디코파마"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GcmIzaFJvSnlqTElGejhHZFhsdmZFaVA0dEVZWDV0N0pPXzVMY2FyWFVCSXJOT1pnM1FhV280ZlVlS2sybl9HZDc0cGJNNHpJTTRRdjk5UlY5N2tsZklRWXpJZ0lrRXAyVDZwZUdreFYxMnlKNGkzbzFpWdIBgAFBVV95cUxOWEtjNGJfVThKVXRscWN6eHo3dFNWcmZLcHZWa2VoUllVbnEwcWhBMEtxTkg5T05XR3VINnFYYi1qaUx4N0k2Q2xyMTY3X2N0QVNLckdxZHc4N2haaDJMMVFNamZKZUdBQ1dDMGszd3c1TzQ0SWlMbVdkajRMSlBtdQ?oc=5",
+     "press": "뉴데일리 경제"
+    }
+   ],
+   "count": 3
   },
   {
    "ts": "2026-12-08T13:54:05+09:00",
@@ -681,40 +824,6 @@
     }
    ],
    "count": 1
-  },
-  {
-   "ts": "2026-12-08T12:35:00+09:00",
-   "date": "2026-12-08",
-   "time": "12:35",
-   "name": "씨어스",
-   "code": "458870",
-   "market": "코스닥",
-   "sector": "의료용 기기 제조업",
-   "category": "임상·허가",
-   "title": "씨어스, 호주서 ‘모비케어’ 품목허가⋯글로벌 의료AI 사업 확대",
-   "desc": "씨어스, 호주서 ‘모비케어’ 품목허가⋯글로벌 의료AI 사업 확대 이투데이",
-   "press": "이투데이",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPSG44Vldzcm9DNEpPdm9Fc2dzM3QtaHB4ZXRLVWNpa0lxUVg2TUllSWpDQm9tYlRNbkFCZmw2ZldtNHFGNDJucXVIUk5rck9rZmFHWA?oc=5",
-   "presses": [
-    "이투데이",
-    "더스탁(The Stock)",
-    "뉴시스"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPSG44Vldzcm9DNEpPdm9Fc2dzM3QtaHB4ZXRLVWNpa0lxUVg2TUllSWpDQm9tYlRNbkFCZmw2ZldtNHFGNDJucXVIUk5rck9rZmFHWA?oc=5",
-     "press": "이투데이"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tWDFKeU9CSHRpRjB6bFU2cl9ZMUZYcHJydWpyQnZwQmU4U0hNN2FsTmJocUJucnVlYmNMcXFDVEJscUR1QnFCTXNSaGFpT3dDam9TLWRGNklMUnVORGJKZTg4OGdJcmtoV0E?oc=5",
-     "press": "더스탁(The Stock)"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4UTJlcXlsRGdabXNFckVWZkc3NzBMOFA0Y2d0Mng3UXBYejg4X0NoQ3I5OERCWFpTSWYxRUJObjBvYTEtV21sWDdZS0Nfdld0QVNGTHpqYXU3N0hIeHJxStIBeEFVX3lxTE45R05zTTdDb3pBZldla3dRalk3ODdlLVlMR05RVU5nNDlPSzlYSEdnTktSTkJtNFBPdXNWZzF1c2VIU2R3RFF5Q2h1OXU2ZmRnMzFyUnRXRUMtWFpUVV9MM1ZaNkg0OUNDWmc3TDNoa1JlS0M2VnJUeg?oc=5",
-     "press": "뉴시스"
-    }
-   ],
-   "count": 3
   },
   {
    "ts": "2026-12-08T12:32:18+09:00",
@@ -1278,6 +1387,7 @@
     "데일리인베스트",
     "디지털투데이",
     "마켓인",
+    "파이낸스투데이",
     "뉴시스",
     "현대경제신문"
    ],
@@ -1470,14 +1580,9 @@
     "뉴스타운",
     "데일리한국",
     "파이낸스스코프",
-    "더바이오",
-    "뉴스핌",
     "데일리바이트",
     "라포르시안",
-    "이데일리",
-    "이투데이",
-    "메디파나뉴스",
-    "전자신문"
+    "이투데이"
    ],
    "links": [
     {
@@ -1556,7 +1661,8 @@
     "Chosunbiz",
     "머니투데이",
     "에너지경제신문",
-    "비건뉴스"
+    "비건뉴스",
+    "투데이코리아"
    ],
    "links": [
     {
@@ -1577,6 +1683,30 @@
     }
    ],
    "count": 4
+  },
+  {
+   "ts": "2026-12-08T08:59:00+09:00",
+   "date": "2026-12-08",
+   "time": "08:59",
+   "name": "인지컨트롤스",
+   "code": "023800",
+   "market": "유가",
+   "sector": "자동차 신품 부품 제조업",
+   "category": "수주·계약",
+   "title": "인지컨트롤스, 올해 전동화 부품 6243억원 수주…\"내년 수익성 강화\"",
+   "desc": "인지컨트롤스, 올해 전동화 부품 6243억원 수주…\"내년 수익성 강화\" 뉴스핌",
+   "press": "뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ObXlSeWR6cHBZV2ZRM3BES3J1eVZvc2RZU3A4ck1xaHJnN0djZ1NfU2hjTmZxUEpHQzFqWVNtaUkySVN0Qk5wV1NEQnNMUTZFYTB6VVY2WklzZVNQ?oc=5",
+   "presses": [
+    "뉴스핌"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ObXlSeWR6cHBZV2ZRM3BES3J1eVZvc2RZU3A4ck1xaHJnN0djZ1NfU2hjTmZxUEpHQzFqWVNtaUkySVN0Qk5wV1NEQnNMUTZFYTB6VVY2WklzZVNQ?oc=5",
+     "press": "뉴스핌"
+    }
+   ],
+   "count": 1
   },
   {
    "ts": "2026-12-08T08:44:58+09:00",
@@ -2010,282 +2140,158 @@
     }
    ],
    "count": 1
-  },
-  {
-   "ts": "2026-12-07T22:09:50+09:00",
-   "date": "2026-12-07",
-   "time": "22:09",
-   "name": "에이피알",
-   "code": "278470",
-   "market": "유가",
-   "sector": "기타 화학제품 제조업",
-   "category": "급등·특징주",
-   "title": "에이피알 올 240%↑…미용기기株 고공행진",
-   "desc": "에이피알 올 240%↑…미용기기株 고공행진 TradingView",
-   "press": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByWlh5RjNuQ2FtajNwU3dsWWdLdDdaSlBvRWd5dWJSM1JsTlByZERZS0t0c1JBbDFDWDlQQmlPNXJPMTkyS2NIODVYYWwycXlVdFJVc1RuRkttbFFMWDZwT1B4RnFQck1X?oc=5",
-   "presses": [
-    "TradingView"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByWlh5RjNuQ2FtajNwU3dsWWdLdDdaSlBvRWd5dWJSM1JsTlByZERZS0t0c1JBbDFDWDlQQmlPNXJPMTkyS2NIODVYYWwycXlVdFJVc1RuRkttbFFMWDZwT1B4RnFQck1X?oc=5",
-     "press": "TradingView"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BTkZuMmh0OWsweU1DT1h5R2FWU05UdU9xalNTbmZPWkJmTVJPYTRReXFJWmhKdDEwb0ltTzF3ZS1CT3RuUjBvUHBnRzBqSWVpNGEyYnp4Nm9NVFVGbnF6SGlZSzhPQXJR?oc=5",
-     "press": "TradingView"
-    }
-   ],
-   "count": 2
-  },
-  {
-   "ts": "2026-12-07T22:09:24+09:00",
-   "date": "2026-12-07",
-   "time": "22:09",
-   "name": "인스웨이브",
-   "code": "450520",
-   "market": "코스닥",
-   "sector": "소프트웨어 개발 및 공급업",
-   "category": "수주·계약",
-   "title": "[2026년 10월]인스웨이브, 코스콤과 39억원 규모 공급계약",
-   "desc": "[2026년 10월]인스웨이브, 코스콤과 39억원 규모 공급계약 데이터투자",
-   "press": "데이터투자",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sZjhodGVVSlNDZi1IT2VKS3ZFWks4VFA0MHBWQzAwREt2dXNJWGVCX2xqNEIxZExKYmw5aDJoaHY4YVFvWTNOeVA3bDdiS29GRDQ5TzFVNzQ1bGFwbDFMazBMNHJxNnNBdXQ5alFsM3Q0UVU?oc=5",
-   "presses": [
-    "데이터투자"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sZjhodGVVSlNDZi1IT2VKS3ZFWks4VFA0MHBWQzAwREt2dXNJWGVCX2xqNEIxZExKYmw5aDJoaHY4YVFvWTNOeVA3bDdiS29GRDQ5TzFVNzQ1bGFwbDFMazBMNHJxNnNBdXQ5alFsM3Q0UVU?oc=5",
-     "press": "데이터투자"
-    }
-   ],
-   "count": 1
-  },
-  {
-   "ts": "2026-12-07T22:06:10+09:00",
-   "date": "2026-12-07",
-   "time": "22:06",
-   "name": "코위버",
-   "code": "056360",
-   "market": "코스닥",
-   "sector": "통신 및 방송 장비 제조업",
-   "category": "급등·특징주",
-   "title": "코위버(056360) 주가 12.79% 급등, 최근 9개월 주요 공시는 0건",
-   "desc": "코위버(056360) 주가 12.79% 급등, 최근 9개월 주요 공시는 0건 시사매거진",
-   "press": "시사매거진",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14a3d3cWUtSWZDWi13VmpuZ2d1LUltVjJveGxTWERhZFQxTE1JVDBkZ2otaHpYQjhGUzZ3bTJZeFdGaXBtaEFOcjZwTm1oU182U3otTFdZVHVkOVFuNDFLRmFB?oc=5",
-   "presses": [
-    "시사매거진"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14a3d3cWUtSWZDWi13VmpuZ2d1LUltVjJveGxTWERhZFQxTE1JVDBkZ2otaHpYQjhGUzZ3bTJZeFdGaXBtaEFOcjZwTm1oU182U3otTFdZVHVkOVFuNDFLRmFB?oc=5",
-     "press": "시사매거진"
-    }
-   ],
-   "count": 1
-  },
-  {
-   "ts": "2026-12-07T21:19:29+09:00",
-   "date": "2026-12-07",
-   "time": "21:19",
-   "name": "오리엔트바이오",
-   "code": "002630",
-   "market": "유가",
-   "sector": "의약품 제조업",
-   "category": "주주환원",
-   "title": "오리엔트바이오 보유 자사주 전량 6425주 소각",
-   "desc": "오리엔트바이오 보유 자사주 전량 6425주 소각 비건뉴스",
-   "press": "비건뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QRTNOSkhGR3FNdmp3WGlIcnBBY3dQdXdzcEpuT2dkTjZ0bklYT2Q4S3lCYWdLX010cjhxVmJoQ1lfd2gwYUVLT1MwcVA4RHFaYmptcG5yTXZacXJGUm9VYXNFM3pmQQ?oc=5",
-   "presses": [
-    "비건뉴스"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QRTNOSkhGR3FNdmp3WGlIcnBBY3dQdXdzcEpuT2dkTjZ0bklYT2Q4S3lCYWdLX010cjhxVmJoQ1lfd2gwYUVLT1MwcVA4RHFaYmptcG5yTXZacXJGUm9VYXNFM3pmQQ?oc=5",
-     "press": "비건뉴스"
-    }
-   ],
-   "count": 1
-  },
-  {
-   "ts": "2026-12-07T21:04:49+09:00",
-   "date": "2026-12-07",
-   "time": "21:04",
-   "name": "현대로템",
-   "code": "064350",
-   "market": "유가",
-   "sector": "그외 기타 운송장비 제조업",
-   "category": "수주·계약",
-   "title": "[속보] 현대로템, 3445억원 규모 대만 타오위안 브라운라인 E&M 공급계약…지난해 매출액의 5.9%",
-   "desc": "[속보] 현대로템, 3445억원 규모 대만 타오위안 브라운라인 E&M 공급계약…지난해 매출액의 5.9% CBC뉴스",
-   "press": "CBC뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5anJib1lzeU4yQ1hrdVU0MG9kaE05enZxQmo1N01UMXZqR2Q4dGtETXE4dGNHTUd0N2VPM0UtelVrTlZ6ZmhuUWhpM1NOWXBKNDE2dVlLRTY0aDZpZzRvSG9Tcw?oc=5",
-   "presses": [
-    "CBC뉴스"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5anJib1lzeU4yQ1hrdVU0MG9kaE05enZxQmo1N01UMXZqR2Q4dGtETXE4dGNHTUd0N2VPM0UtelVrTlZ6ZmhuUWhpM1NOWXBKNDE2dVlLRTY0aDZpZzRvSG9Tcw?oc=5",
-     "press": "CBC뉴스"
-    }
-   ],
-   "count": 1
   }
  ],
  "headlines": [
   {
-   "time": "12-08 16:11",
-   "title": "[인기검색TOP5] HD현대, SKAI, 에스엔시스, 롯데지주, LG에너지솔루션",
+   "time": "12-08 16:48",
+   "title": "회계법인 매출 6.2조에도 본업은 역성장...저연차 회계사 비중 30% 붕괴",
    "press": "매일경제",
-   "link": "https://www.mk.co.kr/news/stock/12228957"
+   "link": "https://www.mk.co.kr/news/stock/12228993"
   },
   {
-   "time": "12-08 16:06",
-   "title": "울산시 제안 '공장 1대지 1허가 규제완화', 우수사례 선정",
+   "time": "12-08 16:47",
+   "title": "창원시, 웅동1지구 휴양문화시설부지에 파크골프장 조성 추진",
    "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261208141200057"
+   "link": "https://www.yna.co.kr/view/AKR20261208154400052"
   },
   {
-   "time": "12-08 16:05",
-   "title": "한미약품, 황상연 후임 인선 착수…“이사회서 조속히 결정”",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=03509606645676552"
-  },
-  {
-   "time": "12-08 16:04",
-   "title": "용선 운반부터 마감 공정까지 자동화…포항제철소, 통합제어 기반 확대",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=03512886645676552"
-  },
-  {
-   "time": "12-08 16:04",
-   "title": "美, 대미투자 76억불 추가 요청…정부, 22일까지 송금 결정",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=03506326645676552"
-  },
-  {
-   "time": "12-08 16:03",
-   "title": "내년 최저임금만 `月 223만원`…소상공인들 \"업종 구분 꼭 해 달라\" 호소",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=03503046645676552"
-  },
-  {
-   "time": "12-08 16:02",
-   "title": "\"산타는 저점에서 출발한다…코스피 내년초 랠리 가능성\"",
-   "press": "한국경제",
-   "link": "https://n.news.naver.com/mnews/article/015/0005363337"
-  },
-  {
-   "time": "12-08 16:01",
-   "title": "日 초장기채 금리 급락…30년물 입찰 '흥행'에 국채 랠리",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=03499766645676552"
-  },
-  {
-   "time": "12-08 16:00",
-   "title": "해외경제정보드림 방문자 2000만명 돌파…1년 새 두 배",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=03493206645676552"
-  },
-  {
-   "time": "12-08 16:00",
-   "title": "\"기지국이 AI 두뇌로\"…정부·엔비디아, 6G 시대 앞당긴다",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=03489926645676552"
-  },
-  {
-   "time": "12-08 16:00",
-   "title": "[게시판] 해외경제정보드림 포털 연 방문자 2천만명 돌파",
+   "time": "12-08 16:42",
+   "title": "국세청, '세무냥이' 세무사 합격 취소 결정…추가 합격자는 없어",
    "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261208134100003"
+   "link": "https://www.yna.co.kr/view/AKR20261208152551002"
   },
   {
-   "time": "12-08 16:00",
-   "title": "정부, 대미투자 1호에 76억달러 추가 송금 검토…총 100억달러",
+   "time": "12-08 16:41",
+   "title": "‘전약후강’ 코스피, 2% 반등 5300선 마감…반도체 ‘선방’·LG엔솔 8%↑[투자360]",
+   "press": "헤럴드경제",
+   "link": "https://n.news.naver.com/mnews/article/016/0002734218"
+  },
+  {
+   "time": "12-08 16:40",
+   "title": "국고채 금리 일제히 하락…3년물 연 3.682%",
    "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261208140600002"
+   "link": "https://www.yna.co.kr/view/AKR20261208153100008"
   },
   {
-   "time": "12-08 15:59",
-   "title": "자대위가 우수사례로 콕 집은 더존비즈온·롯데렌탈...유진證과 다른 점은",
+   "time": "12-08 16:39",
+   "title": "[속보] 국세청, '세무냥이' 세무사 합격 취소 결정…추가 합격자는 없어",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261208152500002"
+  },
+  {
+   "time": "12-08 16:35",
+   "title": "라미드그룹, 웅진 렉스필드CC 품는다",
+   "press": "매일경제",
+   "link": "https://n.news.naver.com/mnews/article/009/0005775010"
+  },
+  {
+   "time": "12-08 16:33",
+   "title": "하락률 상위 11개 중 10개가 중국 ETF…무슨 일이?",
+   "press": "머니투데이",
+   "link": "https://n.news.naver.com/mnews/article/008/0005452427"
+  },
+  {
+   "time": "12-08 16:32",
+   "title": "대전환위 쏘아 올린 M&A 룰 개편론… 들썩이는 지주사·저PBR주",
    "press": "조선비즈",
-   "link": "https://n.news.naver.com/mnews/article/366/0001210237"
+   "link": "https://n.news.naver.com/mnews/article/366/0001210252"
   },
   {
-   "time": "12-08 15:59",
-   "title": "녹십자·신세계·에쓰오일…반도체 흔들릴 때 '실적 반등주' 주목",
+   "time": "12-08 16:31",
+   "title": "해남군·광주본부세관·수협, 지역제조산업 보호 '맞손'",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261208149200054"
+  },
+  {
+   "time": "12-08 16:31",
+   "title": "[특징주] 자본시장대전환위 활동 개시에 주주환원 기대감↑…지주사 강세(종합)",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261208058151008"
+  },
+  {
+   "time": "12-08 16:31",
+   "title": "유한재단, 북한이탈주민 가정에 장학금 5억원 지원",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261208147400017"
+  },
+  {
+   "time": "12-08 16:30",
+   "title": "상의·대구시, AI·반도체 인재 양성 협력…SK도 산학 프로젝트(종합2보)",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261208117251003"
+  },
+  {
+   "time": "12-08 16:30",
+   "title": "송미령 장관, 농림식품 미래성장포럼 참석…농림위성 활용 논의",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261208065000030"
+  },
+  {
+   "time": "12-08 16:26",
+   "title": "\"이제 남은 날은 5일 뿐\"…코스피 상승에도 웃지 못하는 이유",
    "press": "한국경제",
-   "link": "https://n.news.naver.com/mnews/article/015/0005363336"
+   "link": "https://www.hankyung.com/article/202612086929i"
   },
   {
-   "time": "12-08 15:58",
-   "title": "노소영 두 번째 불출석…공소청 \"SNS엔 칡 캐고 아프리카 사진\"",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=03480086645676552"
+   "time": "12-08 16:26",
+   "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 8일)",
+   "press": "한국경제",
+   "link": "https://n.news.naver.com/mnews/article/015/0005363349"
   },
   {
-   "time": "12-08 15:58",
-   "title": "[특징주] 삼전 0.8%, 하이닉스 2.9% 강세…3거래일만 상승 마감(종합)",
+   "time": "12-08 16:25",
+   "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
    "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261208046251008"
+   "link": "https://www.yna.co.kr/view/AKR20261208144400002"
   },
   {
-   "time": "12-08 15:58",
-   "title": "[마켓인]시장가라더니 회사 마음대로…에이프로젠바이오 CB 평가 논란",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=03470246645676552"
-  },
-  {
-   "time": "12-08 15:56",
-   "title": "서울부민병원, 국산 로봇 인공고관절 전치환술 100례 달성",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=03466966645676552"
-  },
-  {
-   "time": "12-08 15:56",
-   "title": "반등 성공한 코스피, 2% 상승…지주사株 강세[마켓뷰]",
-   "press": "조선비즈",
-   "link": "https://n.news.naver.com/mnews/article/366/0001210236"
-  },
-  {
-   "time": "12-08 15:56",
-   "title": "“2% 급락 출발, 2% 급등 마감”…코스피 5300선 탈환",
-   "press": "디지털데일리",
-   "link": "https://n.news.naver.com/mnews/article/138/0002251367"
-  },
-  {
-   "time": "12-08 15:55",
-   "title": "의정부시, 아이파크현대산업개발과 공동주택 건설 상생 협약",
+   "time": "12-08 16:23",
+   "title": "코스피 하락세 끊어냈지만…외인 순매도 지속·거래대금 '바닥'",
    "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261208140000060"
+   "link": "https://www.yna.co.kr/view/AKR20261208146600008"
   },
   {
-   "time": "12-08 15:54",
-   "title": "유네스코 한지의 아름다움을 상품으로…뮷즈, ‘안녕하길’ 선봬",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=03460406645676552"
+   "time": "12-08 16:21",
+   "title": "경남 제조 중기 40% \"숙련 외국인근로자 이탈로 생산 차질 겪어\"",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261208146300052"
   },
   {
-   "time": "12-08 15:53",
-   "title": "불필요한 검사 줄이자는데…의사들이 망설이는 이유",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=03457126645676552"
+   "time": "12-08 16:20",
+   "title": "먼저 물어준 판매사, 더 큰 책임은 운용사…'선배상' 관행 도마",
+   "press": "머니투데이",
+   "link": "https://n.news.naver.com/mnews/article/008/0005452410"
   },
   {
-   "time": "12-08 15:53",
-   "title": "앱으로 환전하면 매주 포인트 추첨…iM뱅크, 내년 2월7일까지 이벤트",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=03453846645676552"
+   "time": "12-08 16:18",
+   "title": "韓총리 \"국가 통계, 정책 나침반…정확·중립성 흔들려선 안 돼\"",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261208145600001"
   },
   {
-   "time": "12-08 15:53",
-   "title": "경북일고, 공립 두 번째 IB DP 후보학교…탐구·서술형 수업 확대",
-   "press": "이데일리",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=03450566645676552"
+   "time": "12-08 16:16",
+   "title": "\"10년내 매출 10배 뛴다\"…증권가가 추천한 '이 종목' [분석+]",
+   "press": "한국경제",
+   "link": "https://www.hankyung.com/article/202612086885i"
+  },
+  {
+   "time": "12-08 16:16",
+   "title": "서울시 7급 임용시험 고득점자 16배 급증…\"AI 부정행위 점검필요\"",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261208142300004"
+  },
+  {
+   "time": "12-08 16:16",
+   "title": "\"꿈꾸던 평단이 되었나요?\"…증권사 SNS 게시물에, \"돈 꾸는 어른 됐다\" 발끈 [어떻게 생각하세요]",
+   "press": "파이낸셜뉴스",
+   "link": "https://n.news.naver.com/mnews/article/014/0005616082"
+  },
+  {
+   "time": "12-08 16:16",
+   "title": "“5000만원 잃었는데 세금만 300만원”…연말 ‘절세 매도’ 전략은",
+   "press": "중앙일보",
+   "link": "https://n.news.naver.com/mnews/article/025/0003570986"
   }
  ]
 }
