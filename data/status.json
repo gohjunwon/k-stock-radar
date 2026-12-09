@@ -1,11 +1,9 @@
 {
- "checkedAt": "2026-12-09 03:41",
- "updatedAt": "2026-12-09 03:41",
- "mode": "news",
- "failed": [
-  "한국경제"
- ],
- "fullAt": "2026-12-08 16:04",
+ "checkedAt": "2026-12-09 14:33",
+ "updatedAt": "2026-12-09 14:33",
+ "mode": "full",
+ "failed": [],
+ "fullAt": "2026-12-09 14:33",
  "sources": [
   {
    "name": "네이버 주요뉴스",
@@ -14,9 +12,8 @@
   },
   {
    "name": "한국경제",
-   "count": 0,
-   "ok": false,
-   "error": "https://www.hankyung.com/feed/finance -> HTTP 403"
+   "count": 50,
+   "ok": true
   },
   {
    "name": "매일경제",
@@ -35,54 +32,54 @@
   },
   {
    "name": "구글뉴스:공급계약 체결",
-   "count": 50,
+   "count": 55,
    "ok": true
   },
   {
    "name": "구글뉴스:수주 계약",
-   "count": 57,
+   "count": 100,
    "ok": true
   },
   {
    "name": "구글뉴스:임상 성공",
-   "count": 48,
+   "count": 47,
    "ok": true
   },
   {
    "name": "구글뉴스:품목허가",
-   "count": 39,
+   "count": 99,
    "ok": true
   },
   {
    "name": "구글뉴스:기술수출",
-   "count": 64,
+   "count": 63,
    "ok": true
   },
   {
    "name": "구글뉴스:자사주 소각",
-   "count": 37,
+   "count": 45,
    "ok": true
   },
   {
    "name": "구글뉴스:최대 실적",
-   "count": 44,
+   "count": 53,
    "ok": true
   },
   {
    "name": "구글뉴스:흑자전환",
-   "count": 54,
+   "count": 48,
    "ok": true
   },
   {
    "name": "구글뉴스:상한가 특징주",
-   "count": 24,
+   "count": 18,
    "ok": true
   },
   {
    "name": "구글뉴스:신고가 특징주",
-   "count": 9,
+   "count": 5,
    "ok": true
   }
  ],
- "newsUpdatedAt": "2026-12-09 03:41"
+ "newsUpdatedAt": "2026-12-09 14:33"
 }
