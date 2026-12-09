@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09 14:53",
+ "updatedAt": "2026-12-09 15:14",
  "sources": [
   "네이버 주요뉴스",
   "한국경제",
@@ -18,6 +18,30 @@
   "구글뉴스:신고가 특징주"
  ],
  "catalysts": [
+  {
+   "ts": "2026-12-09T14:59:52+09:00",
+   "date": "2026-12-09",
+   "time": "14:59",
+   "name": "현대약품",
+   "code": "004310",
+   "market": "유가",
+   "sector": "의약품 제조업",
+   "category": "임상·허가",
+   "title": "현대약품 임신중지약, 국내 첫 품목허가···내년 1Q 시장 진입",
+   "desc": "현대약품 임신중지약, 국내 첫 품목허가···내년 1Q 시장 진입 뉴스웨이",
+   "press": "뉴스웨이",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yTWFNNkJWVTc1V1loZ05iV1FwbUlxbVljT1RJUnA1Qk5ybVRLdUVMNno5OFN6VVNGR3NuM2ctZHVid2tvSEZWRUk4WHktYkw2eWJYb3RFdklpTS1YMktQcjlMQ3JQWUc2S0E?oc=5",
+   "presses": [
+    "뉴스웨이"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yTWFNNkJWVTc1V1loZ05iV1FwbUlxbVljT1RJUnA1Qk5ybVRLdUVMNno5OFN6VVNGR3NuM2ctZHVid2tvSEZWRUk4WHktYkw2eWJYb3RFdklpTS1YMktQcjlMQ3JQWUc2S0E?oc=5",
+     "press": "뉴스웨이"
+    }
+   ],
+   "count": 1
+  },
   {
    "ts": "2026-12-09T14:49:58+09:00",
    "date": "2026-12-09",
@@ -38,9 +62,13 @@
     {
      "url": "https://www.mk.co.kr/news/stock/12229912",
      "press": "매일경제"
+    },
+    {
+     "url": "https://n.news.naver.com/mnews/article/009/0005775474",
+     "press": "매일경제"
     }
    ],
-   "count": 1
+   "count": 2
   },
   {
    "ts": "2026-12-09T14:43:25+09:00",
@@ -104,15 +132,20 @@
    "press": "한국경제",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56c0VqN0Vqai1valBGLU04LUk0b25tdXlBWld5VHhSLVV1bUVvMU4xWlMwQm05OERGeDMtWkJFZ1hkSmJ5VDRrMGkxWGdTWVR5VU1LejZJZnA1QQ?oc=5",
    "presses": [
-    "한국경제"
+    "한국경제",
+    "이투데이"
    ],
    "links": [
     {
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56c0VqN0Vqai1valBGLU04LUk0b25tdXlBWld5VHhSLVV1bUVvMU4xWlMwQm05OERGeDMtWkJFZ1hkSmJ5VDRrMGkxWGdTWVR5VU1LejZJZnA1QQ?oc=5",
      "press": "한국경제"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oODFCc3o3NklLLVBlaFZoUF9fOEZqXzA3VjZlbDlrOUU3RnRkQ0VzUUwtZTg5eU94ZjRGank4bzRoYkdfSkktT3hzMzM5YnFCeUZpY056aXpWRGNhczIxTFphdERRbDg2Q1JYb1RB?oc=5",
+     "press": "이투데이"
     }
    ],
-   "count": 1
+   "count": 2
   },
   {
    "ts": "2026-12-09T14:09:39+09:00",
@@ -202,7 +235,8 @@
    "presses": [
     "톱스타뉴스",
     "디지털투데이",
-    "CBC뉴스"
+    "CBC뉴스",
+    "FA저널"
    ],
    "links": [
     {
@@ -216,9 +250,13 @@
     {
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IeFQ5cFpwMG85d1NUVG1jNW9WaTRJdUlwSHVsdWY4QVBpc01xbUtPZmkzbUNIcmUtTC1BM0xrSXBCM254MDdLT1FGeXFfNXJRTG1aU3VkOFV4YUt1eTRWUEFsS1ZYX2pY?oc=5",
      "press": "CBC뉴스"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xVk5XU2hzMEEyX0NCZU9iWVUwS0FRNVJKeDhuU0REN3g0bjhPczRmenFqMkhybnJqTWhzYzVOT09fQzlqUUhJTHl3c1dJSnRtMkVMNXVnZjFBVFN6bk1YblFETVhvT3Y2ZlE4?oc=5",
+     "press": "FA저널"
     }
    ],
-   "count": 3
+   "count": 4
   },
   {
    "ts": "2026-12-09T13:49:00+09:00",
@@ -237,7 +275,8 @@
     "이투데이",
     "머니투데이",
     "이데일리",
-    "팜이데일리"
+    "팜이데일리",
+    "뉴스핌"
    ],
    "links": [
     {
@@ -322,7 +361,8 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xNlQ1TGhCbGtzeFRRZ0ZwRFJGZUszQmc5Q2t1cWFBZlBOM290eHhzSm5FNy1adTZYTDQ3Q25JX2tkUXlKbWRSMHNmY3pxUXgyUXEtWTBKR2huSWxNQXJKVkYzV2RpeVJv?oc=5",
    "presses": [
     "뉴스웨이",
-    "헬스케어N"
+    "헬스케어N",
+    "동아일보"
    ],
    "links": [
     {
@@ -332,9 +372,13 @@
     {
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tLXhpWUZTZTVsajN1dndSbjNjbnBfSFYtSUpHcV9DTFZZckJGNXo4a0o4cTNTNmtrTXpXVjZTUEM3NmhabTBSdkp5N2NvVlhvMHN5X3FCaEdCSFg5MngzdG9yRU9UYnNlV2szTHhNZkJzNmVZ?oc=5",
      "press": "헬스케어N"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4WEJCY05VRHk4clFBOXdGVWc1VDN1cy16UG1LNExQWG5pdW52c2RsMVZvUzVzSHdvdXptUnRFZkZFMF9TcGpoTVNzaG1fSElELUZVRXZHaWJLbUF5VnlYN1pCaU1KLXB0ZmlZQnZHZ3Y2U2s3MXfSAWZBVV95cUxQU25tQVhEYV9PVGI5TWVZLWVIek1tYkt2Wk42cFhMcFozRUVOeEdfa1JrMkpZV2x5aENFSXJsR1RRVHNyN2VmdTlZdEFURUx3R1ZLVXNpeXVGMGtHd1hOd0M5OWI4UWc?oc=5",
+     "press": "동아일보"
     }
    ],
-   "count": 2
+   "count": 3
   },
   {
    "ts": "2026-12-09T13:25:17+09:00",
@@ -423,7 +467,8 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QSTRqTFdQX0xmX01ZR1AxMlp5Ul9vakpfSWZzLW16bU5pSUhZZkxfRDJfWVhFMjhjWEpBVkY4d3hmdlVCX3FIZFpiNzFERVo3QXdrbnZBaVAyVlVUeUwzdHktR2ZPZjFaS3dpUHNndENuRmM?oc=5",
    "presses": [
     "데이터투자",
-    "톱스타뉴스"
+    "톱스타뉴스",
+    "약업신문"
    ],
    "links": [
     {
@@ -433,9 +478,13 @@
     {
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5leXVyMVFLU3NnUWpXcnZkdXJqTEpjVHJCdTg0aENlaWVCNTVPclg2c2hsMWtmQzhidE5KOXRnZHNxYURVdVhwaUE5OXNTcGhWQmdMVWhJa1M0SmFDWGcyTDlaOHQ5eGZqbmg2ai1zc0Zwdw?oc=5",
      "press": "톱스타뉴스"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sdmM4emlUc1d5MVV6dWNwR0tBeFJPSDAwaUl2bk03dVBqcFpBc0p1ZTZUWlV2NTdOMGFLRU94cXR5YTVkNVBteEFzcTh4RTlqd3l0TWlWYlF1a21McDd1WVRjTlhQTjd6YzJnYlZpRGNTNkQyS09n?oc=5",
+     "press": "약업신문"
     }
    ],
-   "count": 2
+   "count": 3
   },
   {
    "ts": "2026-12-09T11:39:35+09:00",
@@ -531,7 +580,8 @@
     "파이낸스투데이",
     "톱스타뉴스",
     "디지털투데이",
-    "데일리인베스트"
+    "데일리인베스트",
+    "머니투데이"
    ],
    "links": [
     {
@@ -595,7 +645,6 @@
     "메디칼타임즈",
     "연합뉴스",
     "파이낸스투데이",
-    "약업신문",
     "서울경제TV",
     "뉴스웍스",
     "서울경제"
@@ -685,35 +734,6 @@
    "count": 4
   },
   {
-   "ts": "2026-12-09T10:50:02+09:00",
-   "date": "2026-12-09",
-   "time": "10:50",
-   "name": "까뮤이앤씨",
-   "code": "013700",
-   "market": "유가",
-   "sector": "건물 건설업",
-   "category": "수주·계약",
-   "title": "까뮤이앤씨, 200억4062만원 규모 울산 자동차 일반산업단지 조성공사 수주",
-   "desc": "까뮤이앤씨, 200억4062만원 규모 울산 자동차 일반산업단지 조성공사 수주 디지털투데이",
-   "press": "디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCaU9JQnFrWUhtbGloUHNqclNpTkhpNXVTTUJBZllVZWM1di1QcmZjX2paLW5LSWlaNnEzcTNpcFlZUkwzY2tJanYyWXNfZVltV3Rkakt1Yk43N3ItNFYxeVY2d043bVJDRlN3czU1ZGNQZVBQUWd3YTBEMA?oc=5",
-   "presses": [
-    "디지털투데이",
-    "데일리인베스트"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCaU9JQnFrWUhtbGloUHNqclNpTkhpNXVTTUJBZllVZWM1di1QcmZjX2paLW5LSWlaNnEzcTNpcFlZUkwzY2tJanYyWXNfZVltV3Rkakt1Yk43N3ItNFYxeVY2d043bVJDRlN3czU1ZGNQZVBQUWd3YTBEMA?oc=5",
-     "press": "디지털투데이"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kZWJwSTk5Q2FtT0dWNUpCRTNNRUY5dTdhMmJlclNJQjM3SHRDbm9sbnpEZkxTRGNUM3pGY1BkS1ltVGRVdkNrNmcyWnZURzIxWFdPUmdoX2lyVzJSTWV1ZkM4VGdCNE1hNTZhRtIBb0FVX3lxTE1wUFlPV29tcDlpUGpaRWg4ZWJtWUdrRFk0aXBMUDA2Sm5FejVSb1VBdl9aQ1NJVVBTTVlNV2tNMW5sRmFGU2FCVXdTZ01OX1ROcV9Fb3BYUkw1TEZZemhvMlVJRlpkeDNYZ1lTZ2s4VQ?oc=5",
-     "press": "데일리인베스트"
-    }
-   ],
-   "count": 2
-  },
-  {
    "ts": "2026-12-09T10:45:00+09:00",
    "date": "2026-12-09",
    "time": "10:45",
@@ -741,6 +761,40 @@
     }
    ],
    "count": 2
+  },
+  {
+   "ts": "2026-12-09T10:38:47+09:00",
+   "date": "2026-12-09",
+   "time": "10:38",
+   "name": "까뮤이앤씨",
+   "code": "013700",
+   "market": "유가",
+   "sector": "건물 건설업",
+   "category": "수주·계약",
+   "title": "까뮤이앤씨, 200억원 규모 울산 자동차 일반산업단지 조성공사 계약",
+   "desc": "까뮤이앤씨, 200억원 규모 울산 자동차 일반산업단지 조성공사 계약 데이터투자",
+   "press": "데이터투자",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4VUZHZ1pvNFVDRE5mNzdPMmZXaWhlbU1zZmtfWF93eGJTYXh6NzNDY0h0TThoZDNaREs2eVlDTnZ6VkZfVlVxcHMwRUdHZFRKSk9CLWltUlRUT01SYlY2a3RFNXRlUnM4NGNCdjZWRU1MTFU?oc=5",
+   "presses": [
+    "데이터투자",
+    "디지털투데이",
+    "데일리인베스트"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4VUZHZ1pvNFVDRE5mNzdPMmZXaWhlbU1zZmtfWF93eGJTYXh6NzNDY0h0TThoZDNaREs2eVlDTnZ6VkZfVlVxcHMwRUdHZFRKSk9CLWltUlRUT01SYlY2a3RFNXRlUnM4NGNCdjZWRU1MTFU?oc=5",
+     "press": "데이터투자"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCaU9JQnFrWUhtbGloUHNqclNpTkhpNXVTTUJBZllVZWM1di1QcmZjX2paLW5LSWlaNnEzcTNpcFlZUkwzY2tJanYyWXNfZVltV3Rkakt1Yk43N3ItNFYxeVY2d043bVJDRlN3czU1ZGNQZVBQUWd3YTBEMA?oc=5",
+     "press": "디지털투데이"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kZWJwSTk5Q2FtT0dWNUpCRTNNRUY5dTdhMmJlclNJQjM3SHRDbm9sbnpEZkxTRGNUM3pGY1BkS1ltVGRVdkNrNmcyWnZURzIxWFdPUmdoX2lyVzJSTWV1ZkM4VGdCNE1hNTZhRtIBb0FVX3lxTE1wUFlPV29tcDlpUGpaRWg4ZWJtWUdrRFk0aXBMUDA2Sm5FejVSb1VBdl9aQ1NJVVBTTVlNV2tNMW5sRmFGU2FCVXdTZ01OX1ROcV9Fb3BYUkw1TEZZemhvMlVJRlpkeDNYZ1lTZ2s4VQ?oc=5",
+     "press": "데일리인베스트"
+    }
+   ],
+   "count": 3
   },
   {
    "ts": "2026-12-09T10:37:36+09:00",
@@ -791,9 +845,13 @@
     {
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mVzh5OGVHNUZuTVZxR2JFRnE0elFfUWgzakJDelVTX1FaX2FvVFNtQ3ZpWE43b2d1eFRNZFJaYUJxZXJxd1J4bl9XbHFrM3VKX1FkSTZhS1BjQXRYMDFIU3Z2WS1XUDNrOEFmQWRxTdIBb0FVX3lxTE1mVzh5OGVHNUZuTVZxR2JFRnE0elFfUWgzakJDelVTX1FaX2FvVFNtQ3ZpWE43b2d1eFRNZFJaYUJxZXJxd1J4bl9XbHFrM3VKX1FkSTZhS1BjQXRYMDFIU3Z2WS1XUDNrOEFmQWRxTQ?oc=5",
      "press": "한스경제"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAya29XTUhqdHh0SXhzMENtbTlJdzBJbjJvZ25ZRmd3VnZFZ01hZzlfWmx6MzJkUlR5N3c1V1g4anR2Q0VuVjV4d0JVYTNtd2pBbE9MWUt4TXJlVHNmN1RWTEhGeTR5aW9LTE5Z0gFvQVVfeXFMTWZXOHk4ZUc1Rm5NVnFHYkVGcTR6UV9RaDNqQkN6VVNfUVpfYW9UU21DdmlYTjdvZ3V4VE1kUlphQnFlcnF3UnhuX1dscWszdUpfUWRJNmFLUGNBdFgwMUhTdnZZLVdQM2s4QWZBZHFN?oc=5",
+     "press": "한스경제"
     }
    ],
-   "count": 2
+   "count": 3
   },
   {
    "ts": "2026-12-09T10:35:37+09:00",
@@ -870,8 +928,7 @@
     "데이터투자",
     "파이낸스투데이",
     "디지털투데이",
-    "톱스타뉴스",
-    "데일리인베스트"
+    "톱스타뉴스"
    ],
    "links": [
     {
@@ -1262,12 +1319,13 @@
     "파이낸셜뉴스",
     "파이낸셜포스트",
     "거제타임즈",
-    "Howl.Link",
+    "허프포스트코리아",
     "뉴스드림",
     "산경투데이",
     "민주신문",
     "엠투데이",
-    "문화일보"
+    "문화일보",
+    "스트레이트뉴스"
    ],
    "links": [
     {
@@ -1421,7 +1479,8 @@
     "파이낸셜투데이",
     "매일일보",
     "뉴스락",
-    "데일리팝"
+    "데일리팝",
+    "퍼블릭뉴스통신"
    ],
    "links": [
     {
@@ -2225,38 +2284,92 @@
     }
    ],
    "count": 1
-  },
-  {
-   "ts": "2026-12-08T16:44:56+09:00",
-   "date": "2026-12-08",
-   "time": "16:44",
-   "name": "삼성SDI",
-   "code": "006400",
-   "market": "유가",
-   "sector": "일차전지 및 이차전지 제조업",
-   "category": "급등·특징주",
-   "title": "[오늘의 특징주] 삼성SDI·에스피소프트·지니언스",
-   "desc": "[오늘의 특징주] 삼성SDI·에스피소프트·지니언스 빅터뉴스",
-   "press": "빅터뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZTExDeFVjeGlfSlk2eUNic2VlVWx4Y2poN1pSc2lOc2YyZVBsOTBrNU1vN1JNdU9sdTdIMG5NSUZOVC15dUczWFQ5ZTRacnpxVHNCcFFxNmdHTW9oaG9Kc2xDNFBvcEU?oc=5",
-   "presses": [
-    "빅터뉴스"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZTExDeFVjeGlfSlk2eUNic2VlVWx4Y2poN1pSc2lOc2YyZVBsOTBrNU1vN1JNdU9sdTdIMG5NSUZOVC15dUczWFQ5ZTRacnpxVHNCcFFxNmdHTW9oaG9Kc2xDNFBvcEU?oc=5",
-     "press": "빅터뉴스"
-    }
-   ],
-   "count": 1
   }
  ],
  "headlines": [
   {
-   "time": "12-09 14:49",
+   "time": "12-09 15:09",
+   "title": "익산딸기 홍콩에 첫 수출…내년 5월까지 20t 공급",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261209120600055"
+  },
+  {
+   "time": "12-09 15:05",
+   "title": "광명시, 내년부터 쓰레기 종량제봉투 가격 10% 인상",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261209124500061"
+  },
+  {
+   "time": "12-09 15:04",
+   "title": "경기교육청, 화성·남양주·오산시와 '경기 역사로드' 업무협약",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261209120900061"
+  },
+  {
+   "time": "12-09 15:00",
+   "title": "코트라·KIEP, 2027 미·중·EU 통상장벽 해법 설명회",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261209040200003"
+  },
+  {
+   "time": "12-09 14:57",
+   "title": "서리풀1지구 내 염곡마을 주민들 \"아파트 고밀개발 철회해야\"",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261209121100003"
+  },
+  {
+   "time": "12-09 14:56",
+   "title": "농식품부, 농식품 AI 제품 상용화 지원…내년 판로 개척도(종합)",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261209070251030"
+  },
+  {
+   "time": "12-09 14:55",
+   "title": "SK이노베이션, 원자재 큰손 비톨과 인천석화 공동경영 추진",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261209120500003"
+  },
+  {
+   "time": "12-09 14:55",
+   "title": "메타바이오메드 이사회, 지투지바이오 공개매수 ‘전원 반대’",
+   "press": "매일경제",
+   "link": "https://n.news.naver.com/mnews/article/009/0005775479"
+  },
+  {
+   "time": "12-09 14:55",
+   "title": "2경원 규모 美퇴직연금, 대체투자 자유로워진다",
+   "press": "매일경제",
+   "link": "https://n.news.naver.com/mnews/article/009/0005775478"
+  },
+  {
+   "time": "12-09 14:54",
+   "title": "택배기사 이어 검사 사칭…1억2천만원 잃을 뻔한 50대",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261209118100057"
+  },
+  {
+   "time": "12-09 14:54",
+   "title": "반도체 슈퍼사이클 벌써 끝나나…개미들 가슴 철렁할 전망",
+   "press": "한국경제TV",
+   "link": "https://n.news.naver.com/mnews/article/215/0001275569"
+  },
+  {
+   "time": "12-09 14:52",
+   "title": "노동硏 \"내년 취업자 17.8만명 증가 예상…반도체 외 성장 더뎌\"",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261209116900530"
+  },
+  {
+   "time": "12-09 14:51",
    "title": "삼전 19조 빅딜에 상한가 찍은 ‘삼성공조’…“삼성과 무관합니다” 결국 상승폭 반토막",
    "press": "매일경제",
-   "link": "https://www.mk.co.kr/news/stock/12229912"
+   "link": "https://n.news.naver.com/mnews/article/009/0005775474"
+  },
+  {
+   "time": "12-09 14:45",
+   "title": "통신·정유도 민간 소유인데…코인거래소만 지분 강제매각, 이억원 금융위의 '헐값 몰수' 논란",
+   "press": "더팩트",
+   "link": "https://n.news.naver.com/mnews/article/629/0000560007"
   },
   {
    "time": "12-09 14:43",
@@ -2323,84 +2436,6 @@
    "title": "고점 대비 반토막 전력기기주…\"우려 과도한 수준\"",
    "press": "한국경제",
    "link": "https://www.hankyung.com/article/202612099264i"
-  },
-  {
-   "time": "12-09 14:18",
-   "title": "[속보] 코오롱티슈진 \"임상기관 진료과목에 따라 임상 3상 결과 차이났다\"",
-   "press": "한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56c0VqN0Vqai1valBGLU04LUk0b25tdXlBWld5VHhSLVV1bUVvMU4xWlMwQm05OERGeDMtWkJFZ1hkSmJ5VDRrMGkxWGdTWVR5VU1LejZJZnA1QQ?oc=5"
-  },
-  {
-   "time": "12-09 14:18",
-   "title": "울산상공회의소 임직원, 중구에 고향사랑기부금 1천만원 전달",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261209110900057"
-  },
-  {
-   "time": "12-09 14:18",
-   "title": "포톤, 베트남 생산법인 SMT 설비로 전자부품·모듈 사업 확대",
-   "press": "매일경제",
-   "link": "https://www.mk.co.kr/news/stock/12229877"
-  },
-  {
-   "time": "12-09 14:17",
-   "title": "여성계, 임신중지약 첫 품목 허가 '환영'…\"비용·접근성 과제\"",
-   "press": "연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13cUdOcVh5RVlVUzBhWVBaUVJCeC10eEpCSEtiNFpKVmEwRnRjNmRCTmZ1UUFKRUtfNjNYb1NOclpJc2lUZzRaa2dSRlN5aVZXd190SzVRZHgxSkHSAWBBVV95cUxNLTVRNl9LZURQcHFVWHpHYmNrU3BsRWRPN1Rmd0lVcmZtc2hicTdrYWRZajJJeWdzZGI5YnROdUZVUFVVMFM4S0Q2Z2pVX3ZfdjFLOXpGQ1czbDB0WVcyRjI?oc=5"
-  },
-  {
-   "time": "12-09 14:15",
-   "title": "[단독]현대차 연금 따낸 한투…증권사, 500조 퇴직연금 시장 공략",
-   "press": "파이낸셜뉴스",
-   "link": "https://n.news.naver.com/mnews/article/014/0005616613"
-  },
-  {
-   "time": "12-09 14:14",
-   "title": "현대약품 ‘임신중지약’ 국내 첫 품목허가",
-   "press": "이데일리",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZWxqOGxtSE9QM1ZxQWVJYVUzbU9kX1AtMGJRMUN0RU5Ba05nLWhrTVNtR01ENmtvWEVCSTRYcVVTU1o1VGdQZ3JsU1BoN3o4aHdYYWFHOUE3Mk9zb0c2ZmpsOEpnTWdBOUxJWDV3NldBRDdpeGswN1IxZ1VheVlVbA?oc=5"
-  },
-  {
-   "time": "12-09 14:09",
-   "title": "백석대, 2026년 해외 취업 연수사업 7개 과정 수료",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261209110600063"
-  },
-  {
-   "time": "12-09 14:02",
-   "title": "법원, 대구 수성못 연립주택 건축 불허 적법…건축주 패소",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261209108700053"
-  },
-  {
-   "time": "12-09 14:02",
-   "title": "[부산소식] 동서대, 주헝가리한국문화원과 문화예술 협력",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261209108100051"
-  },
-  {
-   "time": "12-09 14:00",
-   "title": "산타 랠리냐, 연말 한파냐…증시 향방 가를 '운명의 18시간'",
-   "press": "한국경제",
-   "link": "https://www.hankyung.com/article/202612098472i"
-  },
-  {
-   "time": "12-09 14:00",
-   "title": "\"지난해 경남 청년 일자리 질 개선됐지만 전문대 졸업자에 집중\"",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261208137200052"
-  },
-  {
-   "time": "12-09 14:00",
-   "title": "중기중앙회·법제처, 제도 개선 간담회서 中企 불합리 법령 논의",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261209050200030"
-  },
-  {
-   "time": "12-09 14:00",
-   "title": "금감원, 금융권 해킹 확산에 보험사·GA 보안 강화 주문",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261209079900002"
   }
  ]
 }

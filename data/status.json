@@ -1,9 +1,9 @@
 {
- "checkedAt": "2026-12-09 14:53",
- "updatedAt": "2026-12-09 14:53",
- "mode": "news",
+ "checkedAt": "2026-12-09 15:14",
+ "updatedAt": "2026-12-09 15:14",
+ "mode": "full",
  "failed": [],
- "fullAt": "2026-12-09 14:33",
+ "fullAt": "2026-12-09 15:14",
  "sources": [
   {
    "name": "네이버 주요뉴스",
@@ -32,7 +32,7 @@
   },
   {
    "name": "구글뉴스:공급계약 체결",
-   "count": 54,
+   "count": 55,
    "ok": true
   },
   {
@@ -47,12 +47,12 @@
   },
   {
    "name": "구글뉴스:품목허가",
-   "count": 99,
+   "count": 100,
    "ok": true
   },
   {
    "name": "구글뉴스:기술수출",
-   "count": 65,
+   "count": 63,
    "ok": true
   },
   {
@@ -67,7 +67,7 @@
   },
   {
    "name": "구글뉴스:흑자전환",
-   "count": 50,
+   "count": 49,
    "ok": true
   },
   {
@@ -81,5 +81,5 @@
    "ok": true
   }
  ],
- "newsUpdatedAt": "2026-12-09 14:53"
+ "newsUpdatedAt": "2026-12-09 15:14"
 }
