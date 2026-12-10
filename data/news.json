@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10 18:25",
+ "updatedAt": "2026-12-10 18:48",
  "sources": [
   "네이버 주요뉴스",
   "한국경제",
@@ -18,6 +18,30 @@
   "구글뉴스:신고가 특징주"
  ],
  "catalysts": [
+  {
+   "ts": "2026-12-10T18:00:04+09:00",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "name": "대한항공",
+   "code": "003490",
+   "market": "유가",
+   "sector": "항공 여객 운송업",
+   "category": "수주·계약",
+   "title": "켄코아, 대한항공과 아파치헬기 EFAB 부품 공급 계약",
+   "desc": "켄코아, 대한항공과 아파치헬기 EFAB 부품 공급 계약 지디넷코리아",
+   "press": "지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3MnppNnZ5MVQ5TFZsd3VkUElRQ0duazBsZXp6TnYyb19Ra2JXMTJCQUE2YlB5cjY3dVlDaFdtX3JqOFlqTUcwdXEwVHdCYmFFOGtXd0Z3?oc=5",
+   "presses": [
+    "지디넷코리아"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3MnppNnZ5MVQ5TFZsd3VkUElRQ0duazBsZXp6TnYyb19Ra2JXMTJCQUE2YlB5cjY3dVlDaFdtX3JqOFlqTUcwdXEwVHdCYmFFOGtXd0Z3?oc=5",
+     "press": "지디넷코리아"
+    }
+   ],
+   "count": 1
+  },
   {
    "ts": "2026-12-10T17:52:01+09:00",
    "date": "2026-12-10",
@@ -593,6 +617,30 @@
     }
    ],
    "count": 4
+  },
+  {
+   "ts": "2026-12-10T14:37:43+09:00",
+   "date": "2026-12-10",
+   "time": "14:37",
+   "name": "현대약품",
+   "code": "004310",
+   "market": "유가",
+   "sector": "의약품 제조업",
+   "category": "임상·허가",
+   "title": "현대약품, 국내 첫 임신중지약 미프지미소 품목허가 승인",
+   "desc": "현대약품, 국내 첫 임신중지약 미프지미소 품목허가 승인 데일리바이트",
+   "press": "데일리바이트",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSlk0cjYzRHh1eVczLVpmS1FncTE5TC0wWERMb2xSVWNLeC1tMGZzN1NfX280bnh5SzVCdXprMkxxend5WHVHWU1TVHNfMWMtbjFjR0hNNWg3V2NLUVU4WGlQeGs1UHdVV0dfNlV3VjM3bERaTUhvNDVrWGhnWTU5V1A1SUMybkwxOE5uNWFneVdyMEMyd0E?oc=5",
+   "presses": [
+    "데일리바이트"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSlk0cjYzRHh1eVczLVpmS1FncTE5TC0wWERMb2xSVWNLeC1tMGZzN1NfX280bnh5SzVCdXprMkxxend5WHVHWU1TVHNfMWMtbjFjR0hNNWg3V2NLUVU4WGlQeGs1UHdVV0dfNlV3VjM3bERaTUhvNDVrWGhnWTU5V1A1SUMybkwxOE5uNWFneVdyMEMyd0E?oc=5",
+     "press": "데일리바이트"
+    }
+   ],
+   "count": 1
   },
   {
    "ts": "2026-12-10T14:35:28+09:00",
@@ -1494,6 +1542,7 @@
     "CBC뉴스",
     "데일리인베스트",
     "재경일보",
+    "데일리안",
     "이투데이",
     "이데일리",
     "스페셜타임스",
@@ -1935,30 +1984,6 @@
    "count": 4
   },
   {
-   "ts": "2026-12-10T08:27:00+09:00",
-   "date": "2026-12-10",
-   "time": "08:27",
-   "name": "가온전선",
-   "code": "000500",
-   "market": "유가",
-   "sector": "절연선 및 케이블 제조업",
-   "category": "수주·계약",
-   "title": "가온전선-LS전선, 美 AI 데이터센터 버스덕트 단일 공급계약 체결...장애인 일자리 창출 사내카페 개소",
-   "desc": "가온전선-LS전선, 美 AI 데이터센터 버스덕트 단일 공급계약 체결...장애인 일자리 창출 사내카페 개소 여성소비자신문",
-   "press": "여성소비자신문",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGNUtyVWNySTVDUkJpUW9zOGY5SFBwaE5NSEZRM2FibXVfT29GNE9zVU54SEQxdFA4a3U0MnpmNlA5Y1RvcmRDc0RyVFh4bVRUQWNzNmU3dndHNzEyMFdqQU5BczAzbFU?oc=5",
-   "presses": [
-    "여성소비자신문"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGNUtyVWNySTVDUkJpUW9zOGY5SFBwaE5NSEZRM2FibXVfT29GNE9zVU54SEQxdFA4a3U0MnpmNlA5Y1RvcmRDc0RyVFh4bVRUQWNzNmU3dndHNzEyMFdqQU5BczAzbFU?oc=5",
-     "press": "여성소비자신문"
-    }
-   ],
-   "count": 1
-  },
-  {
    "ts": "2026-12-10T08:22:21+09:00",
    "date": "2026-12-10",
    "time": "08:22",
@@ -2076,6 +2101,30 @@
    "ts": "2026-12-10T08:05:00+09:00",
    "date": "2026-12-10",
    "time": "08:05",
+   "name": "월덱스",
+   "code": "101160",
+   "market": "코스닥",
+   "sector": "전자부품 제조업",
+   "category": "주주환원",
+   "title": "월덱스, 주주환원 속도 낸다…200억 자사주 소각 앞당겨",
+   "desc": "월덱스, 주주환원 속도 낸다…200억 자사주 소각 앞당겨 네이트뷰",
+   "press": "네이트뷰",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jbHBscW1KQlFZZE5ITV9wcHBhSS1NOGhsamZsalotMVV2aWI3aFZHRDg3cC1QODl5MC1uYWVKQ0J2VVNMdklmeTRRVDJsdTZS0gFWQVVfeXFMT2pkbm5xS1lHTUdnblF2MVdrLXJQaEtfQ0pIdGFpR25NT2E2OVphZjFzVDNuNHdFd09Qc3FUVUJCMUM1QTdXdUltd1IxaDM1ZDBSck5tOEE?oc=5",
+   "presses": [
+    "네이트뷰"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jbHBscW1KQlFZZE5ITV9wcHBhSS1NOGhsamZsalotMVV2aWI3aFZHRDg3cC1QODl5MC1uYWVKQ0J2VVNMdklmeTRRVDJsdTZS0gFWQVVfeXFMT2pkbm5xS1lHTUdnblF2MVdrLXJQaEtfQ0pIdGFpR25NT2E2OVphZjFzVDNuNHdFd09Qc3FUVUJCMUM1QTdXdUltd1IxaDM1ZDBSck5tOEE?oc=5",
+     "press": "네이트뷰"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-12-10T08:05:00+09:00",
+   "date": "2026-12-10",
+   "time": "08:05",
    "name": "메디포스트",
    "code": "078160",
    "market": "코스닥",
@@ -2099,30 +2148,6 @@
     }
    ],
    "count": 2
-  },
-  {
-   "ts": "2026-12-10T08:05:00+09:00",
-   "date": "2026-12-10",
-   "time": "08:05",
-   "name": "월덱스",
-   "code": "101160",
-   "market": "코스닥",
-   "sector": "전자부품 제조업",
-   "category": "주주환원",
-   "title": "월덱스, 주주환원 속도 낸다…200억 자사주 소각 앞당겨",
-   "desc": "월덱스, 주주환원 속도 낸다…200억 자사주 소각 앞당겨 네이트뷰",
-   "press": "네이트뷰",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jbHBscW1KQlFZZE5ITV9wcHBhSS1NOGhsamZsalotMVV2aWI3aFZHRDg3cC1QODl5MC1uYWVKQ0J2VVNMdklmeTRRVDJsdTZS0gFWQVVfeXFMT2pkbm5xS1lHTUdnblF2MVdrLXJQaEtfQ0pIdGFpR25NT2E2OVphZjFzVDNuNHdFd09Qc3FUVUJCMUM1QTdXdUltd1IxaDM1ZDBSck5tOEE?oc=5",
-   "presses": [
-    "네이트뷰"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jbHBscW1KQlFZZE5ITV9wcHBhSS1NOGhsamZsalotMVV2aWI3aFZHRDg3cC1QODl5MC1uYWVKQ0J2VVNMdklmeTRRVDJsdTZS0gFWQVVfeXFMT2pkbm5xS1lHTUdnblF2MVdrLXJQaEtfQ0pIdGFpR25NT2E2OVphZjFzVDNuNHdFd09Qc3FUVUJCMUM1QTdXdUltd1IxaDM1ZDBSck5tOEE?oc=5",
-     "press": "네이트뷰"
-    }
-   ],
-   "count": 1
   },
   {
    "ts": "2026-12-10T08:04:04+09:00",
@@ -2200,33 +2225,21 @@
     }
    ],
    "count": 1
-  },
-  {
-   "ts": "2026-12-10T07:00:00+09:00",
-   "date": "2026-12-10",
-   "time": "07:00",
-   "name": "한국콜마",
-   "code": "161890",
-   "market": "유가",
-   "sector": "기타 화학제품 제조업",
-   "category": "실적",
-   "title": "연우 흑자 전환 이끈 박상용 사장…한국콜마 해외 사업 반등 이끌까",
-   "desc": "연우 흑자 전환 이끈 박상용 사장…한국콜마 해외 사업 반등 이끌까 CEO스코어데일리",
-   "press": "CEO스코어데일리",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zUEVZMXlxc29uUnF6clNhelprUDE4ejA2clVjYUNERGlxOUpoN1REYTBzUXJzVjZVeEpiRFYtRXBXSGpIaFBWeFliZ1VHaTBrbUxVeHo0dlNnSlRXQm9SYnpnUjIxc3BkbmRj?oc=5",
-   "presses": [
-    "CEO스코어데일리"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zUEVZMXlxc29uUnF6clNhelprUDE4ejA2clVjYUNERGlxOUpoN1REYTBzUXJzVjZVeEpiRFYtRXBXSGpIaFBWeFliZ1VHaTBrbUxVeHo0dlNnSlRXQm9SYnpnUjIxc3BkbmRj?oc=5",
-     "press": "CEO스코어데일리"
-    }
-   ],
-   "count": 1
   }
  ],
  "headlines": [
+  {
+   "time": "12-10 18:31",
+   "title": "코스피200 새내기 11개 종목 평균 17% 올랐다",
+   "press": "파이낸셜뉴스",
+   "link": "https://n.news.naver.com/mnews/article/014/0005617563"
+  },
+  {
+   "time": "12-10 18:14",
+   "title": "'제2 홈플러스 사태' 우려… 석화·건설 카드채 유동화 4조",
+   "press": "파이낸셜뉴스",
+   "link": "https://n.news.naver.com/mnews/article/014/0005617515"
+  },
   {
    "time": "12-10 18:04",
    "title": "“오늘 증시 왜 괜찮죠?” 어리둥절…조용히 지나간 ‘네 마녀의 날’",
@@ -2364,18 +2377,6 @@
    "title": "자본시장대전환위, 여당과 증시 개혁 입법 협력 논의",
    "press": "연합뉴스",
    "link": "https://www.yna.co.kr/view/AKR20261210175800002"
-  },
-  {
-   "time": "12-10 17:31",
-   "title": "'대주주·일반주주' 동일가 공개매수 올해 4건 … 모두 상장폐지",
-   "press": "매일경제",
-   "link": "https://n.news.naver.com/mnews/article/009/0005776252"
-  },
-  {
-   "time": "12-10 17:30",
-   "title": "한유원, 천안에 소담스퀘어 충남 개소…소상공 디지털 전환 지원",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261210175100030"
   }
  ]
 }
