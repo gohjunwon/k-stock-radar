@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10 18:48",
+ "updatedAt": "2026-12-10 19:00",
  "sources": [
   "네이버 주요뉴스",
   "한국경제",
@@ -18,6 +18,30 @@
   "구글뉴스:신고가 특징주"
  ],
  "catalysts": [
+  {
+   "ts": "2026-12-10T18:47:49+09:00",
+   "date": "2026-12-10",
+   "time": "18:47",
+   "name": "유한양행",
+   "code": "000100",
+   "market": "유가",
+   "sector": "의약품 제조업",
+   "category": "기술수출",
+   "title": "\"유한양행, 본업 수익성 개선...레이저티닙·추가 기술이전 기대 유효\"-현대차증권",
+   "desc": "\"유한양행, 본업 수익성 개선...레이저티닙·추가 기술이전 기대 유효\"-현대차증권 베타뉴스",
+   "press": "베타뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hWDdlOWJRcmdjcWZlYm9iZ1NzNENWSlVOU2ctWXRMaE9iUnpqSDg0eGtqT3pyTkpZUXFyX0VJWTRpTE5NX1pYZ3dRM2VsY3BGTjVNd1BodV9wTWhjODFIcXNzb04?oc=5",
+   "presses": [
+    "베타뉴스"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hWDdlOWJRcmdjcWZlYm9iZ1NzNENWSlVOU2ctWXRMaE9iUnpqSDg0eGtqT3pyTkpZUXFyX0VJWTRpTE5NX1pYZ3dRM2VsY3BGTjVNd1BodV9wTWhjODFIcXNzb04?oc=5",
+     "press": "베타뉴스"
+    }
+   ],
+   "count": 1
+  },
   {
    "ts": "2026-12-10T18:00:04+09:00",
    "date": "2026-12-10",
@@ -617,30 +641,6 @@
     }
    ],
    "count": 4
-  },
-  {
-   "ts": "2026-12-10T14:37:43+09:00",
-   "date": "2026-12-10",
-   "time": "14:37",
-   "name": "현대약품",
-   "code": "004310",
-   "market": "유가",
-   "sector": "의약품 제조업",
-   "category": "임상·허가",
-   "title": "현대약품, 국내 첫 임신중지약 미프지미소 품목허가 승인",
-   "desc": "현대약품, 국내 첫 임신중지약 미프지미소 품목허가 승인 데일리바이트",
-   "press": "데일리바이트",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSlk0cjYzRHh1eVczLVpmS1FncTE5TC0wWERMb2xSVWNLeC1tMGZzN1NfX280bnh5SzVCdXprMkxxend5WHVHWU1TVHNfMWMtbjFjR0hNNWg3V2NLUVU4WGlQeGs1UHdVV0dfNlV3VjM3bERaTUhvNDVrWGhnWTU5V1A1SUMybkwxOE5uNWFneVdyMEMyd0E?oc=5",
-   "presses": [
-    "데일리바이트"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSlk0cjYzRHh1eVczLVpmS1FncTE5TC0wWERMb2xSVWNLeC1tMGZzN1NfX280bnh5SzVCdXprMkxxend5WHVHWU1TVHNfMWMtbjFjR0hNNWg3V2NLUVU4WGlQeGs1UHdVV0dfNlV3VjM3bERaTUhvNDVrWGhnWTU5V1A1SUMybkwxOE5uNWFneVdyMEMyd0E?oc=5",
-     "press": "데일리바이트"
-    }
-   ],
-   "count": 1
   },
   {
    "ts": "2026-12-10T14:35:28+09:00",
@@ -2229,10 +2229,34 @@
  ],
  "headlines": [
   {
+   "time": "12-10 18:45",
+   "title": "해태제과 '빨라쪼', 3년 만에 가격 인상…컵·콘 1천원씩 올려",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261210189200030"
+  },
+  {
+   "time": "12-10 18:40",
+   "title": "‘정말 모르겠네’ 코스피 왜 오르는거야?…미국 고금리 악재였는데, “불확실성 해소 무게” [투자360]",
+   "press": "헤럴드경제",
+   "link": "https://n.news.naver.com/mnews/article/016/0002735479"
+  },
+  {
+   "time": "12-10 18:31",
+   "title": "하반기 66억달러 담은 美채권개미… 금리인상 기류에 주춤",
+   "press": "파이낸셜뉴스",
+   "link": "https://n.news.naver.com/mnews/article/014/0005617565"
+  },
+  {
    "time": "12-10 18:31",
    "title": "코스피200 새내기 11개 종목 평균 17% 올랐다",
    "press": "파이낸셜뉴스",
    "link": "https://n.news.naver.com/mnews/article/014/0005617563"
+  },
+  {
+   "time": "12-10 18:19",
+   "title": "양자암호주 동반 강세…\"5대銀도 도입 추진\"",
+   "press": "한국경제",
+   "link": "https://www.hankyung.com/article/2026121026901"
   },
   {
    "time": "12-10 18:14",
@@ -2353,30 +2377,6 @@
    "title": "美서도 올해 최악 신상은 '단일종목·레버리지 ETF'",
    "press": "매일경제",
    "link": "https://www.mk.co.kr/news/stock/12231277"
-  },
-  {
-   "time": "12-10 17:37",
-   "title": "IMM, 코오롱인더 반도체 소재 사업 품었다",
-   "press": "매일경제",
-   "link": "https://www.mk.co.kr/news/stock/12231274"
-  },
-  {
-   "time": "12-10 17:37",
-   "title": "네 마녀·지수 변경 … 충격 덜 받은 증시",
-   "press": "매일경제",
-   "link": "https://www.mk.co.kr/news/stock/12231271"
-  },
-  {
-   "time": "12-10 17:34",
-   "title": "美민주 대승에도 AI 성장은 지속 [한경 프리미엄9 TODAY]",
-   "press": "한국경제",
-   "link": "https://www.hankyung.com/article/2026121026911"
-  },
-  {
-   "time": "12-10 17:34",
-   "title": "자본시장대전환위, 여당과 증시 개혁 입법 협력 논의",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261210175800002"
   }
  ]
 }
