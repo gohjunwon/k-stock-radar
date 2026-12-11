@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11 20:12",
+ "updatedAt": "2026-12-11 20:47",
  "sources": [
   "네이버 주요뉴스",
   "한국경제",
@@ -38,6 +38,30 @@
     {
      "url": "https://n.news.naver.com/mnews/article/277/0005855405",
      "press": "아시아경제"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-12-11T18:53:18+09:00",
+   "date": "2026-12-11",
+   "time": "18:53",
+   "name": "한화오션",
+   "code": "042660",
+   "market": "유가",
+   "sector": "선박 및 보트 건조업",
+   "category": "수주·계약",
+   "title": "[2026 결산]한화오션, LNG선 최대 수주···美 함정까지 '건조'",
+   "desc": "[2026 결산]한화오션, LNG선 최대 수주···美 함정까지 '건조' 현대경제신문",
+   "press": "현대경제신문",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Id2lWQTllczdWUHpOeHYwcm0tSmN5eVVSVS1pb2hHbUVhZHNTVUFzbkRjNkhoWU1mTlJrOXk2dkZ5OXlBcE5nWWlNWUdlUl9BTW5rREtVTUdNT2x1NUdTYkcxX3JYZ2JI0gFrQVVfeXFMT2ZnVHZQaXM5ejNndnl1eEdRWGpkNGZWVEFfTWxuZG9BMlNxTjhHRVU1Y05FT1hqaWhDcTRZN1YwRDBiZnBFM0FNSk10RTA4aC16UjBtODQ3RlkySWttaVVjR1NUd245N3VkdUE?oc=5",
+   "presses": [
+    "현대경제신문"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Id2lWQTllczdWUHpOeHYwcm0tSmN5eVVSVS1pb2hHbUVhZHNTVUFzbkRjNkhoWU1mTlJrOXk2dkZ5OXlBcE5nWWlNWUdlUl9BTW5rREtVTUdNT2x1NUdTYkcxX3JYZ2JI0gFrQVVfeXFMT2ZnVHZQaXM5ejNndnl1eEdRWGpkNGZWVEFfTWxuZG9BMlNxTjhHRVU1Y05FT1hqaWhDcTRZN1YwRDBiZnBFM0FNSk10RTA4aC16UjBtODQ3RlkySWttaVVjR1NUd245N3VkdUE?oc=5",
+     "press": "현대경제신문"
     }
    ],
    "count": 1
@@ -230,6 +254,30 @@
     {
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZV3RGWnZrMEh1cUhFYjUyTVVXcVI2MDFLX1ZZbnMzQ05ZNDJQelU5OVc3S2J0WW16Y3lNc0lIUEpvNW1iZ3UzelBlRDh3NXRuSVloaURFbExfMEwySlp1NEhxc1hwVTZpUjNnRWNxaFM4SjQ?oc=5",
      "press": "데이터투자"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "ts": "2026-12-11T16:31:00+09:00",
+   "date": "2026-12-11",
+   "time": "16:31",
+   "name": "종근당바이오",
+   "code": "063160",
+   "market": "유가",
+   "sector": "의약품 제조업",
+   "category": "임상·허가",
+   "title": "종근당바이오 보툴리눔 톡신 `티엠버스`, 인도네시아 품목허가…첫 해외 허가",
+   "desc": "종근당바이오 보툴리눔 톡신 `티엠버스`, 인도네시아 품목허가…첫 해외 허가 주간현대",
+   "press": "주간현대",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5JU3hKNVExdXZSbGQ5Qkg4VWVIRHA0d1BNSzBnSHZaRjdHa1k1aUViZFpPVmI4Ri0zcEVkcXpubGh0cGM?oc=5",
+   "presses": [
+    "주간현대"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5JU3hKNVExdXZSbGQ5Qkg4VWVIRHA0d1BNSzBnSHZaRjdHa1k1aUViZFpPVmI4Ri0zcEVkcXpubGh0cGM?oc=5",
+     "press": "주간현대"
     }
    ],
    "count": 1
@@ -1944,35 +1992,6 @@
     }
    ],
    "count": 1
-  },
-  {
-   "ts": "2026-12-10T20:14:42+09:00",
-   "date": "2026-12-10",
-   "time": "20:14",
-   "name": "종근당바이오",
-   "code": "063160",
-   "market": "유가",
-   "sector": "의약품 제조업",
-   "category": "임상·허가",
-   "title": "종근당바이오, 보툴리눔 톡신 ‘티엠버스’ 인도네시아 품목허가 획득",
-   "desc": "종근당바이오, 보툴리눔 톡신 ‘티엠버스’ 인도네시아 품목허가 획득 인사이트코리아",
-   "press": "인사이트코리아",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mMnUwOFFudzZTMFdsVUw3LWp6MklSMWMxMXNzSFA4Q2pmSnZFa2xWYVBzb0R2NEp4dldqU0lINTZhY29EMnNDMlFuRGlvZ1U5RkIyTlJSRE44YlBJVjdsWGtFUDJDbUgzc2NqSVF2cnJIN1Z1Z1A40gF3QVVfeXFMT2YydTA4UW53NlMwV2xVTDctanoySVIxYzExc3NIUDhDamZKdkVrbFZhUHNvRHY0Snh2V2pTSUg1NmFjb0Qyc0MyUW5EaW9nVTlGQjJOUlJETjhiUElWN2xYa0VQMkNtSDNzY2pJUXZyckg3VnVnUDg?oc=5",
-   "presses": [
-    "인사이트코리아",
-    "주간현대"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mMnUwOFFudzZTMFdsVUw3LWp6MklSMWMxMXNzSFA4Q2pmSnZFa2xWYVBzb0R2NEp4dldqU0lINTZhY29EMnNDMlFuRGlvZ1U5RkIyTlJSRE44YlBJVjdsWGtFUDJDbUgzc2NqSVF2cnJIN1Z1Z1A40gF3QVVfeXFMT2YydTA4UW53NlMwV2xVTDctanoySVIxYzExc3NIUDhDamZKdkVrbFZhUHNvRHY0Snh2V2pTSUg1NmFjb0Qyc0MyUW5EaW9nVTlGQjJOUlJETjhiUElWN2xYa0VQMkNtSDNzY2pJUXZyckg3VnVnUDg?oc=5",
-     "press": "인사이트코리아"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5JU3hKNVExdXZSbGQ5Qkg4VWVIRHA0d1BNSzBnSHZaRjdHa1k1aUViZFpPVmI4Ri0zcEVkcXpubGh0cGM?oc=5",
-     "press": "주간현대"
-    }
-   ],
-   "count": 2
   }
  ],
  "headlines": [
@@ -1984,7 +2003,7 @@
   },
   {
    "time": "12-11 19:57",
-   "title": "\"이삭토스트 2000만뷰 뜨니 이삭엔지니어링 상한가\"…잊을만하면 반복되는 웃픈 국내 증시 해프닝",
+   "title": "\"대박 소식 그 회사와 분명 관계 있을 거야\"…개미들 '우르르' 이름값에 '출렁'",
    "press": "아시아경제",
    "link": "https://n.news.naver.com/mnews/article/277/0005855405"
   },
