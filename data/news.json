@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11 19:52",
+ "updatedAt": "2026-12-11 20:12",
  "sources": [
   "네이버 주요뉴스",
   "한국경제",
@@ -18,6 +18,30 @@
   "구글뉴스:신고가 특징주"
  ],
  "catalysts": [
+  {
+   "ts": "2026-12-11T19:57:00+09:00",
+   "date": "2026-12-11",
+   "time": "19:57",
+   "name": "이삭엔지니어링",
+   "code": "351330",
+   "market": "코스닥",
+   "sector": "컴퓨터 프로그래밍, 시스템 통합 및 관리업",
+   "category": "급등·특징주",
+   "title": "\"이삭토스트 2000만뷰 뜨니 이삭엔지니어링 상한가\"…잊을만하면 반복되는 웃픈 국내 증시 해프닝",
+   "desc": "이삭토스트에서 4년째 일하고 있는 한 아르바이트생이 자신이 일하는 모습을 유튜브(채널명 이순채)에 올렸다. 1인칭 알바생 시점으로 주목받은 이 영상은 누적 조회 수 2000만회를 넘어섰다. 이에 전국 이삭토스트 매장",
+   "press": "아시아경제",
+   "link": "https://n.news.naver.com/mnews/article/277/0005855405",
+   "presses": [
+    "아시아경제"
+   ],
+   "links": [
+    {
+     "url": "https://n.news.naver.com/mnews/article/277/0005855405",
+     "press": "아시아경제"
+    }
+   ],
+   "count": 1
+  },
   {
    "ts": "2026-12-11T18:25:59+09:00",
    "date": "2026-12-11",
@@ -331,6 +355,30 @@
    "count": 1
   },
   {
+   "ts": "2026-12-11T15:08:00+09:00",
+   "date": "2026-12-11",
+   "time": "15:08",
+   "name": "한미약품",
+   "code": "128940",
+   "market": "유가",
+   "sector": "의약품 제조업",
+   "category": "기술수출",
+   "title": "한미약품, 내년 신약 모멘텀 본격화…추가 기술수출 기대",
+   "desc": "한미약품, 내년 신약 모멘텀 본격화…추가 기술수출 기대 아시아타임즈",
+   "press": "아시아타임즈",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vTTQyWDlSVVg2akdfSF8tZG13OGwzcFo2b044SUlQRjNOelZjcV9qN21DTHEzMDJZR3lFcUx4WUZUeUhZdmxrZzNSZ3F6ME1yNVR4bTNEZTg5TkFtcnc?oc=5",
+   "presses": [
+    "아시아타임즈"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vTTQyWDlSVVg2akdfSF8tZG13OGwzcFo2b044SUlQRjNOelZjcV9qN21DTHEzMDJZR3lFcUx4WUZUeUhZdmxrZzNSZ3F6ME1yNVR4bTNEZTg5TkFtcnc?oc=5",
+     "press": "아시아타임즈"
+    }
+   ],
+   "count": 1
+  },
+  {
    "ts": "2026-12-11T15:05:02+09:00",
    "date": "2026-12-11",
    "time": "15:05",
@@ -624,9 +672,13 @@
     {
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54WWUyZ0RiUmh4SWNQQmNtREQzVmJyc09yZW9ucVVXeXpjc19Gd0N3VjRQYmFFeXZQUHU1bjE1c2tUWU9iNDZzYTd5ZlBXdDd6OVo2aVZqbHFfZVprREtMcUJLcTIwSDdEYjBz?oc=5",
      "press": "한국증권신문"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zOHI3dV9rWXJxMXNNRWFXbUpfTlFVV1JzMUQySE00dk9QNE5TQ09CNGcwS0VaT0c0Njhibk9qTjdPSEw5WElDUjMwRDdXOEZVbnh0SHRRSVlCR1puVVBJVUVDZ1E0RXFGQ1FoUA?oc=5",
+     "press": "한국증권신문"
     }
    ],
-   "count": 1
+   "count": 2
   },
   {
    "ts": "2026-12-11T12:44:19+09:00",
@@ -1040,11 +1092,11 @@
     "매일경제 마켓",
     "약업신문",
     "한국경제",
-    "한스경제",
     "서울경제TV",
     "라포르시안",
     "뉴스핌",
-    "데일리바이트"
+    "데일리바이트",
+    "메디포뉴스"
    ],
    "links": [
     {
@@ -1678,6 +1730,30 @@
    "count": 1
   },
   {
+   "ts": "2026-12-11T03:46:55+09:00",
+   "date": "2026-12-11",
+   "time": "03:46",
+   "name": "삼성전자",
+   "code": "005930",
+   "market": "유가",
+   "sector": "통신 및 방송 장비 제조업",
+   "category": "주주환원",
+   "title": "\"삼성전자, 연내 40조 자사주 매입·소각 가능…목표가 60만원\"-KB",
+   "desc": "\"삼성전자, 연내 40조 자사주 매입·소각 가능…목표가 60만원\"-KB TradingView",
+   "press": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iVERhOWlZY1JlMHNqZTUycEoyYlNGcGU5cTZXYktiMlYxSGhZZ2lNbzk4aTB1ckk3WklFY0EtX29aLXQwOXdvSGhUMnRtSXhPb1ItUlNhMUROTWtWQ01oYXZNNW1XbXVp?oc=5",
+   "presses": [
+    "TradingView"
+   ],
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iVERhOWlZY1JlMHNqZTUycEoyYlNGcGU5cTZXYktiMlYxSGhZZ2lNbzk4aTB1ckk3WklFY0EtX29aLXQwOXdvSGhUMnRtSXhPb1ItUlNhMUROTWtWQ01oYXZNNW1XbXVp?oc=5",
+     "press": "TradingView"
+    }
+   ],
+   "count": 1
+  },
+  {
    "ts": "2026-12-11T02:46:53+09:00",
    "date": "2026-12-11",
    "time": "02:46",
@@ -1897,33 +1973,27 @@
     }
    ],
    "count": 2
-  },
-  {
-   "ts": "2026-12-10T19:58:55+09:00",
-   "date": "2026-12-10",
-   "time": "19:58",
-   "name": "가온전선",
-   "code": "000500",
-   "market": "유가",
-   "sector": "절연선 및 케이블 제조업",
-   "category": "실적",
-   "title": "가온전선, 미국 AI데이터센터에 '역대 최대' 1억 달러 버스덕트 공급",
-   "desc": "가온전선, 미국 AI데이터센터에 '역대 최대' 1억 달러 버스덕트 공급 머니투데이",
-   "press": "머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IZkpDSFQzekRxSkx5Q0hBaGctUWdKMGFDcDZRS28zU2I2cHppSmV3T3Z0azN4MkI5S0RubFlvaDJYdzM2a1JWMVBMd0pDZWZ4TzFiS2oxS1BCajRBaXJ1S3JlZk02V21JX0M3b9IBckFVX3lxTE80WHBBakJ0UGdDVnF0eldxdWhhR0pTbnUySnhDZmYtUmlFdUo3dXVpMWUxZGtXbUlWLUNNZlJGcXM0Si11c3hqM0FzeWNWRkZqOG5oZzRMVk9ZZVdCUklFVGtYeG9jOFlvbUhVVkF6Sk1ldw?oc=5",
-   "presses": [
-    "머니투데이"
-   ],
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IZkpDSFQzekRxSkx5Q0hBaGctUWdKMGFDcDZRS28zU2I2cHppSmV3T3Z0azN4MkI5S0RubFlvaDJYdzM2a1JWMVBMd0pDZWZ4TzFiS2oxS1BCajRBaXJ1S3JlZk02V21JX0M3b9IBckFVX3lxTE80WHBBakJ0UGdDVnF0eldxdWhhR0pTbnUySnhDZmYtUmlFdUo3dXVpMWUxZGtXbUlWLUNNZlJGcXM0Si11c3hqM0FzeWNWRkZqOG5oZzRMVk9ZZVdCUklFVGtYeG9jOFlvbUhVVkF6Sk1ldw?oc=5",
-     "press": "머니투데이"
-    }
-   ],
-   "count": 1
   }
  ],
  "headlines": [
+  {
+   "time": "12-11 19:59",
+   "title": "자본금 5천만 원인데 150억 인수…'건설 면허 1호' 위기의 삼부토건",
+   "press": "MBN",
+   "link": "https://n.news.naver.com/mnews/article/057/0001982325"
+  },
+  {
+   "time": "12-11 19:57",
+   "title": "\"이삭토스트 2000만뷰 뜨니 이삭엔지니어링 상한가\"…잊을만하면 반복되는 웃픈 국내 증시 해프닝",
+   "press": "아시아경제",
+   "link": "https://n.news.naver.com/mnews/article/277/0005855405"
+  },
+  {
+   "time": "12-11 19:53",
+   "title": "\"회장에 밉보인 임원 지하주차장 근무\"…DL이앤씨노조 공개",
+   "press": "연합뉴스",
+   "link": "https://www.yna.co.kr/view/AKR20261211174500003"
+  },
   {
    "time": "12-11 19:38",
    "title": "한국투자금융지주, 카디프생명 인수 계약…\"생명보험업 진출\"(종합2보)",
@@ -1941,6 +2011,12 @@
    "title": "‘1.1조 규모’ 비트코인 대이동…코인 거래소는 왜 ‘금고 주소’를 바꿀까 [세모금]",
    "press": "헤럴드경제",
    "link": "https://n.news.naver.com/mnews/article/016/0002735999"
+  },
+  {
+   "time": "12-11 19:09",
+   "title": "불티나게 팔렸는데 주가는 23% 뚝…‘이 신발’에 무슨 일이",
+   "press": "이데일리",
+   "link": "https://n.news.naver.com/mnews/article/018/0006424204"
   },
   {
    "time": "12-11 18:46",
@@ -2049,30 +2125,6 @@
    "title": "IPO 한파에 공모주 펀드도 직격탄…반년 새 9000억 ‘썰물’",
    "press": "서울경제",
    "link": "https://n.news.naver.com/mnews/article/011/0004691994"
-  },
-  {
-   "time": "12-11 17:55",
-   "title": "패닉셀 받아낼 자사주 매입도 끝물…“다시 5000 지지선 시험대”",
-   "press": "서울경제",
-   "link": "https://n.news.naver.com/mnews/article/011/0004691993"
-  },
-  {
-   "time": "12-11 17:53",
-   "title": "\"적자\" \"흑자\" 엇갈린 에코프로비엠 전망치",
-   "press": "한국경제",
-   "link": "https://www.hankyung.com/article/2026121150931"
-  },
-  {
-   "time": "12-11 17:53",
-   "title": "순자산 상위 20% 가구, 작년 재산소득만 2100만원 넘어",
-   "press": "한국경제",
-   "link": "https://www.hankyung.com/article/2026121151541"
-  },
-  {
-   "time": "12-11 17:52",
-   "title": "[인사] 농림축산식품부",
-   "press": "연합뉴스",
-   "link": "https://www.yna.co.kr/view/AKR20261211160500030"
   }
  ]
 }
